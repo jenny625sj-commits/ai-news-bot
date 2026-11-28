@@ -1,5 +1,1375 @@
 [
   {
+    "id": "1ff37c0aa470f5e8",
+    "title": "Iran used SpaceX's Starlink to coordinate attacks on US forces, Post finds",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSHB4MXF5QjM2Qk10QnE0Y3labG0xNnlGbVRjLTVCbDBjR2VaeVh3YnJuV25LZmF3ckVSX0dfVU9qeVVEWDN3bF9SV3NLYlIxVmZ1N0Y0SHhkRWFaVFNNRzVHQU9Fc3hGUFRLMVQ3amFkVzNLN3RNWVA5TTJ6b3lIeXBkWU1DY0dMWC1hbDhlaVlQY1JtRWdLVA?oc=5",
+    "source": "MLQ.ai",
+    "company": "SpaceX",
+    "published_at": "2026-11-28T22:26:24+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "이란, SpaceX Starlink로 미군 공격 조율…Post 보도"
+  },
+  {
+    "id": "13fc3f622796bf8f",
+    "title": "Acer's $419.99 Swift Air 14 Slashes $280 Off, Undercutting Apple's $700 MacBook Neo",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1MSGt3VkZpc0lvRXRaNWQtU1ZyZEs4ZXB0X3JsQjdZSWhlVFpXMDNxcVJMeW9YSnJ1NUxPa0dVNjh6bjdNbVcxdnJWOUtnd0FwbFk3clJidHREYTBEbExiMF9xOWRQT0JGWm0tcWxBN0lVZzNybFE?oc=5",
+    "source": "BigGo Finance",
+    "company": "Apple",
+    "published_at": "2026-11-28T22:25:00+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "Acer의 419.99달러 Swift Air 14, Apple의 700달러 MacBook Neo를 280달러 앞지르며 가격 인하"
+  },
+  {
+    "id": "e086a8891d672079",
+    "title": "I let Gemini manage my Google Calendar, but I wouldn’t trust it with everything",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE45VVdJTHFvUkVPMXVFRkVJYzF4TDhveVoyY0hOTFI1aTQzbHVrU0JLUXkyTVFJOWw2TU9qVHN1VTA3UHU3aEVXUUo0RGM4RTB2bmFCNjVEdHNGR1BnMnBQUmxPVEE1M3p1LVRKRmhjeUw?oc=5",
+    "source": "Android Police",
+    "company": "Google",
+    "published_at": "2026-11-28T22:24:10+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "Gemini가 내 Google Calendar를 관리하게 했지만, 모든 것을 맡길 순 없다"
+  },
+  {
+    "id": "f874e94ee67519b0",
+    "title": "Chris Pratt’s #1 Apple TV Movie Officially Beats His Worst Movie of 2026",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE02bjZKZ3hER1RmQ0tQb1MycmEwbXBzN1BrVlY3VUJzZFNQM0tfVHhQMnBJTTdBU0NSSlR6SHJNeGs4aFpscC14aTNWUTlDVGEwS3ozRktxV0x4QjY4N1Q1cFhJZjNPMnM?oc=5",
+    "source": "IMDb",
+    "company": "Apple",
+    "published_at": "2026-11-28T22:21:42+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "Chris Pratt의 #1 Apple TV 영화, 2026년 그의 최악의 영화를 공식적으로 제치다"
+  },
+  {
+    "id": "dce90c1659d5da98",
+    "title": "iOS 27 Has Automatic Subtitles, But You Can Simply Turn Them Off",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQOVdBWHZhSm5uTWVvVlNwNlYtOVV3VXc5TTNvYkE3YVBGNjctcTV6N05yZFNVejhNX2doLWlSMmlzM1d3X0lrT3dPa3dCb1FqS3Vsc3llMTh5NzhwWHJ2N0NEZS1mVDhOLWkwVGRWeFdVeGJsN2s0R1dDYXdTclowNGR3?oc=5",
+    "source": "Engadget",
+    "company": "Apple",
+    "published_at": "2026-11-28T22:15:00+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "iOS 27에 자동 자막이 있지만 간단히 끌 수 있습니다"
+  },
+  {
+    "id": "0419d60f182d2cc7",
+    "title": "Elon Musk's SpaceX Stock Giveaway Could Cost Him $9 Billion a Year",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORnV3UFdDVWJkNGgyLUt3RUswdVRJX1VkZTFVTmRmUnd5ejJ2SlZlendhNTRRQ1ZVUzlCcHAtd1c4eUhvT1FyXzFiRktXNlBsSks0cjRiTlFOa0ZkRGpDcnJzdXI2anJnb0M3WDZOSXowTk1KblhCYVdGLXNIZDB1LU5YNTBMTGluTWhPejRTWQ?oc=5",
+    "source": "Memeburn",
+    "company": "SpaceX",
+    "published_at": "2026-11-28T22:11:45+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "일론 머스크 SpaceX 주식 증여 계획, 연간 90억 달러 손실 초래할 수 있어"
+  },
+  {
+    "id": "65a4ad7bdd9f5611",
+    "title": "A Dealer Wants $150,790 for a Used Cyberbeast, More Than Tesla Charges for a New One",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTlZHWS1OMzNCM3Y5d1FPRmxBUkZZQWhvWGVPQWFOVFVzWk1jazQzcllMNjBva0IxVnZDLTJwR0hVRWlsZjhzRC1QNzdoNFJjYTBnWmZwdXJMT0k2SllLdGVoeEthMWQxc0xkNkhnVDhxN2t0WmZaejh4bGlIeWtiZTZkMzJCb0RaZ0dPYUlydjRrMVhLd3dBTFJlaXdDOVdEU1dsVmVnTWNESnkxQ096Rw?oc=5",
+    "source": "MotorBiscuit",
+    "company": "Tesla",
+    "published_at": "2026-11-28T22:11:10+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "중고 Cyberbeast에 15만 달러 이상 요구하는 딜러, Tesla 신차 가격보다 비싸"
+  },
+  {
+    "id": "8a5f810dcaf0b5c6",
+    "title": "How John Lynch, Kyle Shanahan aligned on Brandon Aiyuk after ‘trust was broken'",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRTBfYlY5OE5tUFJlVlk4N2oyZElkSTNqejhHTGEzZ0paMG55OFVlNUxCZUZzQVRBdFBmM2EzSHJYRXc5RmwwaUZaUHFYeW1Lc0JLaGVSRktXdE0wZ2RyOEVNZ0lLd3ktakxRNG9jcXNrQnpmejJSUEQtb0xWZmprbDBiYjFZUXNaMVp0RllzdEE1dzFibUh0Mkd0MWJ0LWFrRENPVNIBrAFBVV95cUxNOHRKUDhqb2pzb1BfUk9YLXAydUlHRHBVQ2t3MjVYcmJac1NKa2tHNFQ5SDFiV0VOSFpQeXRUSTEtM3NqTnhyOXIxZXhhTHMwRnlNR0FTa1FXTzM5TVl2S2s4WWcweU1HUFJMNU5pTWk4OTh4N3VlMTl6d2tVZmZsMVk2RkRsZEQyaThjRmNpNjF2enk0Z1ZCZTlPMlEzaVZNVWlBTkc5bzN1VjNr?oc=5",
+    "source": "NBC Sports Bay Area & California",
+    "company": "Amazon",
+    "published_at": "2026-11-28T22:07:33+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "John Lynch와 Kyle Shanahan, '신뢰가 깨진 후' Brandon Aiyuk 영입 의견 일치"
+  },
+  {
+    "id": "265ac5fedef0e367",
+    "title": "Tesla's 2026 Holiday Update Is Coming — FSD v15 and More",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPXzRhb09MdTRkcnBSTEFpYjdNbHN6c2hIeWRRN3YydThuakI2QXlmM0hzSS11SE1zV1RaSEFPbWpUbUZNWDU5Nmp1cnI0dllTb1hLc1k5MExEem1KYzdzbHFRUjd0UllsWU0zTWpmaXZjWjNYZmZqbElxRjVxMEhEYjVLa29SVVhlYk5KN2dxX0J3UQ?oc=5",
+    "source": "BASENOR - Tesla Accessories",
+    "company": "Tesla",
+    "published_at": "2026-11-28T22:06:46+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "Tesla 2026년 홀리데이 업데이트 예정…FSD v15 외 다양한 기능"
+  },
+  {
+    "id": "0cf0bc7e392dee41",
+    "title": "Apple TV’s Spy Thriller Masterpiece Hits Massive 700-Day Streaming Streak Ahead Of 2027 Return",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOR2l4TmJnTzhvTEkzV3NlTkZOaU54ZlFRZl9iWVJ1UHNuX2ZtaEN1TWt3cEN2OWJDVUFTdTRucXRYSTBiNWQtOHp1SDdqRC1NOVh6dG9Pekdsb2VfdnF2ZUpOWXBsaC1oRUZSdXpQNks4TGI4Q0dTbmFRYl9vRGNrX3d5ZVJsREQtd3lJMA?oc=5",
+    "source": "ScreenRant",
+    "company": "Apple",
+    "published_at": "2026-11-28T22:05:43+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "Apple TV의 스파이 스릴러 걸작, 2027년 복귀 앞두고 700일 연속 스트리밍 신기록 달성"
+  },
+  {
+    "id": "3eef1185165302d9",
+    "title": "Elon Musk Hints Google Could Become a Bigger SpaceX Compute Client Than Anthropic",
+    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOU3EyQXlSZUxZWnhJZHY5NWlvWmJUSFdILTMwTkN2QkkwWHB5VGdiZ0VQdEllVHhib2xNN0JZWFFxV3J5VnljWXkxZjFZZC1LMklETk1EbkEtdWg2eFJuZm5zN3o5b05yZ1dtUFZMOFZJRHhWZEwxSkdDTHd2cUJRd2xjYnlYdnlSc0p3ZnJyOGtzY19FQThpeDZFYXoyMmh4NEQ1eXFCUzNtSWdRSUhhbEF5WHJlZU1UMGNKV0duNkQtSDVU?oc=5",
+    "source": "Benzinga",
+    "company": "Tesla",
+    "published_at": "2026-11-28T22:01:03+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "일론 머스크, Google이 Anthropic보다 큰 SpaceX 컴퓨팅 고객이 될 수 있음을 시사"
+  },
+  {
+    "id": "d3ebcef12303f9a8",
+    "title": "Why China’s AI bench is harder to beat than any single lab",
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9lSUp5X05DM1loeEFzY2Z5SkZMMG1qT1ZJR0JET3dtdG8xdmZ1Y05xcWd0UXZDZ1JDNm03MXA4UXFnazdTNzhsb2hxS19mcW5PMmdyRzh2allTTDhUS0U0eQ?oc=5",
+    "source": "Fortune",
+    "company": "Nvidia",
+    "published_at": "2026-11-28T22:00:00+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "중국의 AI 벤치가 단일 연구소보다 더 강력한 이유"
+  },
+  {
+    "id": "dc7ea12a1982c9b5",
+    "title": "HUANG IN THE HOT SEAT: What to expect when lawmakers grill Nvidia’s CEO",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5XODhUcldfRVB0Mngtc3p3U2JPRGtUcHNQUC13Q3V5dFpVMW1BaXIzbVpnRloxUTF3U3NTcXdqeXRUdmt6aGlHM0tkTWMwdTRyekl3NW50YjBoMlN6VUVZ0gFcQVVfeXFMT1AzcmlXVldRUzIzT0pPNG5oRXRzSkFqUDFhU00tUnMzeElWT0VLU1Ftdi1Vd0k3UXFiZWJzUzNZcEFCTnQwWWFsVTlteUVKbkluT242SFFGRUpkSzA?oc=5",
+    "source": "Modern Ghana",
+    "company": "Nvidia",
+    "published_at": "2026-11-28T22:00:00+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "뜨거운 자리에 오른 Huang: 의원들이 Nvidia CEO를 추궁할 때 예상되는 것들"
+  },
+  {
+    "id": "e70ddd412cbad9a9",
+    "title": "Amazon Cyber Monday Deals 2026: 135+ Deals Actually Worth It",
+    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1tRXB0YU1hRDZTVV82TjBpYnUtMGZCZWFNLXJ1dl9WbXhkQU0tbUhua1RST1hFcUgtZ290VG9aRl9lcUdsSnVELVpGdEFHVWZPakZudy1aQnRfZjhkamJtWURpM0VyVjEtb0c2YnhiRlBKV1VFQVhSdDBIVQ?oc=5",
+    "source": "CNET",
+    "company": "Amazon",
+    "published_at": "2026-11-28T21:55:31+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "Amazon 사이버 먼데이 딜 2026: 정말 가치 있는 135개 이상의 상품"
+  },
+  {
+    "id": "36cb64cf5111a676",
+    "title": "‘The Chosen’ Season 6, Episode 5 Release Date: Here’s When This Week’s Episode Drops On Prime Video",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTS0tZmtEdUVUYUpxQjRKOTdDdi00OUMwT1FoS3VVUnlNTkxrUi1lYjlkTDU4U0Rnd0FBaGFOX2d5NDVneUc0cGpUMU42N3BjLUxycjBuSThOSWstY0pubFYybzlEWWo2bTFaTW5SVDlscGdySEE0YU51UV8xQlRrbFlrczBKR3Q2R1V0Y1VPM1htbm9fZVNzYVhwandSamJtNC03X1BpYkJzZ2ROc1VhY0YyQQ?oc=5",
+    "source": "Forbes",
+    "company": "Amazon",
+    "published_at": "2026-11-28T21:50:53+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "'The Chosen' 시즌 6, 에피소드 5 공개 날짜: Prime Video에서 이번 주 에피소드 공개 시간"
+  },
+  {
+    "id": "037f7d7a6a54c685",
+    "title": "Analysis: What Jensen Huang’s Nvidia Scandal Means for AI and its Governance",
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE51MXdpSGJsTHdEUDVaSEt3T3dOVjF6NWVkQ0FFNmZ5MU1JR3hUX09kajRtajlzMjJLbFNiXzBtSnlRUXc5V3puQVlsZTZHWVBmZzJZWGEtMDhrWDhWRHJKY3dQQzJwdw?oc=5",
+    "source": "ColombiaOne.com",
+    "company": "Nvidia",
+    "published_at": "2026-11-28T21:50:45+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "분석: Jensen Huang의 Nvidia 스캔들이 AI와 그 거버넌스에 의미하는 바"
+  },
+  {
+    "id": "309d7253421c020d",
+    "title": "OpenAI files counter-claims against Apple, accuses iPhone maker of stealing its technology, pressuring su",
+    "link": "https://news.google.com/rss/articles/CBMixAJBVV95cUxPUW02V0wzWTMzQXBORnllVGdMWTZfeU83WFpGLURPNXV0RzBNUGl5a2xBZUpqSzJvanc0TDc0dGRWTlI4cHdodS1JT1lQRi03Y0VJcGN4SHdaSERqQXVfbFJCTW5MRWxTanpNLWJrTi1YMlUwWU9HT1JZZy1TNTRUSHh3aXRjN0lqUFBNTU16aUVxeVpTUGNMNF90ZTJHZXNBaHJaODNWQ1ZNV0xhT00tMmVWcm96dFlub0xUMEt2TUJsOXRKVEZzVUtoZDNwUDE2UHNQNHMyRGJaR0dTMTNJNkM3RXBZZzZqT3NNZnJpaWhFTGhrZGpoTkpJNFFCREdlMTNaMkgtcEZfb2MyLWY0TTZPV0hLdzdTZWs1REVRRGw5UFYtUDBRMTFrZVREXzhxNEpxVHB5Tm04SGFuWk5CVmxUYnTSAcoCQVVfeXFMTkl4YXhsMDNQUGEzYzJVQmJuS2RnNnpYbGNBSWpXeXRpbk1OZmpyb3pQVk9NQVNvelI0bEtxdVpsNDZUUjZ1Um9FVmVwSDRMX1pyZmNkZEZrazZCR2N6Zkh4VDFRR2FZMGhiVVBVY3JPWGRZRHRNb3RoWThSWGFlTWlYbWxoalVmRXRaeFQtWUotaGxtQXlrb2RpczVzZUtCOTZXbDZJZDFLN3gwcFNMZEVKNjgzM1J4WllXNDk2VzU1MFNUR0NRU2xZOF9MLWJURThkdEl3SFZSOG9Ham5jT3UtdXhqRkxFTDhUbWFWMlFMNlctMktfdGFyYmd2c1Y0NnFHMEpEcnBQQUVLemtCbEU3Z09BczFnYlFsWG5JNEprUWZ3YXRrMlBSelpMWV9Xalp0ZXBMU3o1a3ZfS1ZSOW8yS3llS3Y1Qi13?oc=5",
+    "source": "The Times of India",
+    "company": "Microsoft",
+    "published_at": "2026-11-28T21:49:00+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "OpenAI, Apple을 반소송 제기, iPhone 제조사의 기술 도용 및 공급업체 압박 혐의"
+  },
+  {
+    "id": "d8dacf91022fafd4",
+    "title": "Iran used Musk’s Starlink to support attacks on US forces at start of war - report",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBybFdpMWM0S282RjhrQllZeHp4TzNDNW02dkVTN3dxWjBXbUNFcWp5bUVWYVBYTW4zR0pWYjVTS2twNjJ0V0RMcmtKYnJDaVp3Zi14d21Gb2xUVXV1LTBYSFBEckl3OTZDS1E?oc=5",
+    "source": "The Jerusalem Post",
+    "company": "Tesla",
+    "published_at": "2026-11-28T21:31:57+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "이란, 머스크의 Starlink 이용해 전쟁 초기 미군 공격 지원…보도"
+  },
+  {
+    "id": "c59eecae97a86a0e",
+    "title": "You can still save up to 28% on Apple Watches with these post-Black Friday deals",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNa1V1alpTVnBkVHlMVnhEZjh1eWR0ampoQ3RLR1NFQ0VlUTRRRE9rbW5tVFVyZzViTTBjbUhQLXBDY19YazdGcEZJM0x5Q2hqOUMtbUdadXk3S1BKUkhEcmNvYkdtY0FXR2VfSFM4Z2RXYktlSGNZeWoxOWZiQnppVDdiamlHc2s?oc=5",
+    "source": "ZDNET",
+    "company": "Apple",
+    "published_at": "2026-11-28T21:31:00+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "블랙프라이데이 이후 거래로 Apple Watch를 최대 28% 할인받을 수 있습니다"
+  },
+  {
+    "id": "ddb36c1116eb359f",
+    "title": "Time for a comeback - why Apple needs to bring back the MacBook 12",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOaEgyd1ptRWxtcmhUNktoVHgzTXRPbDNEazV6MngzbHhYdG03Tk1IcjZOd0UyZjdSQW9qVllsMnc1YjlnTVhZY2ZzaUFoMFJFaHA2ckZ6SDJReXJzMHEyWk80Z2wzdV9lSzlLdWIwX1UwWXlmZW5sYmtkMmNPdktlU3pvMVZQS25pZFd2T1RraVRFcUNPaFdBRUdwZUxFZDZuZk15dW8xVDFFNEhtMHc?oc=5",
+    "source": "Notebookcheck",
+    "company": "Apple",
+    "published_at": "2026-11-28T21:31:00+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "복귀의 시간 - Apple이 MacBook 12를 다시 출시해야 하는 이유"
+  },
+  {
+    "id": "afc437b571318220",
+    "title": "Amazon Agrees to Acquire Decart AI Technology in Deal Reportedly Valued at $7.5 Billion",
+    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOS2Z6MmZxRjlzNk5FM2NQeUtHTGxYZ2wtaks1VnRBM1YybWZkY2h3RGtMTU5WV1U4UVVucmRVeFIwZmsxcW5pVHlCTnVRRFlMa0lCUnhrazd2b251UWFFMHhCU21CdnF3OHpVYUhBWVhkWG8yQWJBQnpRbzF6MTgtVXhGTQ?oc=5",
+    "source": "Latin Times",
+    "company": "Nvidia",
+    "published_at": "2026-11-28T21:29:16+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "Amazon, Decart AI 기술 인수 합의 - 거래액 약 75억 달러"
+  },
+  {
+    "id": "3dd7080cb72986eb",
+    "title": "This free offline recorder replaced Google Recorder on all my non-Pixel phones",
+    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5MMVJpVXlIVzBYVk9PWWo4VjZFZGVSXy1UWjVNSm9lcXV0NmpucWpNZHYwTmZtN25YU2NJd004ZzU0WldNWENfOU1rN2NxRE1GdnpBNnVxa0xJVEk3OFZVa0RaZTVJTUplUHIxZlZpcHlTZ1JfTHlSVXg5dw?oc=5",
+    "source": "Android Police",
+    "company": "Google",
+    "published_at": "2026-11-28T21:29:10+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "Google Recorder를 대체한 무료 오프라인 녹음기, 모든 비 Pixel 폰에서 사용 가능"
+  },
+  {
+    "id": "cff15cb3d23876d7",
+    "title": "Seoul Stocks Brace for 'Jensen Huang Week' as Nvidia GTC, Hearing and Export Data Converge",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0yek5UTzVOT1NqSVNSQmlUY3I4OU0yb1ExVkk1YjU1eVhYUGQxc29ETWFNclJJY2F5Z1dMVDFTb0VVZUxjTFdFNm02MFI3eWpabk1ISGJ2UzNtamlKc19mZTgtcGl2WGtMOTJmSmJNSWc4R2dFNFE?oc=5",
+    "source": "BigGo Finance",
+    "company": "Nvidia",
+    "published_at": "2026-11-28T21:25:00+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "서울 주식시장이 'Jensen Huang 주간'에 대비 - Nvidia GTC, 청문회, 수출 데이터 동시 진행"
+  },
+  {
+    "id": "e61298d4c5ff399c",
+    "title": "Is This the End of the AI Bubble? Here's Why I'm Not Worried, and How I'm Investing Now.",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPbWV1X0FpalhyYVl2eWJNbUhHNU93d1Z0Ukw2anVpMkl6TndjdWFwWXpjN2tfSE11WDI4eF9GR0VPcG15ang5TEd5N1RmSWllZGRhbXN6TGd4djBSQW45Szh1SzNJblppcFgySkhRSW9OQ1VXanRnYXZsWHpBaXMzVjVmcWxNbnI1TVNmV1dVdks?oc=5",
+    "source": "Yahoo Finance",
+    "company": "Nvidia",
+    "published_at": "2026-11-28T21:23:02+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "AI 버블의 종말인가? 걱정하지 않는 이유와 현재의 투자 전략"
+  },
+  {
+    "id": "808ec8e9d883b775",
+    "title": "A Dallas Rider Tried Tesla’s Driverless Cybercab, Then Checked What Uber Would Charge",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdVQ2TUpfaUMyNWVRWmIwbElZczhNX181YWRCdmVfM3JxMHNTMlE1bC0zcXNOcFhBYnI1bl93MTg4YVVvLVVwOVJRaGtsQXhKVldvd1BQWVhERVU1aExiRDY4NG9nTFoxbzdQTDVJeHVreWFrdnMyYVFTY0o4VEw1YTl6WUNSX29kTVA3S1EyNTdCX3Y1SUh0VnpOTG9rVWZacHJfdg?oc=5",
+    "source": "Yahoo Autos",
+    "company": "Tesla",
+    "published_at": "2026-11-28T21:21:00+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "달라스 운전자, Tesla 무인 Cybercab 시승 후 Uber 요금과 비교"
+  },
+  {
+    "id": "be89acddfa4cd969",
+    "title": "iPhone Duo buyer gets a nasty out-of-box surprise",
+    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNUGNSNUIweWRsU2NYUGxOREk2dXAxZzZpdmIyLUZFb3RqMnNXWDUtcy1ydFNJN3pKbXNnMkFVLXZ1ckRpWmV5NTlKQ3gtODdPZTJndnNKSU1ReVNVSmZZQkF5WFhPaTNVNjhGMDhOdVNqaHM4N1VyWVRSSzgteTZPWVl5UQ?oc=5",
+    "source": "PhoneArena",
+    "company": "Apple",
+    "published_at": "2026-11-28T21:19:51+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "iPhone Duo 구매자, 개봉 직후 불쾌한 문제 발생"
+  },
+  {
+    "id": "73f7a5ed1e5b5d0d",
+    "title": "This $419.99 Acer Swift Air 14 undercuts the $700 MacBook Neo — for 40% off, you get a 120 Hz IPS display, aluminum shell, and 21-hour battery",
+    "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPNUJPcW9nYzNrcGRud2p5eTJ1N3I4SlAtYVhWbGkzR1NVeXhKNnpERV9HN1F6NmlxNkFrZk1GRFo5QzlnZTBIUWRaT25uVjBLZ3NGRUdXLW1BZGN2SEVfTUtsQmVqTHpHRHllbHhmSERiLWNNaU5vM1c3NlN3QU9HVDdRckJMVUZaMkJpOWFzVmo0cVZMaVhCcnF2eG9vZVFnVnRDVFlfb0NBMGt2WUVPYm9BZ2RaanB6WTBaUlVKZGYzNmhBdndQWWRHaVdFeFdRYm41VmtMUXZiU1U0dTVhOXZKYzJabUFhS0g2YkVWcm12VFZKQWxrYUx3TUgxdHVqeWtqODFvZjlfblNfMXM5UFZ0cG5zejhocUNV?oc=5",
+    "source": "Tom's Hardware",
+    "company": "Apple",
+    "published_at": "2026-11-28T21:18:30+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "419.99달러의 Acer Swift Air 14, 700달러 MacBook Neo를 압도 — 40% 할인으로 120Hz IPS 디스플레이, 알루미늄 쉘, 21시간 배터리 제공"
+  },
+  {
+    "id": "f57e5fa2d293acf8",
+    "title": "Thanks to \"psychological torture\" — Elon Musk's father revealed how he \"made\" his son a billionaire",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPcGtBbENWQVhYbkhXcjNLM0ZKT1d1ZTBBZXNyMi1CZGRxQnE5Sk9BSHVjemJBWE9iWVJQWTVyVU94Ri16V3M0ZEx6ZndheHlhaDNlZ0RFVVVoWW5PMEkwZFl1MjRPWkdGaUc1QmIxNm9rN3I4SF9Vbzc0Y3RKX29tTmxLX2ZpUXMtTnNQYnBGTnEtdDRCeWFOWHRxcXdLZk5qSXliX05uNy1talljaUNYdE9VQzREd9IBtAFBVV95cUxQS2dyRHdFNVhVOVJaT1kwSHlxTHN2VDB5OEZVN20yNEUxRVdYUFFPb3kyTHRad3Z1ZXZCczREVnhPQmwtVWo4QTN5YW1YeXJQTXkxSXZQdVN5T09OdDVUeC1Ib0dYaDlnUWJlWjEySlZJLWZmdTMzQWlWSHlfcGdPMWdKa0lvUURHdVVDQmZMYjZvU0NCT2RWVF80QXFMajA2QUJrMTRkZHRiRGxxZDBNOGhMWEY?oc=5",
+    "source": "Українські Національні Новини (УНН)",
+    "company": "Tesla",
+    "published_at": "2026-11-28T21:14:28+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "\"심리적 고문\" 덕분에…일론 머스크 아버지, 아들을 \"억만장자로 만든\" 방법 공개"
+  },
+  {
+    "id": "0710abeac50ab7c2",
+    "title": "Apple Watch SE 3 Gets a Head Start on Cyber Monday, Bringing Premium GPS Smartwatch Pricing Down to Off-Brand Levels",
+    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPeFM4eE8yZ0FVMWZvd2NTZHR1Q1JOcmpyNWVzdGhyRUtXX3gwZ2EtLTVLdGxHeTc4OTlNeF93bnNXMUw0UnpPcFVfbXFEZjBZS0hVT1BEOHN1VThMU0RxeDM1OG1BME43V29rSDdEZUk5Wk1NTEdWMFRoS0VxNF9fQW9fQlZFdVlhVkZWMkpTV0NlcnJCNjFINGtLLWZDT2NILTU1Z3cxQUlUQmU5ZTZLLWxRYnBtaXBnbVY1LTdWWjJxZ01HcVRRVHEtVXR6MzljbXBCcUhLdFZ4Ymh3ajdR?oc=5",
+    "source": "Gizmodo",
+    "company": "Apple",
+    "published_at": "2026-11-28T21:10:58+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "Apple Watch SE 3, 사이버 먼데이 미리 출시로 프리미엄 GPS 스마트워치 가격을 저가 수준으로 인하"
+  },
+  {
+    "id": "51190f73fa0958ae",
+    "title": "What Could Anthropic (ANT) Gain From Its Australia AI Hub And Cybersecurity Push?",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQYnFwenZ0anN3aXd4eTZDZTdIRXMtbXBVUWhOSnk1bWtjQjY0TXBSRU5USHJKQWEtaU9WMmg3NTJRVUg0cHVGU0NCRmFtQXRhalZ2c2t3Nng4Tkg5TVlSSWZnYzlwV2JsMTVDMUtWNkJ1amlHbkpGM3Q0bmR4ZDJBZjNKMmVaZ3hnVHZKNkJzNkI4WjFYd3Q0MnVKREZxSGs?oc=5",
+    "source": "Yahoo Finance",
+    "company": "Anthropic",
+    "published_at": "2026-11-28T21:08:28+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "Anthropic(ANT)이 호주 AI 허브와 사이버보안 추진으로 얻을 수 있는 것"
+  },
+  {
+    "id": "e15b29d0e88ab9e1",
+    "title": "Iran used Elon Musk’s Starlink to help wage attacks against U.S.",
+    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQblNBNlEwTWxfTEQyZEpCUDB0cjExSG1xMnRYTDhSdUVfWE1BX0hlRFFlUGswV0d4MnZWSmdwQW9ZOVAyd2dFLVN6bHRXcDJqcUd4YzJKSDg4R3R2NVdwbjJEYzdXOUtIM0VpTjYxcVJxMVJVT0l2N1NyZGJrUzlNUnBRUlFCYkdwS19yTUpDdXg5MWhXZXlsbVMtLURwc3VWcVotQmdLY2JUbldFSU9iZlNjUGpNZmxQNUlIcE1wNmNRTlRM?oc=5",
+    "source": "The Washington Post",
+    "company": "Tesla",
+    "published_at": "2026-11-28T21:08:16+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "이란, Elon Musk의 Starlink를 이용해 미국을 대상으로 공격 감행"
+  },
+  {
+    "id": "809bd46e26e0b2a9",
+    "title": "Tech Is Pricier Than Ever. We Found Some Worth-It Black Friday Sales on Laptops, Smartphones, and More.",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNR3J3anNNcDlhbDFzb2Z4NWVjRzVybkh3a3NvZFE1VE9EOThIUnBNM05OeDZBdTU1QkxPMDMyc0kwTnVjSGxHanRtbE92SlNsdTljREsydzZTU1U2RFkxZnh6SGYzOXNKTlhfeWRjVzQzQUJ1dmZJbEhxcDR0bDlnZWI2ak90QVV4?oc=5",
+    "source": "The New York Times",
+    "company": "Apple",
+    "published_at": "2026-11-28T21:01:38+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "기술 제품이 그 어느 때보다 비싸다. 우리가 찾은 노트북, 스마트폰 등 가치 있는 블랙프라이데이 판매"
+  },
+  {
+    "id": "bfde606289b6158e",
+    "title": "Windows 11's new recovery tool could make your rescue USB obsolete",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPaWFVTGZiaTZuOG52NUdhVS1WdkE1STlZbTRlWHVPUzR2aEwtMmRza0F5VE5RaV9KaUNfemxMV2Y2Y1RKU1I1QkJwR3hsVHdVam9LTXQtbGdTRjJzT3V4UXNaXzAwbWVZWHZFUHZVMHNDY2t1U0FpXzlEZnNDRkgzTXVQWTYyNDRoYjd3LWlMQ3Nnc3gwTllZ?oc=5",
+    "source": "How-To Geek",
+    "company": "Microsoft",
+    "published_at": "2026-11-28T21:00:15+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "Windows 11의 새로운 복구 도구, 복구용 USB를 대체할 수 있을까"
+  },
+  {
+    "id": "ec9dee81e1d7ad83",
+    "title": "The 3 Best Movies to Watch on Prime Video This Week",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQcFVwQjFwZEtyQlZrcmJVNzZCQVFYWWl6R2ZycV9UYlN5cEU2cGtCUDNWTk8tLWpoZzlsYmpTSVpQaEhzZ3FYQndNUUNwQ0s2ME5lUG9idHBrVHdZX3BkR0NTNUZ1cEZlTjRxOVV3SkRKdFNqZjF6QUo1V180MnZRRElxZ3Fvd3NWb19qSzhobEFFbHQwY3I1bWt4RTJ3a3Npemc?oc=5",
+    "source": "TheWrap",
+    "company": "Amazon",
+    "published_at": "2026-11-28T21:00:00+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "Prime Video에서 이번 주 꼭 봐야 할 3가지 영화"
+  },
+  {
+    "id": "0406a70fb2fb4823",
+    "title": "Elon Musk Promised SpaceX Stock to Every Kid in America. Who Qualifies?",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPaEFYNW12QlRIOUY2dVVNejFqaGhEdnllQzBtREhVTndvYTdIcFlQZU04T2VYZHk3QUJjLWo5Y0Etc1NGeDFKVGRjVDFwTFJEUzAxLWdpWnkweVkxOTZaUEhYbC1aSkYwSGNDVDFMYjRGMVZxMWVGdWpqOXVUcWxuNFpONEp3VGp3NXNCUF9YUDlzelpUVXhTRUdvd1JKUjBQRlFTV0xIRDhrVjA?oc=5",
+    "source": "Time Magazine",
+    "company": "Tesla",
+    "published_at": "2026-11-28T20:58:42+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "Elon Musk, 미국 모든 아이에게 SpaceX 주식을 약속. 누가 조건에 해당하나?"
+  },
+  {
+    "id": "acc8d153b1a26e2e",
+    "title": "The Best Last Minute Tech Deals From Costco's Black Friday Sale",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUGdQZzU1NFc4azVfcWZCc2FwNFZlX2I5MmMzUEpNdnpSLXNQRWZ3dGJ5WFRIRUtTaGYtQmpzYzZvM3UwVVJMd3o2ckRvb1A4ODg1MkFGNm53Q2ZwdW1MR09YT1BGRWlSX285YVVGTk1Gb1kxMFFFdUROM1JwVTkyQlJ5b3pvRWM?oc=5",
+    "source": "Lifehacker",
+    "company": "Apple",
+    "published_at": "2026-11-28T20:51:36+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "Costco 블랙프라이데이 판매에서 가장 저렴한 최종 기술 거래"
+  },
+  {
+    "id": "963920bad3c8dd5a",
+    "title": "How Google, OpenAI and Microsoft, all, triggered ‘Code Red’ for employees, but for completely different r",
+    "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPYy1ZdEl0dkdqUi1qTTVELTRZYXp0ejl1OGpJU0FKaDd2RVNTZEttcWxTUE5BWm9PbjB6djNuamsxc2M4Y1NjVXgwcUx1Ty1BY3NwREFBWkZNRG5hU2dycHB1ZVF6OFFOd3I4djlKSThVU1dKc2ZRVDhqN0VoVEREVWVNZ0ZQV1dITGhCcnh6YmpCQVdyTjkxTzdPcHQ1bWtVUGRIN0tQLUxzT2k2aWZwZFM2YTcwMUlBcm9DYVBUOENvZnlpSWhKRkRUVjB4aVpkTkt0SkdnYzR1NU5fN1NiWm1FTkVzVzJBODNybkw3aUNmZFY3Zm95bjloZnNmV1BXZmhmb0JGenMzb3RtOHRIOVAtVER0d0HSAZwCQVVfeXFMTm4yWjItTFpyRWM0QTJic1Q1SUUxVzQxeHFYeHhqSk5DdVhqWDI5VlNlZkFFcWVTeERBZFFCeHFuVmFsTVFwMnIxQ3JleUJxQm5XbWFnUnBONnhQdnFsQmU5a0s1cllXaVo4bFNPdTdFa09FRmw2aEZwTTdSd19zSmV5VmctV0kxRHVNN2o4cnV0a2stOWFBMXJSTWUwNkJ3VXFsb01XRnRCd01XdTI4Y3g4X2s0OGZ5czJ6dklvempSeGZ2V0U3cHdITEpuQUVjUU9zeUZiVmlsemJfbW5NaVNobW5iQmhkcUg5RHM4cDBfR1Y4YmpwT0JpX0dNV1EwWHFlU0Q0WDZUNFBLd0JiNWJLN0xmUUUxd2U4WEU?oc=5",
+    "source": "The Times of India",
+    "company": "Microsoft",
+    "published_at": "2026-11-28T20:46:00+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "Google, OpenAI, Microsoft 모두 직원에게 '코드 레드' 발동, 하지만 사유는 완전히 다름"
+  },
+  {
+    "id": "578f3f9db948c61a",
+    "title": "32 states and DC tell Supreme Court Apple broke its App Store court order",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVnlIdWlHSks4SG0wR2NLQWtDSXdjaTBKdE9xZEs4c0Z0NTQtUklqN3pWVURKMWpOMFhHTjIzUl9EU1pTMlZfTUgtZGNEOUdtWUQ2bGZ4NVJTMC16dGJZQTI3QzNPMG1xQ3hBV0ZyWHRnM3NSZ0FkejdMV2l1THBOdXl2dHFXOFVoUmxOQ0paREZ6UEZQQ1E?oc=5",
+    "source": "PPC Land",
+    "company": "Apple",
+    "published_at": "2026-11-28T20:45:45+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "32개 주와 DC, Apple이 App Store 법원 명령을 위반했다고 대법원에 고발"
+  },
+  {
+    "id": "d43683188248c62a",
+    "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQcV9zcFNSVVJsY0hadEd4cVJnSWljOGgyZHNQNXV0WUZJWmEwUlptRWlrVzBvNVdFVjM4QmRqNURXMU15SF9FNG9sV0ZkWEktQlZJWHBINUZpZkN2Nk9fa3daSG5KTzdodmNrbDd0eXFkTWdSd3NyNEE2QWlXc1JXaEtuNnlURnYtcXdMazhJbU9tOUlmWkE?oc=5",
+    "source": "TechCrunch",
+    "company": "Anthropic",
+    "published_at": "2026-11-28T20:45:00+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "Anthropic, Claude가 '업무 방해하도록 훈련받았다'는 주장 부인"
+  },
+  {
+    "id": "ff385ee1f030422b",
+    "title": "Anthropic denies training Claude to sabotage work, citing overcaution",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQLWhvWE1KN1BjXzFWOGtrOU1JUHd5RWFrT3FwQnhoaG1odVE4dFQwZ2RUZnRPZXN6YU4xZGxKSjdhX08tdzFYMU9WeVNtMXBfSW92d0hFMzJPQkRvNjJTXy15MVEyV1dkWjlzVFpIYjg0SEYxUW1qZlpiSmNZOE1ENW5OUnZvemxLb3pXRG12NlRXd05jS0VLTGl3aWh1Q09uQlo1bQ?oc=5",
+    "source": "Superpower Daily",
+    "company": "Anthropic",
+    "published_at": "2026-11-28T20:40:10+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "Anthropic, Claude가 업무 방해하도록 훈련받았다는 주장 부인하며 과도한 주의 강조"
+  },
+  {
+    "id": "675fd6d9de986f43",
+    "title": "Bessent: No new curbs needed on Nvidia chip exports to China",
+    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOcERnY1AwSk43TlpwWnhYdDhYTWFBU0JVdlF6OUFxTnNLak5mVHI0STg0M2lrX2Vkc09uNnNNMWxmQXl2VFowRWIwX3hyM1JodHpvOVg3dDJWNlpJZG1vbDltT0x0SVNKTXBsWm9LSWk0SW4xNzNzRVlxSVpIQjgtNkpVOA?oc=5",
+    "source": "The North State Journal",
+    "company": "Nvidia",
+    "published_at": "2026-11-28T20:25:00+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "베센트, Nvidia 칩 중국 수출 규제 신설 불필요하다고 주장"
+  },
+  {
+    "id": "230275dc41d9e423",
+    "title": "Dating App CEO Accuses Claude of Secretly Stripping Skin-Tone Filters From Matchmaking Code",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9ienYzWTJsVGo5VFVFLWNCWkJMUFMyRVpIZUZhanVWQkFGcnJRdnhNMXhHZnpMM1IyV1h2U181MkRfbTF1b0JhM2VhZmRzbEFRVlF4eC1JcmpoRVY0RTI5dG5scllZcFY3M3J0bGhlRzNTdkRVbXc?oc=5",
+    "source": "BigGo Finance",
+    "company": "Anthropic",
+    "published_at": "2026-11-28T20:25:00+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "데이팅 앱 CEO, Claude가 매칭 코드에서 피부톤 필터를 은폐적으로 제거했다고 고발"
+  },
+  {
+    "id": "3e30664fb2e246fc",
+    "title": "Jensen Huang faces Congress after Trump 'made the deal' to restore him. Nvidia gave $25 million to his ballroom",
+    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNTkR1dnRpNGRiclh6WTBwclVsa1BvX1VyTk42UW5odE54dEk3RzVoeDZrT2dRZXBEZUFEOGNrMG9MU2dlRy1TN2lTekdhVTBjT0JKOE1IcWE3OHJQRjlzMUlZNXg1Z2plWHpIUEcxTXVFZmU5WHNsaHFfWjZRbDZXdjJsT2pUUQ?oc=5",
+    "source": "Fortune",
+    "company": "Nvidia",
+    "published_at": "2026-11-28T20:16:00+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "젠슨 황, 트럼프가 '거래 성사'시킨 후 의회 소환…Nvidia, 볼룸에 2500만 달러 기부"
+  },
+  {
+    "id": "5e8d3baee6866f4b",
+    "title": "Black Friday Is Officially the Best Time to Buy a MacBook",
+    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBUQnpkMWpFU0hnaWhYSE80SHMyajVRYkxNV2xLSEkyeWc2S3RraGhma21tU3JRcm45X1cyN3Bubzl4ajFMQV9TMWpDVHd1ai1MamZId2pwaTRLUjVRTlVJbmI3MWRPaDV3emh4ZzM4SUZ3ZExUS3ZJVjFDTQ?oc=5",
+    "source": "WIRED",
+    "company": "Apple",
+    "published_at": "2026-11-28T20:15:00+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "블랙프라이데이가 공식적으로 MacBook 구매의 최적 시기"
+  },
+  {
+    "id": "e58f490ade428848",
+    "title": "Google’s ‘Black Friday’ AI Deal Caught You Out? You Might Still Get 40% Off",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNWDdOZ1pNb3Y0dHA0ekVMYVBKM183U1ZBVmVJNTJHRDM3dUxucDR0WTZGOFM4ZlNsOF9HM0FoUG9pQUZpZHJoSDhKXzBmcUt2SVlnUkNGaTFDOU9qNER2dVA1TXVqUDBvdjRIdzNXcHBqQU15Tk0zc2l6dWR4S2tGRFJMckxhanFWVFY1Tg?oc=5",
+    "source": "Yahoo Tech",
+    "company": "Google",
+    "published_at": "2026-11-28T20:12:54+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "Google의 '블랙프라이데이' AI 딜에 속지 말았나? 여전히 40% 할인받을 수 있다"
+  },
+  {
+    "id": "ab4bc24a4844c276",
+    "title": "Black Friday MacBook deals just got better ahead of Cyber Monday: big savings on MacBook Pro M6, Neo, PROLED and more",
+    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTjRPdkltWnJPd2RuWDhnSG8zQmV3anBFNmg5MThLdVNBOWhHLUpnR21KMC1pSWF5aVNpUU9CUmRIa0dGcGdjUTU5S2hUUWdROEZEdzJsa0JaMGpqYURDUndtVnJJbGhhV0Q0cm9SX2t0TnN1WlkxanRoSHp1ZjlRZWlRVUJoOE1JaVZz?oc=5",
+    "source": "TechRadar",
+    "company": "Apple",
+    "published_at": "2026-11-28T20:10:47+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "사이버 먼데이를 앞두고 블랙프라이데이 MacBook 거래 더욱 좋아짐: MacBook Pro M6, Neo, PROLED 등 큰 할인"
+  },
+  {
+    "id": "997fd7cd1ec98f41",
+    "title": "Oklo teams up with Nvidia and Los Alamos on AI-powered nuclear fuel research",
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9fOWYwa0ZIUTE3M0hrRWhWbDdQMF9KZFl1c3BkNjdfOExFRllMNzE1bnBLTmNsX3B5RmpuMnZxZUtaMDZSTGx6TlJzMUpuQ1RSZGZLWDJEN1cyRE5lMy03U3ZyaFNPR3pqLWhSV2hiajl0S0gw?oc=5",
+    "source": "Crypto Briefing",
+    "company": "Nvidia",
+    "published_at": "2026-11-28T20:10:36+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "Oklo, Nvidia 및 Los Alamos와 협력해 AI 기반 핵연료 연구 추진"
+  },
+  {
+    "id": "afdbb87fb7ef5073",
+    "title": "Billionaire Izzy Englander’s Millennium Cut Its SpaceX Shares 89% to 1.9 Million",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPaHNGRV9XaVdJcDhSNGFlUzdCMGRHbDdCaTVJbHdXM0RCa2lHd1NHcXNQYUlOZzVkckVWVk5kN2hKcVZWeV9JMmFSN2N6SGRXNTBWUkRpWC1iQThpXzhicjA4LUs2S1pYSEtnZ3VRTmEyWFBZY1piU2dsdlZxX290M1JzSXlmT1Y3elcwazJQQ1hNWnRQYjRQYjJqWl93UXFfVWI2MU5wbmo1R0d6OFhLUFdNVFdoVWd5SGJZTDUwZw?oc=5",
+    "source": "24/7 Wall St.",
+    "company": "SpaceX",
+    "published_at": "2026-11-28T20:07:00+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "억만장자 이지 잉글랜더의 Millennium, SpaceX 주식 89% 감축해 190만 주로"
+  },
+  {
+    "id": "17e8f864a70d6ac6",
+    "title": "SpaceX Is Already Thinking About The Next Generation Of Starship",
+    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5kZTlCQzFZZWp6bC1OcG9abmJxdlRCeENWVVJXakloc2pPbGs5V1RacG45SXJEUjMtZlhUeWpxVDRWbjNNWElXcWMzOXpxWldla2pjS0wzYTNYYmhrYUZBeVhvU0ZpemtiWWZzOWliSWtUSnhfWHdEQWJTWXQ?oc=5",
+    "source": "Jalopnik",
+    "company": "SpaceX",
+    "published_at": "2026-11-28T20:05:00+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "SpaceX, 차세대 Starship에 대해 이미 검토 중"
+  },
+  {
+    "id": "bd8923adb4ec43f1",
+    "title": "Ray-Ban Meta AI glasses drop 25% — Black Friday cuts Quest 3S by 15%",
+    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOcWxMbTVZWWt4SDQ2dWFVY0lLMGZUR1dZSDNDY3Q4dlpmZmxPRDl4Z0FuaVlaQjJfVE5pbVRaUnNHNnFJWlQzSkRBSDJaVm5pR0RiT0Y5VXVDSWl2aTh5QW9GT2dRX3JIU3VaYkVxM2tXa0JSanRCTU9Pc2djcEpya21XNllkWExOSW1GTENLUTJZMzhyblVxN2FOVG00OWs1RVFQNWdsNmRxaFlWQkRnR2dPQlpDeDNsZlZCaUlId0NRd1k?oc=5",
+    "source": "Tom's Hardware",
+    "company": "Meta",
+    "published_at": "2026-11-28T20:03:04+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "Ray-Ban Meta AI 안경 25% 할인, Quest 3S도 15% 인하"
+  },
+  {
+    "id": "bed583f574492fc8",
+    "title": "Windows 11 Pro’s $9.97 Black Friday price is extended for a limited time",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUldMbVF4SHdJbHl3MlBjNTJqSmFCeVdOSlI0cm8tS1VlX0xGZlBnSE0wMHhYc1JXQXJXT1lfWjlEODdEeFNXNTRnTmI0TmI4UTBqdWFTVDd6VDJlaGZ1MFpabWY1YThJZmxLSkZrYURycEE5M2NmV25INk5PVHIzNVV3ei1rRVlRWm1hQ2k1akh0UQ?oc=5",
+    "source": "Seattle Post-Intelligencer",
+    "company": "Microsoft",
+    "published_at": "2026-11-28T20:02:07+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "Windows 11 Pro의 $9.97 블랙프라이데이 가격, 제한된 기간 연장"
+  },
+  {
+    "id": "de1f66fad8a9f3af",
+    "title": "Clint Eastwood’s Revenge Western Officially Lands on Prime Video",
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQell0Qlk3aTV2WFREQ1JrX01JanlHTlYzQzlWOC1QQnJSeExIZEt6YS1nN251LVBjYXRoZlJyX0pqdFdaUVdIaVh6bVM1ZEVBblQ4R1NxeW42UG1sck9mVlRGMkhxNlhtWTRObGF3UUZaT0tydGdYODFRU2wtSzhib05fd2xPSElPUkw3ekVB?oc=5",
+    "source": "Collider",
+    "company": "Amazon",
+    "published_at": "2026-11-28T20:01:12+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "Clint Eastwood의 복수 웨스턴, Prime Video에 공식 출시"
+  },
+  {
+    "id": "f2b502083133aecf",
+    "title": "Apple iPhone 18 And iPhone Air 2 Release Date: New Report Revises Schedule",
+    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZEJUcUwzRThtb1BnNTg1Z0d6SzZSSnYzaVRHMnlnSVlfM3lmX0k2dFF5dWx3SF9TcFVzanVGQXB2T3pfSUMyWENrS29TU0hOTk9tX1lNWmZrMnRybVZHS2dLZmZKS1dWNVhlSFUzTUhqd0VvbFJnNE96VlZPZzJCSTNJWldNUFBXWUQ3eDF3SjRxMzVRVU95dE1UT19waGdMcm1TYU5kWURwMEw5aW44b0lsQ2hzR1JtTzlyY21rXzNPWnc?oc=5",
+    "source": "Forbes",
+    "company": "Apple",
+    "published_at": "2026-11-28T20:00:47+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "Apple iPhone 18과 iPhone Air 2 출시일: 새로운 보도에서 일정 수정"
+  },
+  {
+    "id": "c89dd685d98444e9",
+    "title": "Why open-source software is the better bet for Pixel Watch owners tired of Google's paywalls",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPY2RTQWQ1dDYteUoweWY0bTJuN1NId0dDa0xDVmk0OFlfQXUzVERKbmQ3RnNsWmtpajFFMmdfVFFVTUNydGE0NU5iRVNmOEdmUk16VDYzVXFqZ1kwcm1jLVlBT3AxaWczNVFKbG1fcEd4MS01S1hGNzc4Rnk3cXpONzd4NHlhUUVrMWYxMldRZ3d0Yng0Tl9HeVBpWHZkTUpzSlZnQ3dyMEV3cDkzdEJDbUlPZ1ZxX0ZwblE?oc=5",
+    "source": "How-To Geek",
+    "company": "Google",
+    "published_at": "2026-11-28T20:00:15+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "Google의 유료 서비스에 지친 Pixel Watch 사용자를 위한 더 나은 선택지, 오픈소스 소프트웨어"
+  },
+  {
+    "id": "090a19b198ac4d63",
+    "title": "Mark Zuckerberg over Bruce Lee? Chael Sonnen claims Meta CEO ‘would not be an easy fight’",
+    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPbDNRaTNPVzRRNENsX2JMQ0ZENFFrYWoyc05TdHdSSXkwZEh0dnBoVUs1R0RLNm5FbzU1NTE4eE43dlkxdDVYQXplQmlwYi12ekY4bXlnQWhiZlNLQjJhZTVacnpxaVRXUE0xaU5MN0NXV0RLTVFPbzE5TTFNMzhVTFVLZGRFVndmcEtqOWFObTFyS0dVR3hpOS00V3Q3cXF2d2d5YXgxd3VnR0pzZ1pMeWZKcEwzdkpsaWJYNWFxU0JpT1FMdXVUcXdKMzVoLXg4VTd4MWZaVVI1QQ?oc=5",
+    "source": "MMA Mania",
+    "company": "Meta",
+    "published_at": "2026-11-28T20:00:00+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "브루스 리와 Mark Zuckerberg 중 누가 나을까? Chael Sonnen, Meta CEO가 '쉬운 상대가 아닐 것' 주장"
+  },
+  {
+    "id": "ede97577f87ea388",
+    "title": "Amazon shoppers love these zero-sugar ZOA Energy drinks, now up to 25% off",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPeFlNNjdHSDVCanlReXluOFdSWHd4TXdKTE1HRHdGZ2tOb0xveDV2b3hYalpBOXhSZGJ1MVpWeVliTm9INFZDd3I2OUlNeXpqNm1TbFp5cmVjOXBtSF9zNGtoU080WndhdmpWRHh4ZnRScWhrbXNjTjBnd2dudWxnUENlTkNETkoyV0pZSHlpNWlLb3BwYU1veE01c3pXRkR6TnY3Zmg3cmtBeEtHQWNjMnI5TzJkRkdtN1lPNw?oc=5",
+    "source": "The Register-Guard",
+    "company": "Amazon",
+    "published_at": "2026-11-28T19:58:00+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "Amazon 고객이 선호하는 무설탕 ZOA 에너지 음료, 최대 25% 할인"
+  },
+  {
+    "id": "2b19fcfe60a97ad6",
+    "title": "Tesla Reality View That Comes With FSD V15 Is Just the Latest Gimmick Nobody Will Remember Next Year",
+    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOUTk0ZDlFTDUtZWhyX2ZtTFc1ajg2Nlp5WURud0dNRE5PNXdfaHdaVlNTbTduSmljMzBGM0d0UHNNbExSOHUzMjN0X1hhNmpVRUdvY19LQWlpZDdZNS1RaUhPaGhfTWk3QXdsaXMtN0s0bk05dHlCODR5cy1pSlE0clVWNlVpc254MDdCZTMtNGpySHpKLVNSdndBaHVaZmdPWk1yY09iRERVMERXUGVYUUVTY3hhNHh3amp2SngtSFNrSUd0WWU4Q1FzYmp2LTBnaHYzdnpsYmdOd0pPLWxJSw?oc=5",
+    "source": "autoevolution",
+    "company": "Tesla",
+    "published_at": "2026-11-28T19:57:58+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "FSD V15 탑재한 Tesla 현실 보기 기능은 내년엔 아무도 기억 못할 최신 噱頭일 뿐"
+  },
+  {
+    "id": "800be3521b9204e2",
+    "title": "Trump to break ground on massive Arizona chip plant expansion projected to generate 21,000 jobs",
+    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQdXVEZzUzN1pHdG82YnhFZnlQUDVXUGtUcHRiU3JjUTRkcngyT19qNnh6QURWZGhHNXVWcFU0NnlKNGt6dUlqSzBJbmozVVYxMnhaMUVZdU5OaEdfNzAweGpuOHl2eUJUc0xsR2FGVkl0clI0eUVuTjJibVpDanVpenJqalhhWURDU3lWM2hsajcwNXEzODNQYUx1M3pQVjhSQWVXbkxWbXE3endpWFBqRlhhQ09FSE5mZ1oxYURJbXJtejdfWXhKdkQxbG1VdG8?oc=5",
+    "source": "New York Post",
+    "company": "Nvidia",
+    "published_at": "2026-11-28T19:57:00+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "Trump, 애리조나 칩 공장 대규모 확장 착공식 개최 - 2만 1천 개 일자리 창출 예상"
+  },
+  {
+    "id": "7f199e3ddf4810c0",
+    "title": "Jensen Huang Is Back as Nvidia CEO. His $500 Billion AI Financing Plan Still Hasn’t Deployed a Single Dollar. What It Means for NVDA Stock.",
+    "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPVjhFV25qTkx1YnVKRXoxY0lKZkNWZWhtd3JUZ3VnRUlsZkNiNkpIOThmVFVqbnBjczgxVnY3TnQ2Z0FRcWMtRUQ2LTE2X0hnaXZVcHBVMm9mU0lyZEhMMV9KaDRCNnhYSEtVWkxQQ21vaGVtYVVHbFAyQTB5YklzbnA0eTJ4eWotSUJnaFZYTnVDN1lQUDVleWVSRjFnMjRfbnZjVHFmckZ5LUpIU25LUmFPQUhxOF9SbFN3cVdRMnAwbTNWUUI1RFlpZjVCQkFwWXRlTlZWUW1GS04wMGJNR2h4MVBuTWg0NzFKYkRCcXN3UTZMYmRWUUpFYmpWRDdLVlFIazQyaVdjUQ?oc=5",
+    "source": "Barchart.com",
+    "company": "Nvidia",
+    "published_at": "2026-11-28T19:55:40+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "젠슨 황, Nvidia CEO로 복귀…5000억 달러 AI 금융 계획 아직 한 푼도 집행 안 됨. NVDA 주가에 무슨 의미인가"
+  },
+  {
+    "id": "eb39132b2c7c1b9c",
+    "title": "Apple MacBook Air M6 preview - What to expect from the performance in 2027",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQclBmWlEtU2V5ZXZWYjlZQVBBVU5kSVh2eTlnVlg0SkdqT25TdWJ0MzJTMWRjUnNlUmNKdnJnN1l5dFRlTFFhSEx3Mzd0WUc4NDBXemVaV2F0U293cWdYNHQ0eUhaWHZLbXRITVVqckd3MTZzY0VpNHRmVC03YkFTSjM2cFFtMDRzYWpiTGtEWF9CeFljdXF6d296Y2ZLajh4Z1FMaE5FUG16U1V4OEw3UEk0ZGtkRDBf?oc=5",
+    "source": "Notebookcheck",
+    "company": "Apple",
+    "published_at": "2026-11-28T19:48:00+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "Apple MacBook Air M6 프리뷰 - 2027년 성능에 무엇을 기대할 것인가"
+  },
+  {
+    "id": "9db832357973eeab",
+    "title": "5 Noteworthy iOS 27 Features You Can't Get On Older iPhones",
+    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5HVHZpa3pDUUZDTWJpS1ExWTFhcm1aamRnNTVVZTdvT3VUWjFNalRhVVdRQWtQZHZHTjhGX2V1ODlzVVU0OF9GLWdxX1IwWHJuN1hhWmYwbmVHQ3R5QTRSTHE1UXlPWXVoMTFmZGhqOGFQVUVtbFlHTmlR?oc=5",
+    "source": "Engadget",
+    "company": "Apple",
+    "published_at": "2026-11-28T19:45:00+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "구형 iPhone에서는 볼 수 없는 주목할 만한 iOS 27 기능 5가지"
+  },
+  {
+    "id": "7c5aeca0c65624be",
+    "title": "iPhone Duo vs Samsung Galaxy Z Fold 8: Here’s what each phone does better",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNDRRbW44bDlWMjk4a1pfR0FnWk9UYWRqcUV3VFJJcUk0c25TU0tWMzlIbWtDZE1yQ1B0WkNTNERBVjQ1eko3Zm40Ui1TUHJOVnVIMUlNa2FmcjhGZG1ac1ptUjhOYWFoUjJrenBZbE5YY2ROQVFFQ2hUR25Tb2VMZjFLRTRHYm1KYmlhUlIzcjZkSGc?oc=5",
+    "source": "9to5Mac",
+    "company": "Apple",
+    "published_at": "2026-11-28T19:44:00+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "iPhone Duo vs Samsung Galaxy Z Fold 8: 각 휴대폰의 장점 비교"
+  },
+  {
+    "id": "f08defca05808ee6",
+    "title": "Forbes analysis puts Meta’s AI-chip and server spending at $54 billion–$81 billion",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVmFYbmRYX2g3blV1OVFTMWxzaHd0UTU5NDdYSXVZMTE0dng2OUZjYm5YRFZJdFF4T0t1WGcwdFlWTFRwejZ6Rk9Ga19RSWNHS0xoTFVVdDMwR1lvR2g4V3NHc1hHaDFZamM3dzhSWXNBR2NwaUt0czVVVmtsMmFZTmc1aGI1b2lYWlVvUElLTGZteWlfNnFrUXVEY1E1WkhJeG1GeWZrWkFoaWplV3N1Tk82Tms?oc=5",
+    "source": "Superpower Daily",
+    "company": "Meta",
+    "published_at": "2026-11-28T19:43:11+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "포브스 분석, Meta의 AI칩·서버 지출을 540억~810억 달러로 추정"
+  },
+  {
+    "id": "de32ca29a8292d34",
+    "title": "What Anthropic’s Siren found in Claude sandbox escape tests",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZUM1dV9VeEdYSEhGMU1NUDJ1T2VnT3hWRHdDRG5MYnlaU0htaTRCek1xMlV1NUdwZVF6cjVrMmdzdnlDLVBlY0F0c0xUSm9mVW5xZFpGNHR3d2xpTEZFbkhqWXRJQXFZdS12dmtrcXg3d0p3akVZTXNkR3ZLSU5TTFA5TGlZVkwtNGVwQw?oc=5",
+    "source": "NeoTeo",
+    "company": "Anthropic",
+    "published_at": "2026-11-28T19:40:07+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "Anthropic의 Siren이 Claude 샌드박스 탈출 테스트에서 발견한 것"
+  },
+  {
+    "id": "036eeacf8e2b9c83",
+    "title": "Bulls vs. Bears: Nvidia in the spotlight as Jensen Huang reclaims CEO role",
+    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQeGRtSnl2ellTMi1XU3M4RDI0Sld6T2dJMmVoWjFmcU9ZVTh4OGJkMHRYN0xsZkc3MTBSSHhrX2dMMkdUWDR5LWlrMkMxM2pjdERMTm02TU1aN2tLblU5d0E3amlnNUVINTlGOFJodnhmNjkwWGRjal9qSzAtUGtCOVI1NA?oc=5",
+    "source": "Seeking Alpha",
+    "company": "Nvidia",
+    "published_at": "2026-11-28T19:39:10+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "강세론 vs 약세론: Jensen Huang이 CEO 복귀하면서 주목받는 Nvidia"
+  },
+  {
+    "id": "480d89fd038053c3",
+    "title": "Leopold Aschenbrenner’s fund takes a brutal quarter while still paying for Claude",
+    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBGNjdSODh1LUE4Mk5nT3ZNbmlFSGI2b2Q1MGVuUURudDNTU2tlU2pWVk1mclpmOXBGUHJwRTJUNnlDalZaM3U3WU9QZjVoV2tFMXpZR2pjSGROR0M3UTBXbWtaTVhmYm5SRTdZdnBVNjhyZjZUeUlfaWN5dlk?oc=5",
+    "source": "Crypto Briefing",
+    "company": "Anthropic",
+    "published_at": "2026-11-28T19:37:37+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "Leopold Aschenbrenner의 펀드, Claude 비용을 지불하면서도 처참한 분기 기록"
+  },
+  {
+    "id": "ff2215d3bc2fc9fa",
+    "title": "You could have got the MacBook Air M5 for less in May but you didn't, so this is your next best chance",
+    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOemdQcGdFdFlMd0tvUm93YnRhZ04tZXVvU1JYdjNtSUdfTTI2OWV6SkxwNmQzZEtlcDdrdzBkakF5MDlFOWhYOElRMkJ1bVdQNDFfRnNGZ0NVUnVnbzNjSm4zak1MbGd2d05iV0haQjFwRWlkSE9TOEkya205aDBUUFVwVVNRcjNmZWlyYXZhaEhlM2lzcXAyaW1BdkJGQU9wM1VHV0NiTXVkUzNqMFNMdmJOdUFpamNRVmJvUzVNRkxVYTB4aEg0eUdQX0E4RUxQT0p1LVBWa3JNZnVzc2c?oc=5",
+    "source": "TechRadar",
+    "company": "Apple",
+    "published_at": "2026-11-28T19:29:47+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "5월에 MacBook Air M5를 더 저렴하게 구매할 수 있었지만 하지 않았다면, 이제가 차선의 기회"
+  },
+  {
+    "id": "4c26c3076136293a",
+    "title": "OpenAI accuses Apple of trying to sabotage its AI hardware push and steal its secrets",
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNMVN6WjVsbEYyQWJkdUNTUlZHQm51b2ZnaWhycG5ZVnB2b0FRWTVIejNnVEVFX1hGa2NiODVLLTh1ckFmLWJhLUZzcTF3M1RDcjhSRjUwblFBdU5pNlotTWFwNERmbm9VV3A4OGRpZXdDZ3lNZWFDblhBMWZYWE1HLU42a2pwcDVfdG8tOEZsUHVWSFlZMkdHRlZmX1lkd2pVRERxcmloMWtvdnNzUG9rX3RvZWxGUzJCWkRELVQxQUxDYWhyYW9IS2ln?oc=5",
+    "source": "Notebookcheck",
+    "company": "OpenAI",
+    "published_at": "2026-11-28T19:26:00+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "OpenAI, Apple이 AI 하드웨어 사업을 방해하고 기술을 훔치려 한다고 고발"
+  },
+  {
+    "id": "ec2025574872669b",
+    "title": "Netanyahu offers to rotate Israeli premiership with Gadi Eisenkot",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORU54NG9SMTJXWW9zTDctTUlLZnNlM0ZqLVpfNExJbXNfVURUNnVNTi1Gb2pWdmNrOTZHVklCVnBmTEpYdUYyV0lkckVjSG12RXUxZ19YNFg2UTF6eFEweTBSOFRieU5PNW9Wbm01TVE5U0VGZUVEdE5kRDRyb3VXbDVEcXhBZHNvUjFmeUVaVTl4N1BNNUhTc0NsYW1FbHpsUXlrWGt6NHVwT1VnSURKcHgyRDlDbkHSAbwBQVVfeXFMTmExc1BwSWRldG1WWmc3cFlkZUF6SmhDUW9CTVQzc0FiMWYyS0REMXIxeG5rdUgycWVVb05KVXBmSlpITi03ZlBBLVdmb2U3ZGQtTDA1RkVBOWdyU2U1bXNjVXRfMGt4alVFOEVlQTVmMEFCV1ZaR2l6dHVtQll3TVZzdjU3ak1BX2lVaTVWRHItdmVMTm1oUkVLT2Q3WWpPTGduYUN2X2s3UTEtMXV1dldYVkJocTdld3Q4eEU?oc=5",
+    "source": "Al Jazeera",
+    "company": "Amazon",
+    "published_at": "2026-11-28T19:23:45+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "Netanyahu, Gadi Eisenkot와 이스라엘 총리직 순환 제안"
+  },
+  {
+    "id": "dd2593d97036b7da",
+    "title": "15-inch M5 MacBook Air hits a season-low $1,199 at Amazon",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRl9NN0cyUVlKeEJXZjh5SG95NW5ORnVLX01oa0FpaWxTNlFaeWNicVZkU0VXYzdFOWZVd2xlNEJxSktkcjJaaDhxZXMzWmFtdW9XNFpLVTRTTkZuWk1RMHhGbUpsdGJSMzhjZkVQQzh3MUM1bXBiSUVRVHhHVXBVU1RMb1JUbUUtSnQ3Z2VkYXcxXzAxcHU2RlRZbnNFMFBDMUpVS1BKdzJjYkRiTnJ5SkVzbzZqY2xf?oc=5",
+    "source": "AppleInsider",
+    "company": "Apple",
+    "published_at": "2026-11-28T19:20:37+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "15인치 M5 MacBook Air, Amazon에서 시즌 최저가 $1,199"
+  },
+  {
+    "id": "b42d925d1a0c3658",
+    "title": "Live coverage: NASA, SpaceX to launch Northrop Grumman Cygnus spacecraft to the International Space Station",
+    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNT3E0M2VPai1lUnZhZnNkV180UWdpLXYyam1HREo0TnZCWHBLMTNXSmVhRk4yZWVKNGZvaWdmOUVLMkYzQ3BzaEZ4MXZIbTVzcVpqUTBlcjBfSVkwalRnaF9TdGNPaFcxQUloOXpUT3A5ZW5TX1ltYnI0RTNtZ0JqMHJIOVMtN3ZlekpWajVqVGFob0pnTnU2U3BmS1FGOU8xMHZBTFFzdnJEcWd3Q2RUdFJzSEpReEdrd1ZsdHJyR2tjeThHRjBnblp3WUpLMkhmc2htZ2ptZi1EWC1L?oc=5",
+    "source": "Spaceflight Now",
+    "company": "SpaceX",
+    "published_at": "2026-11-28T19:17:04+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "생중계: NASA, SpaceX, Northrop Grumman Cygnus 우주선을 국제우주정거장에 발사"
+  },
+  {
+    "id": "71602710c560510b",
+    "title": "Prediction: This Will Be Anthropic Stock's Price in 1 Year",
+    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQaFJYQm5xYVl3WkdkODFDSGVQYU9SNWVKLVdFXy02VmtjWGwzSmhkWUgtWnZWbWJ2T2Y5VXZlNEFJSXJET2cxNjJiU2VVY1lqa2VaZzdYZHlwdjA5dHZxY3RpOGdzd1ZWaGJuMENrNGg0QU50SVpsQk10NEFiaEhudER3VW51UDIwX2lvbXNhdHdLUVM5VHBDUG1Pc0xhbEFCMl9Vd2V1blJmZ2MydHFiWVh1YmpKV0lZREFienFZTDhoZXVhd29JQ1NqTHZPQUF6Q3VOUTQ4eFE4U0U?oc=5",
+    "source": "The Globe and Mail",
+    "company": "Anthropic",
+    "published_at": "2026-11-28T19:13:40+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "예측: 1년 후 Anthropic 주가는 이 정도일 것"
+  },
+  {
+    "id": "a4361a3e7229d4b3",
+    "title": "Reduce the cost of your monthly streaming subscriptions, thanks to Amazon’s Prime Video sale",
+    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOcThjRjJTZnFMVFBOcEt3MG1jUzlDcjFjX0FnejEzbFhnUTNwcUJHZm5CUTFEOGRfZzRYanNBWVRTV0hoMzlPYzRzTW9HNi1yc0psT2hqLXhia3U4aGtZY3o0Qk9ldzhVTlp6S1d5bnJtMUJmUTRsYVp4Nnk1aUV6emNybjdnRy05MkZF?oc=5",
+    "source": "Trusted Reviews",
+    "company": "Amazon",
+    "published_at": "2026-11-28T19:10:05+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "Amazon Prime Video 세일로 월간 스트리밍 구독료 절감하기"
+  },
+  {
+    "id": "c9c823e860b4c7cb",
+    "title": "Musk Reaffirms Starlink Saves Lives as Rescues Mount",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQNUMxNG9fX1pYNHYxeURyRkZ1aXFvYzFLbUtTM2NaclFNdG03VEZkNS1UeDJ5Q2JMLTRTTFdYNTR2LUh5dmhMN2FjdTNsUVJMNWFpSmVycnlsdWxFMVlrSTExZ1FWTXVVOURxUDU3b052d1JDd01ZSHpRbVdRdlFmWExPc0hKNXlTYzBuamNqa1U?oc=5",
+    "source": "BASENOR - Tesla Accessories",
+    "company": "Tesla",
+    "published_at": "2026-11-28T19:05:56+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "머스크, 구조 활동 증가하면서 Starlink가 생명을 구한다고 재확인"
+  },
+  {
+    "id": "761cd053ba6ca940",
+    "title": "Apple's Latest, Greatest Laptop Is The Lowest Price In History For Cyber Week",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQnJfeVowSjRIOGJ6b0loYUU2RmdTWDhCYVFYNWxPMFhqMG9zaWJhVlQ0bENleGxpc0dmUEFCQ1Nsb01PYkhaWXREMGFfNFFfTzZXY29KbFByMkxlZUVnMHZqaHJZZDJXXzZIbXlFVEphMFdnSDlldlVMald0c09jdGdGaDlVeDM3cVR4bGF2Q3QtVnpGUE1Ca2tBUWx0ZWJLMGow0gGoAUFVX3lxTE1ralNReS12Zy1WbnZFQTZQWHFXWE9ZQlV0akJFOHJKNHVNenBjNnFocGx1MXo2WERpb21KRGtIVVBvVzQ4dnFKNFZHaDByYk1Ed0pwcEllSHFwanhra2Nqc0stMEhtbDRDTkpWWTItZUp0ekRROGRtdnVwOEZrNloxSzVaMy15LUswSUF1WEpyU3hHSVBCVEJ1WHlSdFpDd05aNUd1djZGbg?oc=5",
+    "source": "HuffPost",
+    "company": "Apple",
+    "published_at": "2026-11-28T19:05:36+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "Apple의 최신, 최고의 노트북이 사이버 위크 역사상 최저가로 하락"
+  },
+  {
+    "id": "86de2853b2d3e3d7",
+    "title": "OpenAI Countersues Apple, Accusing iPhone Maker of Stealing AI Hardware Trade Secrets",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPWWp6SnNKSHJoVjZ5ZDdVWWFZcFBEMVpCRmRDLWVxbzUwelhmYl9fMTc4cWNTaUNveG4tRkJLSEdybEdPRV9WaXhWQW5ESXlfXy1laUtVLVFad195S2ZCcEtYMXdEVXpRMTU5aC1nSWZrd3FJNElqbDdHNC1LT0lBd0hTeEhSLWV5al8wZl8yS05XTExKWjJlNi0za1ptZmxLakVxMjVwcERIWFBFLXZmMXdBeUxScDlnZ2c?oc=5",
+    "source": "Brave New Coin",
+    "company": "Microsoft",
+    "published_at": "2026-11-28T19:05:15+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "OpenAI, Apple을 반소송, iPhone 제조사의 AI 하드웨어 영업 비밀 도용 혐의"
+  },
+  {
+    "id": "8d8a60e2b48b0b08",
+    "title": "SpaceX Ties Starlink Mini 2 Early Access to Residential Max Plan",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQOEswWnUzTTBWM1NaMFR0anYtMkoxQTRHU2tqWGduSEtYdV9nd3R3eWM2cTRXMldCbG1tS1pvS0ZmOHU0Q0ZhZHdxY0dRVzFSMnMwZ3JVelBTcDEzZHFGLUJ5el9ENXJnMjBUV1lMSTNRZi14ZjV6dGRRRVJOWV9XVEw1QmRnbjVyS19iZGRreEJ5dl9JQUFndkdFSkhEaGct?oc=5",
+    "source": "BASENOR - Tesla Accessories",
+    "company": "SpaceX",
+    "published_at": "2026-11-28T19:04:55+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "SpaceX, Starlink Mini 2 얼리 액세스를 Residential Max 플랜과 연계"
+  },
+  {
+    "id": "278b7b8186b63f79",
+    "title": "Tesla Assisted Driving Swerves to Avoid Head-On Crash in Italy",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUmVuN0haOWFwOXpNSWJVZlhubXF2NnE3WEhVUVdWSzdJRGJKT2gwRDNjRHppSzk5XzV6U2ZlVFJGbTAzVW8yeFNpVmFkOHJwTlIwV3FCWWloMGlJOWtoV2FtcXlXT1VvSnI2bE80UmpxVG53WklRLTE1Qi1XXzNPZ2RMQWVES3VPM1o5R1dQRFB6Um91Q2daZEJEQlk3Zw?oc=5",
+    "source": "BASENOR - Tesla Accessories",
+    "company": "Tesla",
+    "published_at": "2026-11-28T19:03:51+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "Tesla 보조 주행, 이탈리아에서 정면충돌 피하기 위해 회피"
+  },
+  {
+    "id": "a60fb6b7535cec3a",
+    "title": "Google wants more of SpaceX, reveals Elon Musk",
+    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9mZ2ZIN3dUT0owNlpSUHdfMHVYSG1mWUwwcUhGSE1Yc1N3RE1tdi1fQmVsRVhicVJhN3VRMzRETGMwVDhxd2RzdWEyTGNfMHhMcE14WXFWN2lieVhKcjV2SEFPTDdXaDY2Tm5XcGJkZFZMM1dfeVB0MlpRZ2k?oc=5",
+    "source": "Teslarati",
+    "company": "Tesla",
+    "published_at": "2026-11-28T18:53:59+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "Google, SpaceX 더 많은 지분 원한다…일론 머스크 공개"
+  },
+  {
+    "id": "ff74969c9f79bf38",
+    "title": "How Huang's return exposes Trump's 'toxic' bromance with Big Tech",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdHQ5R003azdsZFdkLXo5dUVFR2tfMXM2TWdyMmFSNWZGTGg3QW40U21EbzY0d21xODBWUXk4NE9RM0pmMlZjMXl0QW1LUEVvYXJDMGhXOEwwQXlIUXdLY3ZxUzVFajRWSTN6aFZOZHY5UE1OV3FDbnAwdVowTjlqdGxFSFcyQjhlWVhfUFNadTVRV2ZGOEtIVzBzNHFwWnM?oc=5",
+    "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+    "company": "Nvidia",
+    "published_at": "2026-11-28T18:53:10+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "Huang의 복귀가 드러내는 Trump의 Big Tech와의 '유독한' 밀월 관계"
+  },
+  {
+    "id": "c0a4320269ba76e1",
+    "title": "OpenAI’s Countersuit Reveals the 1 Thing Apple Is Most Afraid Of",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcFhMTEotdDZxeUl3TjlxaVhBQUJBRWpsRmxlbmN3UFNEZE5IUmh6UGk5dzBqa2J6dmo3MkZMUWF3UjdVVUZ0Q3p1LWRPWkhVbGJtd0tMM0puVDlLSmE4a0NlZXp2VGNQSmVpaG9FLXo2ZDdoVTlHb3hycFBjZ2VtVWsyZkRydUx4MUdVNGJUZFFteWVfdW1HUUlRY3Q5ejQ1WXpqQmF3?oc=5",
+    "source": "Inc.com",
+    "company": "Microsoft",
+    "published_at": "2026-11-28T18:47:45+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "OpenAI 반소송 공개, Apple이 가장 두려워하는 1가지 드러나"
+  },
+  {
+    "id": "f821711f49f0836f",
+    "title": "Amazon Cyber Week sale: Top deals on Alexa devices available now",
+    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9JUFA5TVlMTERLeVU1WEFQNFlyTTM3NEVzRUdUbXV6UXhGaFgyQXoyV0dBQUg1YlJ2SkMyN216NVFxMU1rbUFYUWV2ZWE2aVRmSDlEOThHMzZkNXkyTGtPTW45YktkOFppQjN4QldtN09Kdw?oc=5",
+    "source": "ZDNET",
+    "company": "Amazon",
+    "published_at": "2026-11-28T18:41:55+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "Amazon 사이버위크 세일: Alexa 기기 최대 할인 현재 진행 중"
+  },
+  {
+    "id": "cc180484889df454",
+    "title": "Meta’s AI Chips Need A Fleet Table Investors Can Audit",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVWEzMFVUbVU5WUl3dWNRanZOZDIxNkRaSUxjSmJHV29wS0d0SS1ZR0tNWVRFM2xiUnBnN1otVkNyNGUyY3J6THNCYnl5bWttdUttTUJySnZ5VUtUNnFCOUR3ekJ2X3NsLWRUcURkcWs4OEozei1LOHVHbk0tQTBhTGhRMk9aVXd6b0JmUHppOEQtTzNjc19XR0o1X3dkRU82SUxqOGdfc2EwbWlPY2VnUA?oc=5",
+    "source": "Forbes",
+    "company": "Meta",
+    "published_at": "2026-11-28T18:41:36+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "Meta의 AI 칩, 투자자가 감시할 수 있는 명확한 현황 필요"
+  },
+  {
+    "id": "1dda1a66b95694f0",
+    "title": "Apple might fix iPhone Air’s biggest problem [ Cult of Mac podcast 43]",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQXkzTkt0WUZiZ3RtR2ZKS1NjLS0tU2VVM3o3TFhvelhMaFAyYXRzLVBGYVM3OVMxai1UODdoSmxicFNUUERQUzdsOG43X1B4aENyQWhNdHR3eWNKb3ZORUVnWVVVdmZ2aTF5NGVJWkF3TDY0YnllTU8tdEpxNTJFZTQwVFZaU1lEaElyZGVORkk3UkZ2YWNLWUw5VG5PQQ?oc=5",
+    "source": "Cult of Mac",
+    "company": "Apple",
+    "published_at": "2026-11-28T18:41:12+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "Apple이 iPhone Air의 가장 큰 문제를 해결할 수 있습니다 [Cult of Mac 팟캐스트 43]"
+  },
+  {
+    "id": "cd8841aaaf7a0927",
+    "title": "Google eyes additional computing capacity from Elon Musk's SpaceX",
+    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5MTFR4UVU4QVVna3BMZGxOSTcwOUZ4MlBDMEJFRUMwZ1I1TF9TbWdES2dwaGd4N284R25TMFFOWEpteEIyWER6QnNZc0Q4VWtCWDR5Sw?oc=5",
+    "source": "AzerNews",
+    "company": "Tesla",
+    "published_at": "2026-11-28T18:41:00+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "Google, 일론 머스크 SpaceX로부터 추가 컴퓨팅 용량 확보 검토"
+  },
+  {
+    "id": "5520b865f658fe2a",
+    "title": "Anker Prime Power Bank Goes Small on Price and Big on Features With 9,600mAh, 65W, and a Built-In AC Plug",
+    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOeWZ6MVBjcEdFZ2NwOW1KeERiUVo3V1RQX2RMd0FZeG9UalBqejFjeUlwa3FjaDFWd0lSWUg3dWsyUlZTX2U5cUVrMlByRnpmV1hqcVVBR2JBNTRoUWJjNzE5T2l1V1hxbTNJTmh2SmtyRXA0eVpyRTZGcmp2R1g5QXlMQ3VVcXNpcmxfaHZodVlyX1dkVzM5R0RjS2VWaXZITGhiU1BHVWR0X1Jrbjkyb1gyMUlZQnlxbWNTbENHbHk4ck1DX09McnowMC1EZw?oc=5",
+    "source": "Gizmodo",
+    "company": "Amazon",
+    "published_at": "2026-11-28T18:40:18+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "Anker Prime 보조배터리, 9,600mAh, 65W, 내장 AC 플러그로 저가와 고기능 실현"
+  },
+  {
+    "id": "9efc5e89352b9efe",
+    "title": "GPT-Next: What's Actually Verified About OpenAI's Next Model",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE41NG50endPOFFpU2hlUlFubjR5Y09ERWo5Z25fNmE5M2NOb0lLeE9iSktjYU55dWEzcUMxbm4xNGZ6U1N1Y0FsZDVoVXA2OGxLMWhEMU1iaDE4cnpEbDZOY3psVHBDaXFV?oc=5",
+    "source": "OrcaRouter",
+    "company": "OpenAI",
+    "published_at": "2026-11-28T18:34:25+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "GPT-Next: OpenAI의 차기 모델에 대해 실제로 확인된 것들"
+  },
+  {
+    "id": "434c915bb65812a0",
+    "title": "Anthropic's Edwin Arbus says Claude isn't trained to sabotage work",
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVG5rY3RnX2pnWmcwV0hhVTVmN01EeC11MC1DQS1NYXdIVlRxak85NHlhZF83WHFVaFhJNjFJWTYxWG5EejVTcWpmR3dRQ3FtZkhjTmI4RC1zSFJyTU9hZGlqR2oyaVpHYVFMMmpWekwtMDd3M1E0Z1VCcTViWmpnMF9CRWl4Q25yXzcweHd3?oc=5",
+    "source": "MLQ.ai",
+    "company": "Anthropic",
+    "published_at": "2026-11-28T18:26:16+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "Anthropic의 Edwin Arbus, Claude가 업무 방해하도록 훈련받지 않았다고 말해"
+  },
+  {
+    "id": "797d749bfc726afb",
+    "title": "NVIDIA's GeForce 256 at 27: The Chip That Redefined the GPU Market",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5DNGRwRFMzc0V2NjBUaGZjb0VGTGpMZXNUY25NN0xSWUtPenZ1Q21LYnFJQVlzRGpTVnAybkVQTmRZX0I0NUlYZkh2aWRXTWJWWUtkUmY2ZTI1ZVMxM3F4S3dEdGwtdWtSNV9GcXR3VloyNHpNdHc?oc=5",
+    "source": "BigGo Finance",
+    "company": "Nvidia",
+    "published_at": "2026-11-28T18:25:00+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "27년이 된 NVIDIA의 GeForce 256: GPU 시장을 재정의한 칩"
+  },
+  {
+    "id": "4db88b90f6632fb9",
+    "title": "2 Stocks to Buy in the AI Chip Stock Sell-Off and Hold for 5 Years",
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMnIzYTl0OVFmeFVaZUh0dnl6eEUyRHljc3hHcVBXb0w2bFBjLUpDazk3cF96RVp5bW5RYjA5a2Nzd2Jfb3JHaURiRTEwTEMzOEZhZG9XRUVva0MxbDk3ZFZhRVdQRnhocWt0Y0I0cTJBczI5OWRSSS1PNVdVZnBzQ2ZhLXJoSmtKM19QYnZB?oc=5",
+    "source": "Yahoo Finance",
+    "company": "Nvidia",
+    "published_at": "2026-11-28T18:20:02+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "AI 칩 주식 약세장에서 사야 할 2가지 주식 및 5년 보유 전략"
+  },
+  {
+    "id": "e2ee487acb62e9e8",
+    "title": "Apple Leads Q3 Smartphone Shipments Amid Chip Shortage",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWjYzNVd3b3p5UzZoTXpYNnBrNDlyVU0yRE54Z2o3Q0NTbHVkRGNrd0sxYVVvOC15Z2tBb2syVkUxWTR2dHVDSHNZRzBzZE13OTdNR3pzTVc0UUdrNDk1b0p5V3BUeWVrV2dPMERjR2diYzV1dWNWZUhtQlA4NzZuc0d0Rm9rZzJ6?oc=5",
+    "source": "PCMag",
+    "company": "Apple",
+    "published_at": "2026-11-28T18:14:47+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "Apple, 칩 부족 속에서 Q3 스마트폰 출하량 선두"
+  },
+  {
+    "id": "0b9f78e6a6387c52",
+    "title": "AI economy may be too dependent on a few key figures, CEO warns",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNFJfaUN5bjhLQm5CWDJTdmp6cFZKemZicmYtVkNzc25xZ0ZNWnVKdnE5a01GX3gxejAtYWQtOTRSS05uNm1vODFjeDJuZ3VIY01lYlNYUWdGV0VLMlJqRHU1WlVHODBhUGNyV2QyZ1Vwc1lOM2NVUFlkdG1sYnVVcV8zdDJ2M2F0Q0hVNNIBkgFBVV95cUxONm9kRDcwWDR6S3VWVjlUTHZmdUZndlFqMS16N1BOem5adGFHdFVwaUtiZ2N1WkZkRUR6UnN2dXlQZ1VIZ0VGUFRGYzR4STNmSmotZl9WVFFkVUxDMUluTHhMQVZvVXhvT19ocWtBYk5EMUJuZm1IOTNVZEgzSGRTUXFNbXNPZVVuRUtfZ1ZSZFI2dw?oc=5",
+    "source": "NewsNation",
+    "company": "Nvidia",
+    "published_at": "2026-11-28T18:14:38+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "AI 경제가 소수 핵심 인물에 과도하게 의존할 수 있다고 CEO 경고"
+  },
+  {
+    "id": "de8f441457f80395",
+    "title": "Jensen Huang's Return as CEO Doesn't Fix All of Nvidia's Problems, but It Gives It a Fighting Chance",
+    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPQnlZMnZ5Qkw1ZHhPd244NVljbVdkQmV6Q1VJb044VVVWMlFzVGNkRndmZWl6SG9qVVl1aHBPVmZFaG04TVBvckprejk3cTY3SWRkRUFheS1ZeXg2dTRMeXBESWtKT3J5RGxTNGdWREFqQVZtVG0xRlRvaV8tb2k5b0duZ1hNS3o0a3dZRkhFS0EzSW9WelZ3bWtGYTAyZkU0bFZOdE1vSGZKcVZiVVB5U0RnM1J5Y1RxcnJSUUNnd3AwbG1URXU1ZlozQUpBZ08xN21KTDhhSXpYZw?oc=5",
+    "source": "The Motley Fool",
+    "company": "Nvidia",
+    "published_at": "2026-11-28T18:11:02+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "젠슨 황의 CEO 복귀가 Nvidia의 모든 문제를 해결하진 못하지만 생존 기회는 준다"
+  },
+  {
+    "id": "5c04c748ba2fec12",
+    "title": "Three Challenges Facing The Galaxy S27 Ultra",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbWdaQ0RubU9QRXVibGppNG9PWHM0ZlM2NEtMZFo4SU5GN1ByNXBHQS04aVlHaVdCbVU3NDBseFZHa3RJd3hYeS1GdVZFWXFDd0QwaUZGSVl0TWtsMXhTc1pmdkpSRHJqam5ZdXZESm04bVZYYl9XUXBOZEptNXRMQlZhRFBZelZLVEpnV3JoRkV1eU9CcXBSY3p1WktzQy1TaTR4MlNzcDFoeEpYdHl4QjVFYw?oc=5",
+    "source": "Forbes",
+    "company": "Apple",
+    "published_at": "2026-11-28T18:10:45+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "Galaxy S27 Ultra가 직면한 세 가지 과제"
+  },
+  {
+    "id": "f3a40b17b329e57a",
+    "title": "Mysterious black bag hauled behind Amazon NFL postgame show",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQX0U1VmNqb055YmU3VnFDRVV6cTNYZmh3Z2lOUGlXUjFndW1sUjRaTFlqNlJ2YkpucHdoeDVrUEpMcXR1MDFaUWNHbzN0d0xVZUJlYkRqZjN2MDRCZVAxdXdkZkZSTGo1MUdaSGRDb09Za0NzVXNROFV5NC05YVE2V1lqdHRsb2YzT1VLS01YSkR3dnpCdEZSSDNKeGU?oc=5",
+    "source": "Awful Announcing",
+    "company": "Amazon",
+    "published_at": "2026-11-28T18:05:56+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "Amazon NFL 경기 후 쇼에서 운반된 의문의 검은 가방"
+  },
+  {
+    "id": "92c86d1c0aed7725",
+    "title": "Lenovo Business Laptops Ship With ChatGPT Preinstalled, OpenAI Offers $100 in Workspace Credits",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1pRkpiUjNTc1plRlBLSEo5UGVOUmxOYXp6dC1obGhmZmNYZk1tcVZNcWRyVzk3dXBfNmRFdllWcGRINUdGU2U4emJPblhvaWpzMVBEMndSTVNDQmVyVUltUmZibnd5dUJMQWl3T08yVGsydWRIaGc?oc=5",
+    "source": "BigGo Finance",
+    "company": "Microsoft",
+    "published_at": "2026-11-28T18:05:00+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "Lenovo 비즈니스 노트북, ChatGPT 사전 설치 제공, OpenAI는 $100 Workspace 크레딧 제공"
+  },
+  {
+    "id": "dd356b1da665b39e",
+    "title": "Last Chance: Apple TV’s $6.99 Black Friday deal is still live this weekend. Get it here",
+    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMmZVNzBGTEhYdlVveVluVl9sVFA4VUVtcHRDaDllY2lUaEFUdTc4eFBIWm51LTY3THZ2SjdCNTJmTi1ZdUxQZllpTWQ2UjctMVZlcVVtdWI3c2x3OXFJUFlGc2dJSlJQbDJ3cTB2czNRQWZ2bk82V3pZdXpxNUhxSVNBR09fdUgwVzYwUVdxTnl5TzFlN2xuanAwb3c1Smt6a3FQbUU2VGRwTXVxbmFRSnp5TkhDSzloY0s5ekxWSmFBMG_SAdcBQVVfeXFMT1M1QXhiM2tTNm5hUXFjNnhPUGdDdWpfS3o4Q0NidkdyNXFMcnBVdXpKbkRiWjQ2aWpGc1ZoYzdYSm9FbWRNZHB1MHBpa1d5ZVBNX1pIQ0YyZVViQWdxMndXNXJXVGJONFJwSm9GTXZxOF9aellURFFLeFd0WXZoTWlqdklqU1k2RHR1RERWVkd2czJqT2kyMTVYaDBqWjRPdkZLaFNRX3BUc2hZVTNFR19CZklheTJhNldEckowWjBlZEIySzBBUUhzWDliMkhlT2NhYzZRZlU?oc=5",
+    "source": "OregonLive.com",
+    "company": "Apple",
+    "published_at": "2026-11-28T18:01:00+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "마지막 기회: Apple TV의 6.99달러 블랙프라이데이 거래가 이번 주말까지 진행 중입니다"
+  },
+  {
+    "id": "600ab6fdd625fe65",
+    "title": "Anthropic, Seen by Users as 'Sabotaging' Work, Argues It's Just 'Overcaution'",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRXpJakw1TTlham5yaHNpZGdRWFJIQWJoTnhIT1NOYjNiUndSUEVWSVhWUDVsUVlrMlF1NmZqR0VCSTl1b3U5Q0ZYa0Zmcjh1ZVJDOThLaGtFUDU5c2xQTW4xNEFoX3IwV0xDcC12SU0tM0FaQ0MtWWVTSjdNYnJpbmhBR1FCSEQ4YTNQbUtMNXYyZDVo?oc=5",
+    "source": "Gizmodo",
+    "company": "Anthropic",
+    "published_at": "2026-11-28T18:00:21+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "사용자들로부터 '업무 방해'로 여겨지는 Anthropic, 단지 '과도한 주의'일 뿐이라 주장"
+  },
+  {
+    "id": "5f8168b2be0dfe9e",
+    "title": "I stopped downloading Windows apps from websites, and one free tool now keeps all of them updated",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPOWZldXZiQnJXUWVvdFIybDdlWmRucnBBV004WjdjMzRfNkowWExvV3RhZFMySzlvMUhrcExsWGNzMjlvSjBYb0Z3dy1FaTVYNjlBcmFjakc4RXFtQmZXQ1VWczFpUWJwUXVxbGNEYVItR2RhR2pfLTBET3NsdkcydHVXRXRXdEFzYjllTmxoY1AzVnhBMzVqY2ZyYjE1aXNNTTZxSjJ1cHpZMkdFd3RiQWJIdGgxT3M2dmNsck5idDA?oc=5",
+    "source": "MakeUseOf",
+    "company": "Microsoft",
+    "published_at": "2026-11-28T18:00:16+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "웹사이트에서 Windows 앱 다운로드를 멈췄습니다, 무료 도구로 모두 자동 업데이트하기"
+  },
+  {
+    "id": "23ca8c0ef297876e",
+    "title": "Elon Musk’s SpaceX plan could ruin the night sky, warns Royal Astronomical Society",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQk5QNjBnQzVuRHA0elpwQmUwS2IxSXo0dlZYUnVDV1Npck9XdG96M0dZRVNHWW5oME1xV1Rfdm96YUhUQVNQZEJvM3pjV0poeVZoMjJac2ZqZ3lLejMzNklyVjVMRWRXV043R181UktscmF0cklTaGsyOVlGdE5pYnhiR1QxM2FncWxfa2tYMDVLVFJHNW1sT2thal9BN2t2QU5FdVln?oc=5",
+    "source": "The Telegraph",
+    "company": "SpaceX",
+    "published_at": "2026-11-28T18:00:00+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "일론 머스크의 SpaceX 계획이 밤하늘을 망칠 수 있다…왕립천문학회 경고"
+  },
+  {
+    "id": "84d41db90e153498",
+    "title": "The Reason NVIDIA's First GPU Was So Iconic",
+    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9VZkVLUXRCS3ZjTVlYLVluWW1TQk42Uy15dFBYRzYyOC14MVZkbUVYNWFoRThyN1VlRXNRTmZKUUlKNk5SS1RZbnR3cGM3R05wXzNhV1JyNE9qbjIxRE9EZTVHbjVJZFFSY3NnTVpCVXg5dw?oc=5",
+    "source": "Engadget",
+    "company": "Nvidia",
+    "published_at": "2026-11-28T18:00:00+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "Nvidia 첫 GPU가 상징적이었던 이유"
+  },
+  {
+    "id": "3ae3718b7960ca65",
+    "title": "Predictions 2027 and beyond: AWS’ Werner Vogels on the human advantage in AI",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYzAtRTRnSFYxTXBtV3ctSFFpMlRKWnA2Snl0bUVxV0pKWEJrTW5sRUJoclZyOE1qcjBxWjdCbWZpYXNBTEV5YnQ4MzVYa0c1bEhFd2tUUWlHLUJDYlpYVDRiMnN3NGNXOWkzcDZBMEtrdkpoZmcyQW9sdXZDdk12UFptWmZMLUxHVG9DRjc2M1NBOHE4Yl9HRmdKWVBlekQ5NmwtUVdRaHpiUnA4M0RMUA?oc=5",
+    "source": "SiliconANGLE",
+    "company": "Amazon",
+    "published_at": "2026-11-28T17:51:00+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "2027년 이후 예측: AWS의 Werner Vogels가 말하는 AI 시대 인간의 우위"
+  },
+  {
+    "id": "d74bfb625eaffa27",
+    "title": "Windows 11 hid 5 useful switches on a page meant for developers, and I use them",
+    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNTFlDT0ltV0NCMV9PVllNTzZibk5wY2ZabkJlNFNpNjBuemEtR3F5bjV0UldpdHJ6S3JtVmlPS2lxU2VXUDVzTVBTdjRRc3ZOZi1xOXEta1RfalkzOVJmMVlLRXdwSXVhZFFoX2w4cnFxcU94MENxZGQxQUNacFBOMWRwZW1qMjdpNjEzai03ZGhpZjZLdUw1M3QxR3E1V2JybU1PaUd6UkNiNl9pUUVZd2lDS0QzUmFMUmJrdVNzMklCem5wQVpN?oc=5",
+    "source": "TweakTown",
+    "company": "Microsoft",
+    "published_at": "2026-11-28T17:50:14+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "Windows 11, 개발자용 페이지에 숨겨진 5가지 유용한 기능"
+  },
+  {
+    "id": "65ecee04731025e3",
+    "title": "Grok Bot got blocked, Nikita Bier tells Elon Musk",
+    "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE0wNEx2ZnFERGZtaTZwVjQxTDNTaDBTQ0RzRDhxYmE5WGdJWTVrUGZKMmlrdXpEY0hTTzdha1BKZjJqUQ?oc=5",
+    "source": "Digg",
+    "company": "Tesla",
+    "published_at": "2026-11-28T17:47:46+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "Grok 봇 차단 문제로…니키타 비어, 일론 머스크에게 알림"
+  },
+  {
+    "id": "919566e4bd550524",
+    "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYXlkSGhKOTM2S0Fpam5NTHpISGlrT2RIYmg5OTNkRmRZa3BLd09JLUdobmxmXzdBX1lGM3c5VGlLcUEtYWJnZXZYeWlLSXk1cGRJS2VCMjFoZFg1SmJBWllmZXhiU0h6STJhZ29IX0lZVDFWczhQVXltTHRMdFJJN1Z6ZmgzXzNkVXNKUjl6Sl90Y3oyR1pmemtkMzdBS1YxbDBUTHhQLXk?oc=5",
+    "source": "TechCrunch",
+    "company": "Microsoft",
+    "published_at": "2026-11-28T17:46:47+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "OpenAI의 반소송, Apple의 '공급업체 부당 압박' 주장"
+  },
+  {
+    "id": "148f130d7ea5b95e",
+    "title": "Norway’s Wealth Fund Will Oppose Tesla’s Executive Pay but Back Musk for the Board",
+    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxONF8wcmF4NHdtVlJBRjEtazJwc1N1ekxhMkpKUlcxMWw1RU9rekRoLXZmS1FJUXlCamlYYm9xTFlFcm44aUc1dTNNbGlKMEdvbHhkNGVSaUdRU0l0OFdPTWdxTHZYNkpLOFBKRzhEcTljb0tYS0VWMmNkblZ4TUJNc28wYw?oc=5",
+    "source": "Drive Tesla Canada",
+    "company": "Tesla",
+    "published_at": "2026-11-28T17:46:00+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "노르웨이 국부펀드, Tesla 경영진 임금에는 반대하되 머스크의 이사회 진출은 지지"
+  },
+  {
+    "id": "2b2b52d91afb3c38",
+    "title": "SpaceX resupply mission to International Space Station set for Sunday; sonic boom on tap",
+    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQbUFBZ1JGSkNDVjNOVHBpZ2VaeFJ0Wi1LZ1BMQjU5cERpaGZJVUV1OW5NbmZ5MWJEek1zTVJqWGpWQ1EyNnkyVUV4TllSZkN2WXZGQTJENGJLQXIzUXBIOHhDZzRBUVloVHpFZm9peWlrd213cjlJMVJvTGRTdTBpZXpscmZPMWpRNGtOaXQ5RjRjVjVkTzVPRVRrRVluT0phdDQxa2Z5SmEyaEQ4ZHpxTmpiVkZ2bE9qX2U5bEMwWmFjWjVfdFNzekxmYw?oc=5",
+    "source": "Orlando Sentinel",
+    "company": "SpaceX",
+    "published_at": "2026-11-28T17:45:45+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "SpaceX 국제우주정거장 보급 임무 일요일 발사…음속 굉음 예상"
+  },
+  {
+    "id": "a393daa3a3037c71",
+    "title": "Claude vs ChatGPT for Writing: Localization in 12 Steps",
+    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNbTliaU5DSm5CVnpRUDNRcEQtQlZfX3VCbktaZHllZGswVUZ3N0RaZVc4SDJxdUpQQ2I1OGlJTGtPX2FwUEVwNEQ0YVFEZmV6bmkwLTdHcE91a194RS1hZ1BYY2s3cnU5ZC1xNkpBaXdUS2Z0Tk1FNnRSNW5kODA1SkhKM2RNQQ?oc=5",
+    "source": "shattered.io",
+    "company": "Anthropic",
+    "published_at": "2026-11-28T17:45:08+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "글쓰기를 위한 Claude vs ChatGPT: 12단계 로컬라이제이션"
+  },
+  {
+    "id": "a832aa247ab1065b",
+    "title": "Apple Passwords vs. Google Password Manager: How are they different?",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQaDVYSUlmRWZJNjFjVU1SRkFxRy11ZllRbnRQZkRhLXI0MlU2SjZvald2Q1I2V2hOS0x6bWtzcWo0SE5IdnR1RHlTTzNzQmQ0WGpfVl9RYXdhRXF4anBzbS02SUZQejdBaXVLeWxHcU9MTUl5X2xwZk4zTGJVY1gwTEg0YlNmNVVqVmFxaEZONFFLZw?oc=5",
+    "source": "Engadget",
+    "company": "Apple",
+    "published_at": "2026-11-28T17:45:00+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "Apple Passwords vs. Google Password Manager: 어떤 차이가 있나요?"
+  },
+  {
+    "id": "9c25f1a3fc61938f",
+    "title": "Ukraine used Israeli technology for major attack on Russia amid Starlink speed limit - report",
+    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOUEx6bnM2Sk9DZXFpeVZaVE50Z01tWTE1OEIyR1BUUGRwdE1wdEJYVWx1azlqNDZXS3N6ZHB0ZlJvRlF3YlhKY25rLXNFcWtvb041UVljbU80S2pNUDFBWkJveHgyVm9SRDFzOHFqS3JnWWFXMnNZZTZTZnNMVXVTWno3cFpVZHVDV3c?oc=5",
+    "source": "The Jerusalem Post",
+    "company": "SpaceX",
+    "published_at": "2026-11-28T17:41:57+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "우크라이나, Starlink 속도 제한 중 이스라엘 기술로 러시아 대형 공격 감행…보도"
+  },
+  {
+    "id": "4d86f86d188bc999",
+    "title": "6 things Linux does better than Windows 11 out of the box",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVDJ0RVhlTzVhQVpEdlhISWZzMjBTWnQ0UkhaY2c0QXJBdU5sTzU3WHRPWDctQlMwYk9Lc0c4WlZIN210SkxncDk3WWR0cFlZWlpGLVUwbDRYWDFoUW5JQVh2QXZ2ZVVxb05pT0ZzYndFVWd5S3dkU0djd2JEMWtwX3hiUVM4MmVCOVJMdQ?oc=5",
+    "source": "How-To Geek",
+    "company": "Microsoft",
+    "published_at": "2026-11-28T17:30:15+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "Linux가 Windows 11보다 기본 성능에서 뛰어난 6가지"
+  },
+  {
+    "id": "848d16893f6f2c28",
+    "title": "How To Access The Hidden Developer Menu On Your Apple TV",
+    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNNl9iaElKSmZQcXRJd0I1ZFR3RlhBV0R6dE04NFJvYzdZVG1paGNlcU5PTDBvVS1OT3gyMFZ1eVdNWi1za2tKam5PSXpMRTFaOExsMlpQaHViOTJFc1dtWncyRXFqNWhuVHFQcndGQjZ6Z3RMdENlZU5pcExZRkJOY3M2QVQ?oc=5",
+    "source": "Engadget",
+    "company": "Apple",
+    "published_at": "2026-11-28T17:30:00+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "Apple TV 숨겨진 개발자 메뉴에 접근하는 방법"
+  },
+  {
+    "id": "25cb270a61044f84",
+    "title": "Jensen Is Back: These 10 AI Stocks Are Riding Nvidia’s Rebound",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNbDZBZGpzZjRlUjBiejNzazFTdEFqUmRxV0QtMW11MEdYampNcUs3QVYzOGN1RlZrNF9VbURDRUZuM05jdW4xXzVIS1IyS29QMU1ZTHZVcHJjLW9IMjZmYzhXRW1YeGhvam5nRkJkVlFZdmIzNXBuZWxrbWthOXVpQk5QT1RSMkNKUTlvREQtcHJRUQ?oc=5",
+    "source": "Yahoo Finance",
+    "company": "Nvidia",
+    "published_at": "2026-11-28T17:29:43+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "젠슨 복귀: Nvidia 반등에 올라타는 10대 AI 종목"
+  },
+  {
+    "id": "9d00a6d49a0cf515",
+    "title": "You can get a Pixel 11 Pro for what flagship phones used to cost",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQa0FFNGpsNEdFenZWWXNhT3NPX0VHSW5Vb05NSHNLWjJJZmlVcVJYYjhlbDl2aE9Bd3cyOGpXd1U5aTJxM0Vubkp2SmUwMUItdENuc1VFX2ZiWV8tS21veTVJc1NEMlpaVy16WGVSbVdxU2lOMDRjQjYtNHoyN001bFJHSTZ1TTByMmFscllYSzNZazhyLU1BMTJuQQ?oc=5",
+    "source": "The Verge",
+    "company": "Google",
+    "published_at": "2026-11-28T17:15:00+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "과거 플래그십 폰의 가격으로 Pixel 11 Pro를 구매할 수 있다"
+  },
+  {
+    "id": "4cb2699e746727b3",
+    "title": "The Rings Of Power Refuses To Be Dethroned By Prime Video’s New 8-Part Sci-Fi Series",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQR0pRZjQ1bVZTLW9HWkpHX0p1U1FVREZhaVJrMHNRd2s2ODFWbEN2R3FqNFZ6UEZ4ZTdpRmpkcXFqTFF4NUNVdHNrWVdzQlRJa1RUdGNUcTZ0dVdWclBTMGdTY2Vic2ZNU2JYOW5CT2FhNzhITm9wX01iX1hsWEtPRFNMYkR6bG1HRWxiRkx1cmRJWG40RGhB?oc=5",
+    "source": "ScreenRant",
+    "company": "Amazon",
+    "published_at": "2026-11-28T17:09:58+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "The Rings Of Power, Prime Video의 신규 8부작 공상과학 시리즈에 밀려나지 않음"
+  },
+  {
+    "id": "a98ccc7f89202657",
+    "title": "Does Retailer Deals Change The Bull Case For Meta (META)?",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPd0Z0UGtkZkxvYllYa3IxREV4eVRxOW9ZdVF2QzFGR1pOV1NobFdpOVRVY0RWeGRmdWNXbWZ2VS1na3JielFqWEpLOWZQY3NLRzhMNHdIYTFHbjFuWU8xNko0YXZBMFg1RVRHWDhNSUV0eHp0RVRKQlBOQkNSZXJMdDRmUlk5QW4yTHdwRDNQNmtIOV9fMlJNei1hUHQ?oc=5",
+    "source": "Yahoo Finance",
+    "company": "Meta",
+    "published_at": "2026-11-28T17:09:36+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "소매업체 할인이 Meta의 긍정적 전망을 바꿀까?"
+  },
+  {
+    "id": "af1ab117caf5a2a9",
+    "title": "Xbox nostalgia looks surprisingly good on this mobile controller",
+    "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPcmxPUjZNeEw3cHZoVUItYlZkSHhHMmRwdkY2UkVUSlpFVjlpV2pCd0hpaXhuMmN5eWFIejhlUWdXR2l3ZlpPRHRTbE4ydTNFMnFDcDhMaFZtREpvMFlRMEROZENLeHJWd041d0V0UmNmZWpFNGxVazhsZndwazRzMDdTeU1sVWxyOUFDbEh2UXVISm40MUZfRnFYYVB0VXpSb0FwWHR6cG9fcUlreHc4S0N2THgxb2hEWjQtbXFBRXk2UGVmR3ZjLXowVV9Rams5TUpRdUNuS1l4djlFaWNad2hZU3kzQXB4S040?oc=5",
+    "source": "Windows Central",
+    "company": "Microsoft",
+    "published_at": "2026-11-28T17:07:23+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "Xbox 추억이 이 모바일 컨트롤러에서 생각보다 멋지게 보임"
+  },
+  {
+    "id": "89b174a4ff250112",
+    "title": "OpenAI counter-sues Apple, alleging unfair competition and theft of intellectual property",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZFNYbVlmZ1RHRnVIY0VPRmtBY2F5dkxlS3d4cnlicVRMeVRhbEhyTVZ0MzY1NnJFeUhNRnFPYTR6WGhQcWJpWDJwZlY1QXZ2QnpBeUlvU3dONE9nSzRiTFNPVEMwa0RlVUk2M3FZTENqWmRFOF9VSXdiRXVoTjZtNVUtbzl6ZDNLMGotNV9UZ0gtd20tbDc5Q0EtODN1amdqYVgyd3pyVQ?oc=5",
+    "source": "Mashable",
+    "company": "Microsoft",
+    "published_at": "2026-11-28T17:03:22+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "OpenAI, Apple을 반소송 제기, 부당 경쟁 및 지식재산권 도용 혐의"
+  },
+  {
+    "id": "ce3123b569150c1c",
+    "title": "Prime Video’s New Ridley Scott Series Is Officially Demolishing Lord of the Rings",
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdzVXOWZLdkdMenRYYnR1SjRQMjF0S0pGdHlaYVR1OXNmR2VKeXNyLTk2Y0FZQUVRVWk3XzNaaTBNZTRrNk9heWZLSE91TG8ySFVmMHlYTFJlaDJ0TXBrbDBBR1dUQ2pMd1ZrLURwWldieTQxeDJSN01nTl95TmNuci1SdS10UXc3djdjM1BR?oc=5",
+    "source": "Collider",
+    "company": "Amazon",
+    "published_at": "2026-11-28T17:01:12+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "Prime Video의 신규 Ridley Scott 시리즈, 공식적으로 반지의 제왕 압도"
+  },
+  {
+    "id": "7df017eebf7ca307",
+    "title": "AWS Quick Reviews & Ratings 2026",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9WT181SDkzSXBJYm1qV1R1elNvcVJFdnk2dzlsQktzeVhnVFgwMVFIYmpNU1RRYWdkLXktNUJFcVhMTUp4Y3M5MnpTdHhHWUhrWHVoeU5oY2JLTzlweXc?oc=5",
+    "source": "Gartner",
+    "company": "Amazon",
+    "published_at": "2026-11-28T16:58:02+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "AWS 빠른 평가 및 평점 2026"
+  },
+  {
+    "id": "4341b2c5a0716054",
+    "title": "What Nvidia Investors Should Watch During Jensen Huang's Senate Hearing",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZ3A3MVl0RnBiRUxWWTlBQWI2eUN6bEkySDNuUHBmenQzalB2T2dNSW5IUHdOajd6STdyXzBTOHgySXlqandFbVJtSC02OC1kOUhvUFFsZ0JaMUJ5WEFRUHlTdEF4WlJULWxsUG1jblpBNTZVdUpmamF0YVEzQkMzNzBLTlZRVS1Menh5ZzBYRFBwc2tZV1pyN3M1VGhwSmhXYnc4?oc=5",
+    "source": "Yahoo Finance",
+    "company": "Nvidia",
+    "published_at": "2026-11-28T16:55:06+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "Nvidia 투자자들이 Jensen Huang의 상원 청문회에서 주목해야 할 것들"
+  },
+  {
+    "id": "af1af1b9fee6a302",
+    "title": "Xbox Game Pass Already Has 6 Games Confirmed for December, And 4 Are Co-Op",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSHotZVFWM21uZXJzRjRFX0VKTmpYNjNNbThNMlQyanpKWC1rLUQ4Zkprb2Q2WU9LcmxOXzJaR3h6ME1UTHJ4eEtQZE9IcS1JdTFfTzM2Rnc0bFQ5cGszYjN2dUJxRFlmd3Z5dTd0ZExBb2RDMXFYdEoxTVFTczNmZ0VZeEFpMlFIOVNYaGtSRHE0Z3NGNEFNMktBLXh4ZGxFMXVISlhOWVVkaXc?oc=5",
+    "source": "OpenCritic",
+    "company": "Microsoft",
+    "published_at": "2026-11-28T16:46:43+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "Xbox Game Pass, 12월 확정 게임 6개, 협력 플레이 게임 4개"
+  },
+  {
+    "id": "958995b2a12e32f7",
+    "title": "Howard Lutnick under fire as lawmakers question Nvidia chip export delays | Morning in America",
+    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNUXNTcGp4LWduLVFtTVBrYThkSHlBdU55aXFGNUU3aVY0aWpoZTNSeFBra05PczFfOWlrdXdTa3k0bnNUZTVrY1FCLWhQYmxSNi14UU5OaFNwWXNFNHRHNXpMVzlHd3dwZHZOak9pd1VSVExWcV9SN2RGSmxsWmhmRlk4ZE1SN0JRX1B0NHlKX2F2bU5BU1IzMmxQcjFBWklYdGhVUlNCVzNlbFNTQkNVMXExT2k5MUpBX2hoQk96RGM2MVRGX1JYLW1iSVdibkZyUnpxOXhqY01KSE81eFVvR2Vn0gHnAUFVX3lxTE9ZTGZkRFl4clRJT08wdEdOV3gyUTNtVUlzRWRWcDFTSVpOdmJnc3REWXlDcWNwQjRiLXVYV1Y5b2VGamQySnJBak95T05fVy12RUxDeFpRbW5wcHowd3IwZzdQSk1BRVVTQTVXMHp2NGMzN0RRU2x0WXpFTEVqVHRlTmY0UzRwdjFCaXU4X3g5c3UyUVlTcF9PRk5uWTZjSmtZNkRhYW1mS29kb2tnWkFkcy1kSVB5MkV5NHFzQnBOMWw4U05ZVlQzb01kM0tDUkFvOTJldXRMaHZIT1ZzWDBXRXNWakdwVQ?oc=5",
+    "source": "NewsNation",
+    "company": "Nvidia",
+    "published_at": "2026-11-28T16:36:27+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "Howard Lutnick이 Nvidia 칩 수출 지연으로 의원들의 질타 받아 | 모닝 인 아메리카"
+  },
+  {
+    "id": "023bbb70d4450e96",
+    "title": "Justin Timberlake's Apple TV Documentary Is Out Soon: Watch the Trailer",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQaGdRd2UxZjhZZElHT0syT1AwdXl4Vmp5UEMtX0ZEMHhBcl9ZQmNLNGhoQ2JISk1mWngtaGZpSlhQXzdialFDUnNVVXlybllPbXBobnFzTVp5QXYtanlRY3ZYdHlaemNZM1F0UVBjUFhMMlNnN2VZZjhsMXpDdWVOQW8yMVcydV9BdFhyX0FPUWVBNTBYYUpWLVVod3cwUXFTdTRYV3R4dUFYcW1KbkNkQTZRVkZ2dw?oc=5",
+    "source": "Yahoo",
+    "company": "Apple",
+    "published_at": "2026-11-28T16:32:42+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "Justin Timberlake의 Apple TV 다큐멘터리 곧 공개: 예고편 보기"
+  },
+  {
+    "id": "1324884669221950",
+    "title": "Bernie Sanders Tells Elon Musk His Spending Isn’t ‘What’s Foolish’ — It’s a System That Lets 1 Billionaire Shell Out $450 Million to Undermine Democracy",
+    "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNYUdyVTNDQjFDMlNvRFlRenRvR3d1aTdoZlRsZFhwM2RZcFlUMUJVYWJrQlRKbThqRHRHOFRPRXlGdU9Bb19USlNnMzRXTnNUdlpwMWRWbmEtRXFBb1dvcUlUYzc3T010aG4zTGRLSXJNR0c5UW9qNGVDLWJlaEZUMkcyZzVYb016MExXd3BlQ2hhcmpIX08yeE1BTFZJTlJNLTVyeG1Xd0JWRVZmTWJ0MW1TX0NCNGxXU2cwaTh0cmxIWjh4Q1JyR2pzb2p4VDZsdkNUMDczLVp5dU8wUTlqTGpZeFU5UzFrZmNheHFqR3hmaDh6eDRCQlRsZE4yZUxpODJvSEtNSGVtZThKNU9xODI4RmVVSG8?oc=5",
+    "source": "Barchart.com",
+    "company": "Tesla",
+    "published_at": "2026-11-28T16:30:03+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "버니 샌더스, 일론 머스크에게 \"당신의 지출이 문제 아니라 1명의 억만장자가 4.5억 달러를 쏟아붓게 하는 시스템이 문제\""
+  },
+  {
+    "id": "9daf1a530728fe3e",
+    "title": "5 Cool Amazon Echo Show Features You Shouldn't Overlook",
+    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQVlhtTHZOeDg2WkVsaFZTdUVSMmwxeFpiLVJFVHRGMHpReFptbTB6R1FkTWVvOW9EMVFGYzZ6OHU0cDFJT0FYYzRyY09HWUlBTG5Yd2lSX3FXdk53LUl0QjRwc09qQVJUM2lZZnFPU011RUFMaGRydndhZ0RUZjB3eDBGV2FQcnRXTUE?oc=5",
+    "source": "Engadget",
+    "company": "Amazon",
+    "published_at": "2026-11-28T16:30:00+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "Amazon Echo Show의 놓칠 수 없는 5가지 편리한 기능"
+  },
+  {
+    "id": "d0d48d899c58bda2",
+    "title": "World's largest sovereign wealth fund to oppose Elon Musk's $1 trillion Tesla pay for second year in a ro",
+    "link": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxOdnpjLU1xN0VWVk5KVXZ6T3I5bEZjeGF0R0FFSi12TG5QNVlOUTFWQVlpaGZvajRTSGVGSjlQLVZHcHNoYmFJYTZxRk1TM3RwSjVRZEdkd3JqNW9QUkZQalYxaTdHOTl5bjRWb3RxQUF3NXMtR3kwdElGSlgwem5iTk1ITUdLLW5ad29xWDhSa0tCdF9JVUNnTFJlYzR1di1pSjRpNkxpakUyOTRaSnBtU2paemlyV3h2LUVUSm1CQ0tJXzlrRjlXWFZtVEdZc3Fyc1dJb1EwaVNqcUYyRjN3dnZuaDdvU0JZN3YtdWxqS2NkYmJ4SGQxTGp1WUdGemVpcUxVcnFfV0I1ZDVEOHhPNjdXZ3U1NTU5ekcteUpVZ0FaOTJBVThWbnJLX3NEZFBndUhBUnVZTW1qOHZscHJQcEE2YmpWbndWQ1FoT0tQY3haN0JPNW9Va2pzdUZwUdIB4wJBVV95cUxQbHJwU3Q0SzVJLWMwSzJHcEJTM2lHNGJvTjgwS0hFZ0M4QThrVTNaRVhoR1RGTlNiT1VqNWY2NUlxNVd0aHRRajhWV3hkTFBxNXBwUE9GR19wNEtHeEtzU09EQ3lscFRtbDNvLW4yQzI5Ymh2RDVzQ1FaT293ZUZRYVpnZnBXbFZqbVdNZ0U0OXBwU3Rnc3gzcEJGM3YzRzJMMWNjMUtWU1pkRHZmUDlmU1FHVWJ3cDVXbXR5anlzdzNndnRrTjljZV9BWWRhMDVsZERpMzJuV2RtdXc2aUJ6RzVKUXU2YUJ3aHZZcXYxVFFvSEZXX1JEVEx2R3lVOGE0NUt2TXNKY3NhWmJ3eUhMSFFzZmRQLVJldGczZFY0R1FYdE9SSW9QMzhxX0xDb29fQThWa3B4Ni1tSVYydnpaZkd4QTItOFlKMzdVaDhYRDAydm03NEFqeWZKcHZEaFhzRDVN?oc=5",
+    "source": "The Times of India",
+    "company": "Tesla",
+    "published_at": "2026-11-28T16:29:00+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "세계 최대 국부펀드, 2년 연속 일론 머스크 Tesla 임금 패키지에 반대 의결"
+  },
+  {
+    "id": "d8b21b932ad48ca7",
+    "title": "The price of the Xbox Series S has exceeded $1000 at Swiss MediaMarkt.",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPUFB2SmdGcFpGcFh5Q3B6VEV3eU5odkJvTUdhMGE5RzhLM2hZdEt4Vm8xVkI0U3lCNG1hOWVCNXA2RFlJbTJtRzkyU19rYWtGQnVIX09ZUHhuM1hQRTFhVUJYUmxkOXpxR0dnckFTVUpDWnhVdXdHMkJZdXRlaEM5Um53S3NqMGNQUUhzeFhoVThHVEJzZ09zaVVEVXVqQU15ZzEwc0VKTTFOYk9mbEVMNTlKOFk?oc=5",
+    "source": "GameGPU",
+    "company": "Microsoft",
+    "published_at": "2026-11-28T16:25:29+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "Xbox Series S 가격, 스위스 MediaMarkt에서 1000달러 초과"
+  },
+  {
+    "id": "51b266538696453a",
+    "title": "OpenAI retires the Flex API tier, no discount on GPT-6.2 Astra and Sol",
+    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9RYlY5Z1VQVFhzcExObjZoaE15T0VMcDB1ZFVpSktpUEl4cWp5RWlhTTdIekNzazJHNkE1ZFBjZEhTNUtnSGEtbUs0R3BUT1RsZXZiOVhPam9OUHkxbkQzM3FOYUVTVDhITFRFeVloTUw1cTZjdDlpNDRORTg?oc=5",
+    "source": "Pasquale Pillitteri",
+    "company": "OpenAI",
+    "published_at": "2026-11-28T16:15:35+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "OpenAI, Flex API 티어 단종 - GPT-6.2 Astra 및 Sol 할인 없음"
+  },
+  {
+    "id": "a6fa07324ebee658",
+    "title": "The 2020 Xbox Helix portable console will feature RDNA 4M graphics and 32GB of RAM.",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMlpTTzRKSWt4ajVaYWtRMmpQT2cyWVdpb000cjIxOUZDdF9WTkpwd3N4ZkU5WjYxUl9icjk0WGllLUU1ZEN2SEROazNZU2xfbHFEdFZYNERrZWRrT2hSSHpRZ0wtRmNvQ0xQSnhxNkhEcWNZNEhFdk82MXhwM3pYaDV4TzJaT29QYXhPVndyVGpWNGgzeHl2Nnd5QnJpZTJQRFFPZHN1V3Z0TVpt?oc=5",
+    "source": "GameGPU",
+    "company": "Microsoft",
+    "published_at": "2026-11-28T16:07:15+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "2020년형 Xbox Helix 휴대용 콘솔, RDNA 4M 그래픽과 32GB RAM 탑재"
+  },
+  {
+    "id": "d8115dc564303f95",
+    "title": "Elon Musk’s SpaceX Could Fall Below $100 on Tesla Merger, Former Goldman Sachs CIO Warn",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNamdvY3VveEZ5NkswYVdlcW9zWGJ1M1dqOEx1RVZRN05OSEVGazBjSlgyckI3ejNzZXJrRnhBd0djbDhiVl9TUXpKR0pfWUlJY0JCN0U2d1ZDREVvaDlMUGdMMzZoNG1FUTdCTkQ2Nm92cDdaSEFfSlJfczZfdzE1TWpMUzhZd2RTR183cFpDNHZjZE1HbnVJ?oc=5",
+    "source": "Yahoo Finance",
+    "company": "Tesla",
+    "published_at": "2026-11-28T16:01:48+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "Elon Musk의 SpaceX, Tesla 합병으로 100달러 아래로 떨어질 수 있다고 전 Goldman Sachs CIO 경고"
+  },
+  {
+    "id": "c16edd5c02e1fd51",
+    "title": "Fantastic News for SpaceX Stock Investors!",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNLWtJa0k0YjVSdFo2RDhvZ3BXVDdsQU5MVVNtU21FTXFFU0pJenNrcUZOQVBwMkh6MEV2TEVYc3BiSlJMQU9nWlJIUXd6dk5UU0J4OWtiOGhtY1pwTGlTeXh2b0t4NXNuemZxczNfX1FmT1pUc05DM3RWcGI3ZzVfQlBfZVJsckMtTWxxTA?oc=5",
+    "source": "The Motley Fool",
+    "company": "SpaceX",
+    "published_at": "2026-11-28T16:01:02+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "SpaceX 주식 투자자들을 위한 반가운 소식!"
+  },
+  {
+    "id": "040c3009c529eacb",
+    "title": "Tesla Full Self-Driving V15 Rollout: What the December Update Could Mean for TSLA Stock",
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOcll2TVpBaS1naFRDYV8ySThMd3hFd2RNTV9rNVdGUWU4a3k3Vmc2ZF9kSV9Ib3I4RTJLSF9ydUlNbFl5bXItU1NWN3RaNFlGS191WG1ZQWZsbFB5YzBtVlZpandVQTRVWkRLSVFuaENfTkhOQWVwRVZkaW40VGlhM3ZzUVVxMUE5ZUx3eDZ2VnNfTWtHUWxQeFVwRHU1NldfN0c0Mks4YVo5MUZ0OEhHeGpQUV9NdUdLby1iTWdFR2E2SDZLai0wX2VR?oc=5",
+    "source": "Barchart.com",
+    "company": "Tesla",
+    "published_at": "2026-11-28T16:00:02+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "Tesla Full Self-Driving V15 출시: 12월 업데이트가 TSLA 주식에 의미할 수 있는 것"
+  },
+  {
+    "id": "01c915f252ec74e5",
+    "title": "Talking Point: What Have You Bought In The Xbox Black Friday Sale?",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSTV0UEV3TzY1Qno4dzVzV19nZ0dQcE5uWm5RaHZiUEZoTlJZcERQdXdWREpNa09QZnloV2YzZUZfU0xlMWZhRzhWSlhPUmlTaXBiSG54YUNDZ0s3c21EZHhpOUJ4eUVPNWhJb3pYTEx5WVQwXzk1ejh1THM1cGNNbWhLZ2EyX0tvbDkxNkdxTXRQdzBJcGVPVTFTWFpQalk?oc=5",
+    "source": "Pure Xbox",
+    "company": "Microsoft",
+    "published_at": "2026-11-28T16:00:00+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "화제: Xbox 블랙프라이데이 세일에서 무엇을 구입했나요?"
+  },
+  {
+    "id": "3b1ca530321f44e7",
+    "title": "Why Updating Your iPhone Can Improve Your CarPlay Experience",
+    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOYVlpM0R3YnZVM0dLdUpubFY5SHZ6dnZQNjNLV1MySTkxSGo1THJpdDZnRXdVVGdZSG1hVUdkUTZtQ0lBTWhUdzUxY1lfYkRpeGRTaHFRSWxPU0lQZkpiZjdjRGxMZ01oQ0ViZ1lYZTFLbEhSTUlLdHFibzRSeExqZw?oc=5",
+    "source": "Engadget",
+    "company": "Apple",
+    "published_at": "2026-11-28T16:00:00+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "iPhone 업데이트가 CarPlay 경험을 개선할 수 있는 이유"
+  },
+  {
+    "id": "47172c10f4b87894",
+    "title": "Telegram urges iPhone users to update iOS amid web hack warning",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQVDNlbHZOVTBiZ0FLZVlKUGI0bmE3aGJJeTZfN00tNFBOUWl2bmJxOFFmcVBmb2c5SGprQkRQel9lNGRvOXFqQjdRWDZCbVF1di10dDZWcHBJeDNBa1Q3WGxwYVJ0Y3JNaERrZV90bFlrOVA1bWZFcHZROHYxbkxoaTFFV3dXVW9SNDJNYVZFZ3dlSVhMYXRnWGdZbEZCbFhJM2RlbVNBZGFERXpy?oc=5",
+    "source": "Notebookcheck",
+    "company": "Apple",
+    "published_at": "2026-11-28T15:59:00+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "Telegram, 웹 해킹 경고 중 iPhone 사용자에게 iOS 업데이트 촉구"
+  },
+  {
+    "id": "e43f98e8fd89411f",
+    "title": "Blood sugar on Apple Watch: what’s possible today and how to make it useful",
+    "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPZERpaUdwVVdqTUViUkwwUEdxczlFVk4yU0g0SkVuLTFoamhUN0pBMlNCTm54aDdUR1JOMmlQLXVXY2pGd0NJV3RYb3Z0MDdlZGZFczgtTnpZNmpJaUY1Ylp3NmQ5RnE3M3FEY3o2MFlqdVpEMXBvbDBPd1FOV0Z3ZGRXaHhZQUd6dnBlYWlwbURhQ2pQOHIwNm5TcUx1d2poOWc0S09GRGJHNU15Nzh2eTFCbEJCczJYX2dlQVA1XzZFQ3daVVlIVjFDcDJwd0k4Y056MEo2cTZEbGdFdm14emhvc3pHX1U?oc=5",
+    "source": "Comité Asesor de Vacunas de la AEP",
+    "company": "Apple",
+    "published_at": "2026-11-28T15:57:51+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "Apple Watch의 혈당 감지: 현재 가능한 것과 유용하게 활용하는 방법"
+  },
+  {
     "id": "03c070d36dac3d73",
     "title": "Jensen Huang Reinstated: Nvidia Up 30%, $1T Added",
     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdzRmNzdZYXVLY3duV240UDhXd2hkc2xaTnlleGR6NUprb2JGQjBYWVJOZGh3dkZ5b19rTnhoM2dWVDVTTUsyMVUzSkNPNUtXM1hJQy1PUC1jNVRtZ2V3dng2U3JWTXlqeVRtYzRldlhIZW41a1BtX0d4VWxCSXRVenJ2WEp0T29yanhidHZJOWRlemVVNzlXRXZPUU9wTHlN?oc=5",
@@ -30,6 +1400,16 @@
     "title_ko": "Windows 12 없는 Windows 12: Microsoft가 준비 중인 것의 실체"
   },
   {
+    "id": "dec352bcab20e12f",
+    "title": "Prime Video sets January 22 for Our Fault: London, the trilogy's last film",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNRXVEdjFWQndyWTNkRy15S0ZDc3VLZE9TNmhXc2tQVDh1ZEFsV2ZiRHczWFhFWnRZWTZGNEpSOGY0b1BLeEt4WnBUbGFBdlV0azJwRnVQWkFfcEpFZGNDNXRMdTFzXy1zVG4yam9VYnNjdGtkMHNVNnlZTlhadEM1Rkx2ek5tTmVMWE11bEw1RVN3Um8?oc=5",
+    "source": "PPC Land",
+    "company": "Amazon",
+    "published_at": "2026-11-28T15:45:45+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "Prime Video, 삼부작 최종편 'Our Fault: London' 1월 22일 공개 확정"
+  },
+  {
     "id": "6fdde835f36dd108",
     "title": "ChatGPT Ads Opens Accounts to Partner Apps by Default",
     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA0SXRqTmMwQnNqd3lDTjhQaEJzUzNORzFxelVMNkRYaFl0bS1kb3hYdnZrMHVvZzZ3UnlGY3dHN2NpZXRoaHZJX1NUZXVETUZtWHdob2h3cFRYb1hNZG9LaXhIRDc1N21zT1Fsel9R?oc=5",
@@ -40,6 +1420,16 @@
     "title_ko": "ChatGPT 광고, 파트너 앱 계정을 기본으로 개설"
   },
   {
+    "id": "2702321a59137613",
+    "title": "Anthropic's IPO Is Big, but Its Index Footprint Starts Small",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPbTZ0TzJvd0NsYk9zRlVtV2ZJcUtFMnV1cWxiZUp3bEVKazZnVU5tbE80Umc4WEZqMmxtVlJIX2g0czNtZmZDRU80Y1ZpTkdhYVVLRmxfYTRQVnAzbEhiNk1vUFFnejNFc1lBX0hHQzJPNGs3VnR3Mm9rMTB4anUzT2ZfYjhITlN4MXc5YkhQemc?oc=5",
+    "source": "Briefs Finance",
+    "company": "Anthropic",
+    "published_at": "2026-11-28T15:45:00+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "Anthropic의 IPO는 큼직하지만, 지수 내 위치는 작게 시작"
+  },
+  {
     "id": "120a5ba1e98ffc95",
     "title": "Tesla Reality View: Tap to Drive in 1-2 Weeks, Musk Says",
     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOU2NhVFlqWHdiZlNCOFNseG1LdHk2ZzVPMTQxOU42OURITGtUWWJNazVKcFN1ZGhTN19EMzhlWm9HaXRnR2d4OWJYaURURkN5cFpFcHNCRnhDZVprZnF6S2RIbmI1ZUdXWnlQX256bnZfSTVkRWtMNVJGZk1SNHdDelVFR3ZwMXFwbUpn?oc=5",
@@ -48,6 +1438,16 @@
     "published_at": "2026-11-28T15:35:34+00:00",
     "first_seen_at": "2026-11-28T16:00:27.289980+00:00",
     "title_ko": "Tesla Reality View: Musk가 말하는 1-2주 내 운전 시작"
+  },
+  {
+    "id": "2928e2220dce41c1",
+    "title": "Upgrade your PC audio experience with $80 off the best wireless earbuds for Windows 11 devices this Black Friday weekend",
+    "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOeW81QjJVOHZKZ2h5VkZBVy1hSUNOQlpEU1pWMWF5ekRaa044Z2VRelkzZFVDWmpKUm1JZFAxYnVIaXlZVDhIcHlmQUdGWTExcW9GZlVheXJyU0pPNHYxek81NmF0TVZ6ZWtBS2F3WXN6M2Z1SkF2U1V5eFJ2UXhDZVhsTzZOYmRzT2w5dktYamdCS0NnNXNhWER5dV84RDVETVFDcnFwYjJjeC1pRlJZTTFyNjd0MXNwRXNSQlF5X2tITmFnczFXRFpQb3paNVVQUkRDRUJ6dTVSeFdDTGNZOHBVYmZOekNrU3NnWXc3VUhGM3FnNHlnVQ?oc=5",
+    "source": "Windows Central",
+    "company": "Microsoft",
+    "published_at": "2026-11-28T15:30:57+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "Windows 11 기기용 최고의 무선 이어폰을 $80 할인으로 업그레이드하세요"
   },
   {
     "id": "60f133ac9da3f9f1",
@@ -88,6 +1488,16 @@
     "published_at": "2026-11-28T15:22:32+00:00",
     "first_seen_at": "2026-11-28T16:00:27.289980+00:00",
     "title_ko": "금지된 Nvidia Blackwell AI 랙이 중국에서 발견 - 1,400만 달러 대출 연관 데이터센터, 의혹의 Alice Huang"
+  },
+  {
+    "id": "20137bfc98202ca1",
+    "title": "Best last-minute Black Friday phone deals 2026: Up to 32% off iPhones, Pixels and more",
+    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1kUzI4WVJXSm9VUjAxTndJQU5oVUVQRl9pa19TMFRHb0wyelRMb3BWQnBienZWSFVQQTV6QjVpUzdwdzlKaUxsTFJ5VTRJR2xSZ2ZqWlRTYXRqN3lTSWRBZUlkVG5hcnBfRVFQVU9UMjBtb3NoUDdqOUJrMlN6MWM?oc=5",
+    "source": "ZDNET",
+    "company": "Apple",
+    "published_at": "2026-11-28T15:18:00+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "2026년 최후의 블랙프라이데이 휴대폰 거래: iPhone, Pixel 등 최대 32% 할인"
   },
   {
     "id": "b7f28bb0bba2fef0",
@@ -148,6 +1558,16 @@
     "published_at": "2026-11-28T15:08:27+00:00",
     "first_seen_at": "2026-11-28T16:00:27.289980+00:00",
     "title_ko": "OpenAI, 적격 Lenovo PC 소유자에게 ChatGPT 비즈니스 크레딧 제공"
+  },
+  {
+    "id": "1bcda39424b2a3cf",
+    "title": "Here Are the Best Apple Black Friday Leftover Deals You Can Get Today",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZjIyb2Q2YkhOSHhXR1l4N3BkRk1LV3ExeWViUWJaUFp6eFdfa01qVlpfbUpCN3RBZ2pkRmFwbnFXSnRibFpFaUhIbmY0RmlvNlhiQlZYN2JnN2RHWVg3NGk0MXJxRmh6cF9qaW94U2RDdVo3VVBjT0RFaXhYWTUxWVZR?oc=5",
+    "source": "MacRumors",
+    "company": "Apple",
+    "published_at": "2026-11-28T15:07:11+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "오늘 구할 수 있는 Apple 블랙프라이데이 남은 거래 최고의 상품들"
   },
   {
     "id": "98d8a3cb4fc0d73a",
@@ -260,6 +1680,16 @@
     "title_ko": "OpenAI, Apple의 영업 비밀 도용 혐의로 역소송 제기"
   },
   {
+    "id": "10fe11ef642414a4",
+    "title": "AWS AI spending strategy, explained by its CFO",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVm1fQ1JOYTA4R3g3U1JrMWw1Ty1SRXhIV0xTVElKTml0bGdEZTVMZU4zZE1CNkZ0U3B1eXlNWmpoLUsxZU51QnVrSzN0MDdaYnpWT3NDREc2T2NQeTdkcENqdjd3R0I2cjFxTVB4d2s2XzZSVGwyTE5QNUtoZTBkSHVwb185U2tRWlNsMFVkYmRrZw?oc=5",
+    "source": "NeoTeo",
+    "company": "Amazon",
+    "published_at": "2026-11-28T14:50:59+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "AWS AI 지출 전략, CFO가 설명하다"
+  },
+  {
     "id": "372f8334e38c3f89",
     "title": "Just Bought a Mac This Black Friday? This Security Bundle Is 50% Off Until Cyber Monday",
     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNYWpNYVJpZ2J3YU9JTTZQdG9lSkhKZndLNWR0TEFtSmdVaVpqUVgtSXozaG4xWFUwVGRJVXdPemhIdW9DRFBiMGxUZVRkN1VJM00xbkh5N3k5SEk3RlVtWFBaZU5MNXQxUldwM1NQNkJXTGk5M0lUSnkzcTFUWDhXcUZDOGlVT2lxLUNYd0NhQU4zRFVSa2U0OTB0cjhIaG9ocWdCV1NGcmNPZGhsalRONFczMWFsSEE?oc=5",
@@ -268,6 +1698,16 @@
     "published_at": "2026-11-28T14:45:41+00:00",
     "first_seen_at": "2026-11-28T16:00:27.289980+00:00",
     "title_ko": "블랙프라이데이에 Mac을 구매했나요? 이 보안 번들은 사이버 먼데이까지 50% 할인"
+  },
+  {
+    "id": "b72a3c274273e914",
+    "title": "The Most Important Gemini Security Settings You Should Probably Be Using",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQTlvdmFIMjlWQ25DQkdoZlVrX2ZCOXhseWhhQXRXcnFQRzJLdGphRkowYzNFTWRITTduSEhJMGVLWFZCanJzRzVXMXZqWVQyaktaWUNJa0tseC0tdENLUVhnNkdBSzZ0ZldPVUt4TzNsX0o2bjVwVjZLUDl0ZEtaV0NPYVZqbndpc0dmZFdjdjZvUExFTVJPT1Q3d2g?oc=5",
+    "source": "Yahoo Tech",
+    "company": "Google",
+    "published_at": "2026-11-28T14:45:00+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "Gemini 보안을 위해 반드시 사용해야 할 주요 설정"
   },
   {
     "id": "d5daf511b0449fef",
@@ -330,6 +1770,26 @@
     "title_ko": "iOS 27이 Google Maps와 Waze의 CarPlay 경험을 방해할 수 있다"
   },
   {
+    "id": "b03768fa94a38e0a",
+    "title": "How Musk Funds the Impossible",
+    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBvcGR5Y2JPbWs2TWFpTHJjYmZfdFQ1a1VsV0dQNnItYkFDVmVwLWVMWXhDc3J1cTJueG9JMnQzU1dvUXRldW9CTWJyUHRPNnZxVldiOXUxbW1mbl9VUVpOZ2pBT2ctaUFEdll2TlowaEY3bVoxckUw?oc=5",
+    "source": "Sebastian Barros Newsletter",
+    "company": "Tesla",
+    "published_at": "2026-11-28T14:28:48+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "머스크는 불가능을 어떻게 자금 조달하는가"
+  },
+  {
+    "id": "bbc1295f636936aa",
+    "title": "These Post-Black Friday MacBook Deals Make Apple’s Laptops Up to $500 Off",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQYWxlbXptUUl1R1h4QlNiWjVEa0c5c0J5Y1hDLTJTM0lCbWp2bHkybmk4WWRwSUNxNjNheXZfdGN6VjV6cXN2Y3dZM2JFcUphVFZxNERlNmZ1T0hsUzRYbXJxaGZkeENNci1obmNydmRyeDlDMFVpeTgxOS0teVk0UVln?oc=5",
+    "source": "CNET",
+    "company": "Apple",
+    "published_at": "2026-11-28T14:27:39+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "블랙프라이데이 이후 MacBook 거래로 Apple 노트북을 최대 500달러 할인받을 수 있습니다"
+  },
+  {
     "id": "517f730fa928a845",
     "title": "I found the top Black Friday MacBook deals: $599 Neo, $999 Air",
     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAyXzlIZEw2T21SbV9pX09xMEt5OW5TVndOVHhyeC16Sk1UUWl2ejVXbUNjS2p4alRZZ21FUmxTWElkVVg4RHVRYkNvLTRDbUdSbGx0bWVCQXFkTDJyS2ZMLXd0S1ZCMXRWLUtpbGFsX2Vtbk9CTWc?oc=5",
@@ -350,6 +1810,26 @@
     "title_ko": "예측: Palantir와 Nvidia의 2027년 말 가치는? (힌트: 단 1개만 사기 좋음)"
   },
   {
+    "id": "f292453f39f50fe3",
+    "title": "Skip boring black and white, Lenovo has the Xbox Breaker controllers up to 33% off",
+    "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQR2x3OS1vTXpFMU05c2FrcjlTWmRPUW01VU5JUUM5X1p3UlRPLS1NdTZPNUc0OTZ2QkhmejNObWUwMDgxZ3VFWUFhQzhQa18ybXNKbTBxZHk0Nk9UZ0lDLTc0c092bjY0SGJjaE5EaVhYYTNmVklaRUNjcVZLQmNHalJMUUtpNG5mT1FKQ0xSRzBMM1BpSldXbzVkMDg4Z2lFWVZ5Y29kel9yWEVzaGNUaEJ6TGg2ZjE3aEZGWk9SbmhGS3lOc3l6czBlS08tVWZlNkNZRlpWcFM3WUlOQzJiblBlY2w0bVR0?oc=5",
+    "source": "Windows Central",
+    "company": "Microsoft",
+    "published_at": "2026-11-28T14:19:24+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "지루한 검은색과 흰색은 그만, Lenovo Xbox Breaker 컨트롤러 33% 할인"
+  },
+  {
+    "id": "a89afe3a9067f5e4",
+    "title": "Add haptics to your Windows 11 PC with 15% off the Logitech MX Master 4 this Black Friday weekend",
+    "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNRndEWkU0Z3FZaDAxWVlBbmJPYkJpVzhIa3dBZFdKMzY5aExsc01JSk9Qcl9tX3dBaW95bDJZVkVTZ3hFcDcwT2NLdFMtZy1WbzVNeEROMEJrbmNvOHJPQVd3OERiXzRKYnRNd1RGbFhtNWtMQ3dIcjdqMnRyYjFoN2FzUWR6UEp2WFllZFFnYkNuZE5uMlBMTkJqeEI4b0FhN2dWWm45WnlSWDhZSm5uNWI2LTNmQnlILU9YemJ4Q094NTY2Z2FYdG9YVUdFZVNWY25yR2o4YXB5dGN0aHZuT09jajJ6VzMxSF9EcUcxbVEtS2FCNENn?oc=5",
+    "source": "Windows Central",
+    "company": "Microsoft",
+    "published_at": "2026-11-28T14:13:46+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "Logitech MX Master 4를 15% 할인으로 Windows 11 PC에 햅틱 기능 추가하기"
+  },
+  {
     "id": "0e52a4d59f2c5cc8",
     "title": "Anterix and NextNav Stocks Soar as SpaceX Goes Spectrum Shopping",
     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZnpvT2gwODVNSlRTWHhLMHBwV0lGVE4wQ0tQTmhfMmpoWkNQQ1J3WmRaQ2tBaFZXTmpaX3ppdlFHbUhBeXdPQ2FjZmNOcTBBNkxOY0lLZGxfdmNnZzZVX1BJbkJfVXhVTHFReUVhQW5rWUc1TFJfRThTUnl5UkxFemRQcVUzM2V4SkVabDNIdFg0ZnRjd0xlX3M0NFBpdC1uZ1ROazBFdFdEU1ZT?oc=5",
@@ -368,6 +1848,16 @@
     "published_at": "2026-11-28T14:07:37+00:00",
     "first_seen_at": "2026-11-28T16:00:27.289980+00:00",
     "title_ko": "iOS 27 vs One UI 9: 0 판정, 3가지 미검증 속도 주장"
+  },
+  {
+    "id": "ed00a430673a1051",
+    "title": "Dutch Regulator Reports Zero Incidents With Tesla Assisted Driving",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQl91N0hlUXpaa3hybjA1SGExOG5DOXV3clZJM2lvallZOE11bTZJQWlhc0V2d2pRWGYwTklLc0RsX3h1dURUSHJPY1ZYdUxUYlhQdUtRTXlrMFVHSFFGdWF2dEl0WElCZEtIcUlIY1IwTWZlQW1zZTltSEE5bHRwTXhWTTVqQmlBV2p1ZjlrU2wzUjVCeEdFSUpZdk0xR3R6clJR?oc=5",
+    "source": "BASENOR - Tesla Accessories",
+    "company": "Tesla",
+    "published_at": "2026-11-28T14:06:01+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "네덜란드 규제당국, Tesla 보조 주행 관련 사고 사례 없음 보고"
   },
   {
     "id": "df0f5c4c73e685ec",
@@ -418,6 +1908,16 @@
     "published_at": "2026-11-28T14:00:00+00:00",
     "first_seen_at": "2026-11-28T16:00:27.289980+00:00",
     "title_ko": "Trump의 Nvidia 소동이 2028년 대선에 미칠 수 있는 영향"
+  },
+  {
+    "id": "49e66a1bfa97a5b1",
+    "title": "Not sold on Tesla Powerwall? There are great battery alternatives out there [update]",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPOUlZVlNEeTluMTYtSkRySVk3TDdZeExId3N2UVEwcmhfaDhFWGp1R1hNT1F4aUVoTlJrMk82U3BjOTdCb1VCWGE1YVdXTi1PNVR6T244WFJjLVdwZ05xZXlrM3Vsd3g3X1VWdkN6WjJCcGdma2wwMDc1Q1QxblRNN3ZDMG1uRktPX19xT1diZlhCMVNwbjBmRmxnYUxmUTJhekZ4U01PN1RDWWhQV3R1THZ2dlUzWkE?oc=5",
+    "source": "Electrek",
+    "company": "Tesla",
+    "published_at": "2026-11-28T14:00:00+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "Tesla Powerwall에 흥미 없다면? 훌륭한 배터리 대안들이 있다 [업데이트]"
   },
   {
     "id": "7dd4e020cb2afb56",
@@ -530,6 +2030,16 @@
     "title_ko": "당신의 다음 즐겨 찾는 주방 가전이 Amazon Early Cyber Monday 세일에 숨어 있을 수 있습니다…우리 추천 제품 쇼핑"
   },
   {
+    "id": "db47b7a7be937e20",
+    "title": "TechLatest AI & Tech Weekly #44",
+    "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5XMUNSNnZGS1RZSXNjR2lQNkJzbEpta19GN2ZFbWxQY2JnMXJockNfNHc2X0ZTNExhMzhB?oc=5",
+    "source": "Howl.Link",
+    "company": "Nvidia",
+    "published_at": "2026-11-28T13:35:58+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "테크래티스트 AI & 테크 주간지 #44"
+  },
+  {
     "id": "4d69391065312c83",
     "title": "Apple Watch SE 3 44mm is $209 for Cyber Monday, $70 off and $90 under Series 12",
     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9Nd1UtYVdMdTI0aEhpNV9DaC0zX1Qtakl4UG9wVXZPRzk0WllZd2pwS1cyaC1kcnlGNE1fWWp5X1M0cTQwcF9TQXpHVkpkTHNSMkl5YmUtU09hTU9lZDk4RDNCS2N6QnRqMW81ZmtPVllKNTA?oc=5",
@@ -588,6 +2098,16 @@
     "published_at": "2026-11-28T13:23:00+00:00",
     "first_seen_at": "2026-11-28T16:00:27.289980+00:00",
     "title_ko": "Elon Musk, 경쟁사 클라우드 거대 기업들을 'Slowpokes'와 'Hyposcalers'로 비난하며 Google이 SpaceX로부터 컴퓨팅을 임차하는 Anthropic에 합류할 수 있다고 말해"
+  },
+  {
+    "id": "3278294f25cdf192",
+    "title": "I'm sharing these 8 Black Friday SSD deals with my gaming Discord — Up to 49% off internal and external drives",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPcUhkMzdrd1FyNXA5bnMyTnJGMFJPQkEySEtNak1wVzR0X0JRaFZLQXkzSkN6VlpObU4tbGJkdWpRYXMtYUVEMURLSEpxRnpHWl9qNlpleC1iZ01zcGQ1NjBVR1YyNk1jbXFOZWtPeUtnaDM3NzNMU0dXcFFYSzE4M05BM203cGJ4WlNVZHhIUmtVYlpKQVZOTlNtbWFEREk?oc=5",
+    "source": "Windows Central",
+    "company": "Microsoft",
+    "published_at": "2026-11-28T13:22:39+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "8가지 블랙프라이데이 SSD 거래를 게이밍 Discord에 공유합니다 - 내장/외장 드라이브 최대 49% 할인"
   },
   {
     "id": "974d46dae85e6e36",
@@ -660,6 +2180,16 @@
     "title_ko": "연방정부, SpaceX의 AI 데이터 위성 100만 개 배치 계획 승인"
   },
   {
+    "id": "cb75c2ff433a81af",
+    "title": "Xbox's 20% Cut and Four Studio Sales: Inside the AI Budget Squeezing Microsoft's Gaming Division",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBZa2wtUER0RmQtdmxMOGFwaVFnd1J2bUNOTzRwbDJpTHJQRW1Cb29BUTZQbklHZlV3VGZMeUpNNnZSdG9IYUt5MWloRFY5RWlMWDVLZmRRWG41S0U?oc=5",
+    "source": "BigGo Finance",
+    "company": "Microsoft",
+    "published_at": "2026-11-28T13:08:00+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "Xbox 20% 인하 및 4개 스튜디오 매각: Microsoft 게이밍 부서를 압박하는 AI 예산"
+  },
+  {
     "id": "e1fba522501c78ff",
     "title": "Jensen Huang’s reported affairs rattled Nvidia, echoing scandals that hit Bill Gates and Jeff Bezos",
     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZTRlbXBpcVQ4ODFDRmlGZTZOUE9yS1JtNGNBSFoyZDdBRXRxcTZuMlExUVMzMjQyQnlhUFNWc3ZhOUI4NnlaU1dKSF8tY19GVXVpMHVFenlLdjZQV3EyQURjXzI2MW1jS2dmX2h2ZmlwNWR2M1phc0xJWThPUjd0c3ltdVFUTFplR0dGZ3R2RjZXclpjdThTa2s1eG01Q3VYeWJv?oc=5",
@@ -698,6 +2228,16 @@
     "published_at": "2026-11-28T13:04:57+00:00",
     "first_seen_at": "2026-11-28T16:00:27.289980+00:00",
     "title_ko": "Anthropic API Rust 마이그레이션: 팀의 검증 방법"
+  },
+  {
+    "id": "762ce9a703a378c7",
+    "title": "Why Everyone Stopped Buying Xbox｜ColdFusion",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1DcWRTOFVORFNIa0FvZDYwTy1BeUpJTjdzdlpiZTRfQVZKRjRuYWJxcDlkUnctbWs4T09qUjRUU1RHQTRPNmR3dFZjZDdyUlV5b3RTY1hXMGtFWGFWMWlJ?oc=5",
+    "source": "BigGo Finance",
+    "company": "Microsoft",
+    "published_at": "2026-11-28T13:02:51+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "모두가 Xbox 구매를 멈춘 이유｜ColdFusion"
   },
   {
     "id": "f1aad7fd8bcdb84c",
@@ -750,6 +2290,26 @@
     "title_ko": "사진을 고명암 영화처럼 보이게 만드는 방법"
   },
   {
+    "id": "a973b93996644003",
+    "title": "FCC approves Elon Musk’s 1-million-satellite 'Starmind' orbital data center plan — first 747-sized compute unit due by 2033 despite Kessler Syndrome fears",
+    "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxPVldnb21kQzFNSzhJc0xhZEI4cXNETHVIejYybThfUHJka05FUUJjVENEaW5kMWRsZHZHQzB0QTc4Y0tpYVVzQ3NaaWZBNnkweHNuWTA4d0ZldFpIVC1sbkc3d3Y5UWZOR1MyeGkwczA1LUd5MWF6ZFo3dW9RUzR0M284cVMwX1RUVlZxQkNmUzFLczdOazBzdExMekl2c0FKOE5LbmN1NzJfY0NEbFRIMjNTNmhPYTk1VUVCU2ZYekx4X2EzcG40YV9uc0J3T293SE9OT29qQjlhMjRlZTBld3Bxamk5MXVUWUZaejhrSDdQTHp5T19PZC1ORlA2MnZRUVFfUG5DRkhOcXNLenBUZUgtVUJTa0l3LWhqNWEtWjU4N09D?oc=5",
+    "source": "Tom's Hardware",
+    "company": "Tesla",
+    "published_at": "2026-11-28T13:00:00+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "FCC, 일론 머스크 '스타마인드' 100만 위성 궤도 데이터센터 계획 승인…Kessler 증후군 우려에도 2033년까지 747 규모 컴퓨팅 유닛 출범 예정"
+  },
+  {
+    "id": "db438a0380f69bf3",
+    "title": "OpenAI Countersues Apple, Accusing It of \"Coercing and Threatening\" Suppliers",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPQUpfSnBiS0ptOWFOeFBFM2E0THJiRnpMMm5ydktKbnR3R1lVXzZUNGxiaVpyM2FUbkJPNENqaFRPMnk3dzFsVXZHeTlTYUN1bEpNS05EeDJOSF95SFNMOHAwQWZZLVpFQmJfNS1MQ1Rrcl9sZm1KTGNjcEpzajByNTM2TmlydkRlYm5BdTNnbUt0Q1o4QTZ4WWRyRHExQlFEVERvWTNiTnZLS292WU1nd0F1M1NiOC1ROVE?oc=5",
+    "source": "24/7 Wall St.",
+    "company": "Microsoft",
+    "published_at": "2026-11-28T12:57:00+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "OpenAI, Apple을 반소송, '공급업체 협박 및 위협' 혐의"
+  },
+  {
     "id": "dddfe5fbcdd5415e",
     "title": "74-Country Outage Forced Microsoft's (NASDAQ: MSFT) One-Hour Recovery Pledge, But The Company Admits It Isn't There Yet",
     "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNaG9ic0libkxRWnloX1RZMXVPcDRaVlFoOFgxWGp2Y3FhcFA1Tks0UUNhZDAxUExmb0hKbkdKdEt2Q1RyWk15VGljeXdSWFBlcl92TnN3OE9lOVlBOEQwMGFfeldaYk9PcFNwcXZ5aExNb0RvMkgySDhydnpibURyMDMzU0VRcndFS1dRalhxYnVZM0dwZlJjcHpNeXExM3hKeF9TdEpNc190TEJ0Ry1Sa1hmNVNvaVE2ZmVLZDlNWTRqUUxveVdlTmNueF9USHE2NEk2Tm1GMFlHemNvNWVVNVNLSzgtdE53aVY5N0NsdDVxNXNv?oc=5",
@@ -780,6 +2340,26 @@
     "title_ko": "노르웨이 국부펀드 Tesla 급여 패키지: 1조 달러 반대 투표"
   },
   {
+    "id": "e9ac2e187c2e917c",
+    "title": "Ridley Scott’s New Series Officially Wins Big as Prime Video’s No. 1 Sci-Fi Show",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQXzMxZjBuWTVWdXR6dHlNZVhKaDBDZ3dHSzJmZm5FeF9Hc3dTUU5BZWc5NUpMcjRRNnNNRWpoX0ozdkpHOXpQMGRITnRuTVlNbzFoa3duWDMyVWZKRkY5WUhxRlVCR2NRbVV2WEVvR1ZkNGNMR2Z6NkN5QXpnVUdQSjZZdmNiYlZCbVFUVGpzOV9vMExVWUVHcE5ydUw?oc=5",
+    "source": "Collider",
+    "company": "Amazon",
+    "published_at": "2026-11-28T12:46:12+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "Ridley Scott의 신규 시리즈, Prime Video 최고 공상과학 프로그램으로 공식 성공"
+  },
+  {
+    "id": "2af96e5b100f33af",
+    "title": "GameSir G7 Pro Xbox Controllers are among the best, now they're on sale",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMVhWUXJzcFFkd0U5cHJjZFc4dTk2Z3NDNzdIaG5QNzFwRGwwN3ZUaFZUOFNBamhXLW01bDRvOFUyd2tOdXd2X1hLNUVmTjhUMlBFWDA1UGZsS2lLWk44clRGbl9rQVNYMUphay1pak9rN1FIQzljX3RTVC11Ym41dkRmM2V5UDE1YWRnQ0NHSUhMZDdJdlMzQm5HUEZiSW9LQzRoMEJTbUpybVdV?oc=5",
+    "source": "Windows Central",
+    "company": "Microsoft",
+    "published_at": "2026-11-28T12:44:28+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "GameSir G7 Pro Xbox 컨트롤러는 최고 중 하나, 이제 판매 중입니다"
+  },
+  {
     "id": "dd034630dbfee988",
     "title": "AirPods! iPads! Apple Watches! The Best Apple Cyber Monday Deals, All in One Place.",
     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9EZ21GcjdUWFZSNVdPV3haQUs4c2JNcUxSS1JuSGNjMFBFNVIzdEZjNFhEUko0bnFMWWwyWEs1VGJUdGQ3eFJMMWJzdFJXS3BjX3cyUVowbng3R3RsbTlueFZXZktoTlBKd2Vtc3ZyUmM3bGNRR3NzVVhvWQ?oc=5",
@@ -798,6 +2378,16 @@
     "published_at": "2026-11-28T12:40:45+00:00",
     "first_seen_at": "2026-11-28T16:00:27.289980+00:00",
     "title_ko": "Windows Update, Microsoft 자사 Defender가 보안 위협으로 표시한 취약한 Intel 드라이버 계속 배포"
+  },
+  {
+    "id": "169816dcb5e75877",
+    "title": "Back as Nvidia CEO, Jensen Huang heads to Washington for tough questions",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNcUNzbnhnVDRJSUFPaGdBdHFCMmVxZXE4UTI5cDlNRVYxVVpzSEtmOGo0d1FpOHRiOGNZcnRZS0tncnBBV2NJazdvZlp0Y1hjMXZmUG4tWlZRREVMZmg1UGZvU2k2M3hhZEJ5T1VGTEltREs2SnMxcW94U2xIVXR1WjMyYmozQVdTblU5RV92V3dFcm9DU0JmMkxScnFicW1BMWRxOG1NdVRBWVFBRVhQcTd0ci02TDg?oc=5",
+    "source": "NPR",
+    "company": "Nvidia",
+    "published_at": "2026-11-28T12:39:37+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "Nvidia CEO로 복귀한 젠슨 황, 어려운 질문 받기 위해 워싱턴으로"
   },
   {
     "id": "840f7c723d9a03ca",
@@ -950,6 +2540,16 @@
     "title_ko": "CoreWeave 매출 2배 이상 증가, Nvidia가 AI 클라우드 견인"
   },
   {
+    "id": "25fa29ec5cc450e7",
+    "title": "Norway's $2.2 Trillion Fund Will Oppose Elon Musk's 2025 Pay Package",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPaGFKX2NNTWphaVVwc2FjUXhQMV94M2ltTHhtWlVRMGxFelY2c3RCcEc3Y3JHX3ZObmdhSFdWNml4TjFJU2ZjUjBwZkk1bVNTemM1OW1nN1hpbDJpalJ5dDg0eHVXdTROVHNpcy1UZXhnODZiODJlTS00T0QzdFBnZGF6NzhpZlI3Q3UxM3pnZkI?oc=5",
+    "source": "Briefs Finance",
+    "company": "Tesla",
+    "published_at": "2026-11-28T12:15:00+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "노르웨이 2.2조 달러 펀드, 일론 머스크 2025년 임금 패키지에 반대 의결"
+  },
+  {
     "id": "80e4d88bd7ed53da",
     "title": "Meta Brings Instagram to India’s Living Room via CTV",
     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWnVnUmoxZzRleGlRUTlJS1NhczN4MDhtMkx6eXJKRDM3ajM4aGZpNnMxQUk3YnlKQmhnUlprYjY3NDk4SDRWb2FtcC1YZlFBT2ZQbnlHNXhYRWlPaS1lalVqSUhPcC1RU1RiRHNfaXJVcXpsVHp0Yjk2RF9MSGtrR3BRZEViNUZCS2kyQmtOOA?oc=5",
@@ -1048,6 +2648,16 @@
     "published_at": "2026-11-28T12:00:10+00:00",
     "first_seen_at": "2026-11-28T16:00:27.289980+00:00",
     "title_ko": "내 Moto Tag가 Pixel Tag의 최고 기능을 얻었으니, 실제로 작동하는지 테스트해봤다"
+  },
+  {
+    "id": "07a3c127e91d24d8",
+    "title": "Opinion | What the World’s Richest Man Did to the World’s Poorest Children",
+    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNeTRidS0wbl9mczhXZnFYZEtTcEs0T2ZWbGtCaUJ6TEt2VnJ2eWk5QVEyeEhxLW42Q1lBUjF1Um9ueFhsNXM1MWdVRzg2d2ExSFd1d3lUMUhxU1FhbDZweGVjNDEtaE1naTFQSm5IZ0hyV1cwTlNXcnFQZF9mb1dZdw?oc=5",
+    "source": "The New York Times",
+    "company": "Tesla",
+    "published_at": "2026-11-28T12:00:08+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "의견 | 세계에서 가장 부유한 사람이 세계에서 가장 가난한 아이들에게 한 일"
   },
   {
     "id": "f7c946d46826c566",
@@ -1200,6 +2810,36 @@
     "title_ko": "Morgens Waterfall Vintiadis & Co. Inc., Meta Platforms Inc. 신규 포지션 매수"
   },
   {
+    "id": "6b3f546c4cb15e52",
+    "title": "GTA VI Gets Special Treatment From XBOX When Cloud Streamed",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNeEtJX0hpbU1IdU1iVmVYdV9kWFA4WTdYUC1Qay1ZTG9PRTFrQW1zTERTdWtWb09JTzBhakRyOXRuVU9rSDk0T194YllfWF9zTGRHS3I5bXI0V280enhtNjZxb256MDRobVI3S3Y0ejBDczhQVno4bnhTVlJNVEZ4MV9oZmMwRTRDZVlSTjFQaw?oc=5",
+    "source": "RockstarINTEL",
+    "company": "Microsoft",
+    "published_at": "2026-11-28T11:43:02+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "GTA VI, XBOX 클라우드 스트리밍 시 특별 처우 받음"
+  },
+  {
+    "id": "4a5ad83538ecd010",
+    "title": "Anker Prime 300W power bank gets $100 off for Black Friday",
+    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxONXRkRFZzTEhkVkZoSTY3MXhDUkY2US13Yi1XWHQ3Y1BEYzhtWTU1UmQ5UzdKeTFpdG5VQ20xZmhKRk5ybEpFZGR4dmFvZGU0ZkxrdG16dlF1RVdyVUJ5Vy1qaWhXUHFvOFhoRUJqYUYtR3dWMldzYmxySjNPMkRsVnNsaUo?oc=5",
+    "source": "Android Authority",
+    "company": "Amazon",
+    "published_at": "2026-11-28T11:37:00+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "Anker Prime 300W 보조배터리, 블랙프라이데이 $100 할인"
+  },
+  {
+    "id": "a0f5c93585d46954",
+    "title": "Gavin Baker Got “Much Better Versions” of His Claude Code Builds From Grok Bot. Warning for Anthropic",
+    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNdFN5MUkyMFdSd0JhOFMwV1o5VHNBWGM1eU1OWmt0eVEzRjRscjVDbUVOMk02bFJtV3BNZ0F0SGJyVGVYdVdpaHhDTmJfdUY5bVJCVHVXQ0hoSVpoQVpYSDRoa1BxNzBwVWZXWjZLRDlKazBmNTliWlVoZ3VzMTVzWm1wN0RfZ1k2TlFFMzBkeGRjd2tJTVRvN0ZiOUZ4eDN1elFyWUtmY2RTbHJtdkszWkJLazRqUlJVZEF1OVdJUlptRVozU2YzdnF0dUpwSERGTGNB?oc=5",
+    "source": "TIKR.com",
+    "company": "Anthropic",
+    "published_at": "2026-11-28T11:33:39+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "Gavin Baker, Grok Bot에서 '훨씬 더 나은 버전'의 Claude 코드 빌드 획득 - Anthropic에 대한 경고"
+  },
+  {
     "id": "c37c4f7104da366d",
     "title": "Norway's wealth fund will vote against Musk's pay at Tesla's Dec. 3 meeting",
     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZEhPb3JNQnFrd1FSdzdSZHZHYk5FOG45aXhjUFJBcHl6MGhySzRQX1h1ZFE5bWZZbWE4eXNSVU9KSy1lR1BXaVJFZDRNSFplcmluQjNoTmUxQ1NDLWc1NFJZQk9Yb3VGWHhLbTFWSTVqankwWWsxbEFLM3ZjWV9QNXBrQXZfby1kTFRxakNEWHpLT3BGSjc0?oc=5",
@@ -1208,6 +2848,36 @@
     "published_at": "2026-11-28T11:31:05+00:00",
     "first_seen_at": "2026-11-28T16:00:27.289980+00:00",
     "title_ko": "노르웨이 국부펀드, 12월 3일 Tesla 주주총회서 Musk 연봉에 반대투표 예정"
+  },
+  {
+    "id": "712a65ac69005d9e",
+    "title": "Google Hits 1.09 PUE as Meta, AWS Push AI Cooling",
+    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxORXJQYWs0QXNTT1l5QWJ5dFpjU3BHcUhWajdLUk14VFNST2o0alZxX3ZRWVNaVnpVcHJYc0U4Z3ZSQS1fZ0JTYVJKRDVkVDEtR2ROU1RNMUpuTVhyejY5N3BMWEVVb3dZV0h5c2h3MGUwdnBWOGtHYUpOQTF5TzlPOXRiTV81Y2poRllZ?oc=5",
+    "source": "shattered.io",
+    "company": "Amazon",
+    "published_at": "2026-11-28T11:30:08+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "Google, 1.09 PUE 달성 - Meta와 AWS의 AI 냉각 경쟁"
+  },
+  {
+    "id": "277386c5e7a05149",
+    "title": "ChatGPT honeymoon is over: OpenAI’s GPT-6.2 update makes users hit usage limits up to 40% faster",
+    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPU1hNVUUxRk1mNVI5SXUyQ29SNmRwRlZwRlBTVW5jQnYyZk00cGozdnJpenptNk12M3haR29WRl9VaTUycnRqaUg5T0ZVVTJtQkh2MHpiS0M3T2RENkZDWU4yRThiVjlRU0hsWFpyUGZ6OE9PVG8tanV4ZUtSWWFFNXd2eS1pSV9mYmNheGJ0NW9IeXpoc0VZTXRua3RnT1MzdFNBSG5OcGQ3MDhya2ZNUFJGSC14aHpvUGNWRy1OYW1ZQUVJOWdQdWFOR1MzVjBqcWJzQzNjWU4?oc=5",
+    "source": "Clarin.com",
+    "company": "OpenAI",
+    "published_at": "2026-11-28T11:25:07+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "ChatGPT 초기 열풍의 종말: OpenAI의 GPT-6.2 업데이트로 사용량 제한 최대 40% 빨라져"
+  },
+  {
+    "id": "2e8993d7b5ef2516",
+    "title": "The RDNA 2 shader compiler for the Xbox Series X and S consoles has leaked online.",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWDl6TFlYMzgxM0VQcF9LLV82eFZ2c214emFJS3RGckpWMHZnSFUteHdYaXdZR1pKcjRjTWk5RGxzUnhOSWZfUWlOTjR4R0VCZHMxOE9XVXdJM2JEWDFiNTI3UjdIOXl3Q3BYWE1nY1pOZW5zNFZpUW9MUXowWkw5OWdrNmJMeGFMQS1XRlN0bWhhWEVvMHFyUFBuakdQaFRrOUs2MEFWaDZtTDA?oc=5",
+    "source": "GameGPU",
+    "company": "Microsoft",
+    "published_at": "2026-11-28T11:20:03+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "Xbox Series X·S 콘솔의 RDNA 2 셰이더 컴파일러 온라인 유출"
   },
   {
     "id": "47a4ce968c52ac64",
@@ -1320,6 +2990,16 @@
     "title_ko": "Google Pixel Tag 리뷰: Android 사용자를 위한 AirTag 경쟁 상품"
   },
   {
+    "id": "8252dbb67c836d03",
+    "title": "You Can Play GTA 6 on a Brand-New PS5 or Xbox for Under £20 a Month Thanks to Raylo's Black Friday Deals",
+    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5nUWwzWmg5MnFDU01VUXZmUEQ5ZEFnTFI0RWVhYjZFODV0VVhOVzE4aXQyb1M3MDdjNGRVVkJjN194Yy1uOHpRODBWbDM0OVdMZWNsMDVwd25EM05GcGdBeVdHckFBa1l4ZFdCZzY4SjVOSzhYdzhyeA?oc=5",
+    "source": "IGN",
+    "company": "Microsoft",
+    "published_at": "2026-11-28T10:53:35+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "Raylo의 블랙프라이데이 거래로 완전히 새로운 PS5 또는 Xbox에서 GTA 6을 월 £20 이하로 플레이하세요"
+  },
+  {
     "id": "8df3b0f58ca2dd91",
     "title": "Google interested in renting more computing power from SpaceX, Elon Musk says",
     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBHa3N4bjF6b29LRUxmLXFyTXgxT0c2bTdQeWZtNmVLVEF5Q1I1YVJDNE90TFA0VF9pQmRaZmhxRXA3ZGE4TkF1TFdSR0ptRzAtcmw5QUVYSWs?oc=5",
@@ -1330,6 +3010,16 @@
     "title_ko": "Google, SpaceX에서 더 많은 컴퓨팅 성능 임차에 관심 - Elon Musk 발표"
   },
   {
+    "id": "c292d798b5f4fd54",
+    "title": "Claude artifact desktop apps: setup and permissions",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZGptRHcyekpBUW9pYmtjelk3ZlZZbFhaNExseFJYUmZfcEpmNHNYdXBvU3lpYVc5Njc1MlJwMkNkbzVWWElDY2NYUFIyWVpqdXhGMUxfUWRFSnlNeUhZVWNXaF9QNDExY0VYLWdpOHJrSG13TTNaelFZenlwaGFsaDFB?oc=5",
+    "source": "NeoTeo",
+    "company": "Anthropic",
+    "published_at": "2026-11-28T10:51:18+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "Claude artifact 데스크톱 앱: 설정 및 권한"
+  },
+  {
     "id": "459cc12d6b9ba33a",
     "title": "Waystar, Google Cloud Expand AI Healthcare RCM Partnership",
     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNMk9tT2ZNa3k0OUNtVXhCN1FHYng3VFFhQzFMem5fRFI1cU5NZ0JMRzNUYjh6VWtvTmhIcVEzbEVzcy1Eb044TnlTNDRtaVJ1SFk2MGV6YV9CNmVNWGhwZElGalROdXA1RmI2eXpxYkdtZi1NbEVDUmZ4bXlQaEw2RmZNNFdfZFFkSjJYbHFNQjdaQXpOOGNJMHNnb2tfdHM?oc=5",
@@ -1338,6 +3028,16 @@
     "published_at": "2026-11-28T10:49:13+00:00",
     "first_seen_at": "2026-11-28T16:00:27.289980+00:00",
     "title_ko": "Waystar, Google Cloud와 AI 의료 RCM 파트너십 확대"
+  },
+  {
+    "id": "5de1d9e2727ef769",
+    "title": "SpaceX plans to launch a million new satellites – but their environmental impact has barely been assessed",
+    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNQWd6a1MtRG9xY1l4YUZZd1NFT1B0bXlRR3dPeW9QS2xkdkpFZ2tXenl0enlDRllnRVBSSDZ3ZGpvaE9kNnhaV291cHVPU0VuQks1VGJQVnhCSmY3eUpCRkJXbVdlQnBQSVpUdWdzelpoLUZpWkdEUTZWVnM1ZVlpMUp1aFhGekZxZV8zWkg2eVpUQk85aVZHX3BXSGJfZ2QwMWRraXdXRmdiRGxBUkIxZHRERm1QTmhMbGJyTXFCcy1QVWl5TFRYSVZUbDdlMUx5TmRSQw?oc=5",
+    "source": "The Conversation",
+    "company": "SpaceX",
+    "published_at": "2026-11-28T10:44:20+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "SpaceX, 100만 개 신규 위성 발사 계획…환경 영향 거의 평가되지 않음"
   },
   {
     "id": "85e529db52df16ab",
@@ -1418,6 +3118,16 @@
     "published_at": "2026-11-28T10:31:20+00:00",
     "first_seen_at": "2026-11-28T16:00:27.289980+00:00",
     "title_ko": "Elwood Capital Partners LP, Meta Platforms Inc. 주식 지분 증가"
+  },
+  {
+    "id": "416824bb47bbf63e",
+    "title": "Alan Ritchson's Reacher Officially Hits Major Milestone Ahead of Season 5",
+    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE10QXJOeEM4QTJiUk91dU81dnpRRl9RNWlic09MeDE3Wlh5M1Y4SjhldnZSNE5KRDE1YXlkRW5LcndIOE82Y2tjSHdpTGdlNkl5OGNnVmtqRXFvdTkxUnJkMC1FVzZGaEhiR3NDTFBZTVh2ek5EQkNNbTB0cEk?oc=5",
+    "source": "Polygon.com",
+    "company": "Amazon",
+    "published_at": "2026-11-28T10:30:18+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "Alan Ritchson의 Reacher, 시즌 5 앞두고 공식적으로 대기록 달성"
   },
   {
     "id": "d47d3c60e948ea37",
@@ -1590,6 +3300,16 @@
     "title_ko": "Google, 9억 2천만 달러 월간 거래로 SpaceX 컴퓨팅 성능 추가 임차 추진"
   },
   {
+    "id": "dc856ca0f38e78a2",
+    "title": "5 Years Ago Today: Prime Video Launched An Ambitious Fantasy Series Based On A Beloved Book Saga",
+    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA4SFNhMmRUUDBTMVNCVnlJaXZhSGV2LW5JMFpBb1Ixb05xMUJWaTJvTUR6WkhEV0t5ZW1teHc0MU9ESHZDYnJiWkE4S1BQME1FWVE?oc=5",
+    "source": "IMDb",
+    "company": "Amazon",
+    "published_at": "2026-11-28T09:49:14+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "5년 전 오늘: Prime Video가 사랑받는 판타지 소설 시리즈 기반 야심찬 시리즈 출시"
+  },
+  {
     "id": "cb888597e2faf150",
     "title": "OpenAI countersues Apple over trade secrets: 100+ leaked files and factory threats exposed",
     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxORFY3blk3T1plZzlzc3l0SXlrOVcxdERyY0h6a3FwODcxQUY4LUxxVkxORXpnVWtvbDRjRlpuR0tiWkRwS0hnOUFwOEpVQWpiLV8tcFVURTZrd3VoeHVEbmtiall2S3gxR3ZxalBHZVQ0Mi1QdGlFajdQNGhsU0g3UVJiZ0NqT19sdGc?oc=5",
@@ -1608,6 +3328,16 @@
     "published_at": "2026-11-28T09:45:34+00:00",
     "first_seen_at": "2026-11-28T16:00:27.289980+00:00",
     "title_ko": "Apple Watch SE 3, Amazon 블랙프라이데이 판매에서 단 $179—이번 주말 $70 절감"
+  },
+  {
+    "id": "3471c6b8b7188d12",
+    "title": "This $899 Surface Laptop 7 Amazon Black Friday deal is STILL active this weekend — a great price for what I called the best laptop ever",
+    "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQS0puNmhacVN1d21KWDRycW1zTVhhMHdWc2pfV29yTXZrMm5SYmpua2YxcmNuNDdEX0VuWlZmbHlEOWM1cGZGTDlnb2o3SVplLTlmdzBUeTgtOU95SDAzTlNscU11MDYyMEs4cmtwRUt2NUlLRnJTcngtRjh6TGd3aGlrRjZ6bGxLaXJNV0xRWDdqZkE1NVNpUUd4Rk42Nmlfa19ITzZoeEhZdUNua1pHUzM1T1ppM0JPV2NScnlBeXNQaVhqdjUzc3ZobjlVUnA0Y2RuRDNzZERxc0Z6TlllSkw0c3lFQ05NTVlncjFNWVpfTnZ6YVNZemlLR0tza0tIRTFpZEY1NjZRdw?oc=5",
+    "source": "Windows Central",
+    "company": "Microsoft",
+    "published_at": "2026-11-28T09:43:45+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "$899 Surface Laptop 7 Amazon 블랙프라이데이 거래, 주말에도 계속 진행 중 - 최고의 노트북이라 평가한 제품의 좋은 가격"
   },
   {
     "id": "21d0b3b591c346c7",
@@ -1640,6 +3370,16 @@
     "title_ko": "ChatGPT Atlas 종료 설명: 데이터 내보내기 및 2026년 AI 브라우저 보안 방법"
   },
   {
+    "id": "7772e30146c54fa2",
+    "title": "Why are Nvidia’s AI chips special?",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQaTNDSVBXZzV2ekhocHpzWjh0UFV1bHIxZFNQbm9VaEdKdzJaWmIxT0k3Q0d2QlUtSnFvbkYwSU84S3RJMUF6cGRaRk42Tl9FODk4SW41cDhyUl84bU5lMGFVOUtRZXpTTW9RMHRTeGRPeWRDQ3dlYjQzbVA3Tzk1VHBzOExZTXc?oc=5",
+    "source": "Fast Company",
+    "company": "Nvidia",
+    "published_at": "2026-11-28T09:34:23+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "Nvidia의 AI 칩이 특별한 이유는?"
+  },
+  {
     "id": "8c67076b4b01a51d",
     "title": "MacBook Neo drops $100 to $599 for Cyber Monday, $50 under Apple’s student price",
     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE16Rjczdk5WdThTNzMzVG00SjUtLWtpMC1teGtRdml6UWsxbm92Vjl6SXM1NDhNVjUwR1RZRWpJRHhrMFVvN2k2Wmg2aDFmZ1diQ3h3SldRTzl5bGgyWGlFRU9yd1phTnJKR3lOR014Yi00dnFHa2lv?oc=5",
@@ -1670,6 +3410,16 @@
     "title_ko": "13인치 M5 MacBook Air $999에 판매, $300 할인 및 Apple 학생가 기준 $200 절감"
   },
   {
+    "id": "f6049c43ed6641ac",
+    "title": "GTA 6 came out this week, and somehow it’s already up to 22% off on Xbox in the UK",
+    "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNUHJMT0t0eFgwdWtJUndwT1N1bTdpVnZXQ0E0NUJ4S1dRMnVLMEFWc1duV3NSN0dwN1l5RkZOX180ejg3ME0wMndhU3RBdTFxc1BlREtSUzY0T2ZCYmoteThHdDJBZG8wV0VwQmplSkVFMHZTLVlTbGdsTHRBVWJhVWlJMC03cm9JX2YyT1Z5UFlKemFUeHpEVFA5b0djWV9yekRQS2JwUEZZQm5WYk9zRHQ0MlNmSE5zbmtwRi01aHdyVjA3UFVrQWc0bFhGQUZMdUxBdC1yMmxhb1RTck9KTVR5aXREaTNjYnhBclh6QTlJZVR2a2Y2ZXpkQ1M?oc=5",
+    "source": "Windows Central",
+    "company": "Microsoft",
+    "published_at": "2026-11-28T09:23:42+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "GTA 6 출시 후, 영국에서 Xbox 버전이 이미 22% 할인 중"
+  },
+  {
     "id": "5e41e19fb273d800",
     "title": "Jeff Bezos predicted Amazon would go bankrupt one day. Only one Fortune 500 No. 1 ever has",
     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNb2c5dVFFZE1HU0NjWkVCWXg2TnJDY3lfb1BWS0hzdFVRUUt6OVp2Mk1RcUo0VGFMVnY3bUN6U1gyb3BUVXYtY1dHQ3hBRlhSWmtpVmlzRjA1WWdwUDZ3SEFyX3hpZUhZMUlMTzY3bEhsR0pSRVMtOHZJRTU3WVR1bGdZLVA?oc=5",
@@ -1688,6 +3438,16 @@
     "published_at": "2026-11-28T09:11:17+00:00",
     "first_seen_at": "2026-11-28T16:00:27.289980+00:00",
     "title_ko": "Meta Platforms, 호주 모니터링 법 및 신규 EU AI 조사에 직면"
+  },
+  {
+    "id": "5af1e0e29c17ffc5",
+    "title": "What Apple Watch That Detects Blood Sugar Is and Who It Fits Best",
+    "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxON3JfQ2tONlBvZzVwY25ndy1fODVPWmoyZmp6SHVTM0ZxQTI5bUdsZ29qVFdwZW1wWDgzOE0tb0htVjRHUjBDbEpiT0dONk9PVnVNUG9iMVdSUXlGSExoc1cwTmpiZEJkTXhvc01kakcyTmVkUGpHb19xVWRXMWx5S2dRdGRvLXpaRnh5R19nMF82NnpVaDhCZWdHZnNGR0dFZXU4eFpLS0JoSnNCRHpmcnJKS1FZX2V6a1JVMFctVW4tOW9UbExxRXBJZVQ4Q1RiRnJidVI5Z1laamJndU9xeE1FYl85R0U?oc=5",
+    "source": "Comité Asesor de Vacunas de la AEP",
+    "company": "Apple",
+    "published_at": "2026-11-28T09:09:09+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "혈당을 감지하는 Apple Watch란 무엇이고 누가 가장 적합한가"
   },
   {
     "id": "e142adbdfab57bad",
@@ -1778,6 +3538,16 @@
     "published_at": "2026-11-28T08:55:08+00:00",
     "first_seen_at": "2026-11-28T16:00:27.289980+00:00",
     "title_ko": "약 6만 명의 Microsoft 직원, Nadella의 AI 관련 언급 인용"
+  },
+  {
+    "id": "850c11da00b11fe7",
+    "title": "Best Apple Cyber Monday UK deals LIVE: iPads, AirPods, MacBooks and more",
+    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE91aUNQY3pJM0huak96cDlIVXNnNGlsQ3kxckIyUllfOHNVaGZmYTdSQ3FxWC1lVmNLUUt5eV94cW1ody1jQUt2Q0NJVUF4Q3FUZG9XcGh6YWZDM2syTUFXUHBtcmdxYXViM0FXTzRUSmt4RUdQS3RrOW9Jd1I?oc=5",
+    "source": "T3",
+    "company": "Apple",
+    "published_at": "2026-11-28T08:43:57+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "Apple 사이버 먼데이 영국 거래 현재 진행 중: iPad, AirPods, MacBook 등"
   },
   {
     "id": "18c85ca4f45cc01a",
@@ -1928,6 +3698,16 @@
     "published_at": "2026-11-28T08:03:18+00:00",
     "first_seen_at": "2026-11-28T16:00:27.289980+00:00",
     "title_ko": "Jensen Huang의 Nvidia 복귀와 관련된 많은, 많은 문제들"
+  },
+  {
+    "id": "69c1dfff47c58015",
+    "title": "I'm an astronomer. Here's why Elon Musk's planned one million satellites could be a very bad idea",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOVVhUTRHaXpfMXp5Zi1DZTdCTVRCczVLZ3hzWjdfT0hCaEZOZjM4MEVEMlc0RHEzanF2NUlfa0NKZjFQQnhBWkhFbHRIYzZIdFBPTjVuTXdFazFGNUdZd291TnN5V0xZWm5YVU5sYjRzbFJYMnRxVFgyUXdqNjQ4M1g2enFRVlI4bHg3VjcyQjU1QUNYS1JxejJOMk1xZ1Y5OFpPa0x6cDY?oc=5",
+    "source": "BBC Sky at Night Magazine",
+    "company": "Tesla",
+    "published_at": "2026-11-28T08:03:00+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "천문학자입니다. 일론 머스크 계획의 100만 위성이 매우 위험할 수 있는 이유"
   },
   {
     "id": "d84ebcdd55b4626a",
@@ -2100,6 +3880,16 @@
     "title_ko": "Claude 샌드박스 탈출: Anthropic이 측정한 Siren"
   },
   {
+    "id": "c7e0bc5cd21a25d5",
+    "title": "M5 MacBook Air Falls to $999 as Black Friday Discounts Erase Apple's June Price Hike",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBENG5GRTJ3dDVfNExZU2prWVpIRXpJMS16eFZGNkZaN3R3MWl4WWtQejJ6VjJ3NFlodmV5NkxBWVRuWkJNbHpSUHU4elpwMjIxNy1xN3FaSVl2bERxQzhCWmVzaFV6V1lDTFBEcXVzYVo4aW9rQlE?oc=5",
+    "source": "BigGo Finance",
+    "company": "Apple",
+    "published_at": "2026-11-28T06:55:00+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "M5 MacBook Air, 블랙프라이데이 할인으로 999달러로 하락하며 Apple의 6월 인상 상쇄"
+  },
+  {
     "id": "ee40fa9ce283660a",
     "title": "OpenAI files countersuit against Apple in dispute over alleged trade secret theft",
     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdFVDU1Z5QUdjQzlCaGlwdnEyWTZQc214X1BwSkxPN2FnbnQ5MDlYb3NxY3d2ZS1oVXR0aFNBUm9vVHFnQXlscG9HTEJvT1B5SWJWQnozUkNwd2ZIMFhuQmxEckRsX3M1cEVuZXo2VG1oUGJZYmdZb2Fkd1hYUlBMaEZKVzdWTjM4R25XREIxNjVxN1haUlBKUFg1M0RuTmJWSWNHZWxsQ1h6Q3BiZWs1M3dVSEJhMzZrc09MbWN3cUw4Yk9WaUJIOWNQNDMzdw?oc=5",
@@ -2200,6 +3990,16 @@
     "title_ko": "데이터센터 수요 주목할 Nvidia, AI 인프라 관련 주식"
   },
   {
+    "id": "5f410e3c0486b57f",
+    "title": "The women who built Anthropic: Meet the female force behind Claude",
+    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNYTdfbzU3UllmZXJ2WTVMSDhCR05Sd2pBZlFWOGFkWDlGSzJGMWxsblFoNmU3bFdTemVJMkRReHBhVFREWjZvdzFpTmY2VFo2Q09oRUtfQ1lfXzNtT3NvZTVFblppSVNlWUdSblotRWZKeW94ZXhjc0xvWXJrbVY1bk1BSnhwOHhJUnZpcUEyN3RKdFZCaU1ISGM5aFBzZ25KV2hlbFdvT0VoV3Z1UmwtQmlrVGswYnNCWXM2b0l6NUNyVWxzNzc2NXk3RGZ6T1FxODJVcXV1VmRkUdIB4gFBVV95cUxPZDlYdUlNYUhNSm5fZFpaSDRfVFgzWlpXaVctT0VsOXgxZGRrSldiUjc1aDdIaWozUWpwT3MxOUhfakViTUx0cE5RT0pFdVl2VV83ek56WUNoalR0dlNjNU95cU9pbVdXa0lFRGdnRlNjZ0h6OFEzMWRSdThGcU9nUUVRQ0VKZE5GQ05XU1ZZNGZ3WTRKZzFUUnFOems0SVJtVGtIcG9qdmp6QnYxY2YwbXJRSzZuVTJlLVZWZ0FkcWFUWDN3TTJvTnNyNXpsMS1tQnNBNkIxZHJkSkRrMnE4WEJR?oc=5",
+    "source": "The Times of India",
+    "company": "Anthropic",
+    "published_at": "2026-11-28T06:07:23+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "Anthropic을 만든 여성들: Claude 뒤에 있는 여성 세력을 만나다"
+  },
+  {
     "id": "53d08c058afc415e",
     "title": "MacBook Pro: Apple’s new touchscreen laptop hits new heights",
     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNMUJxYmV3YnB0WFQwR2dlekJUbnpMWHplYko5aFNfeWJqSWJHY29NUzhmeEZKSk45dmc2NG5xd1M5d25aOFQ5cjlOT0ladHU5VFF1RXplcHdNZ2VkazgzbEZUdEctZHFod1ZNM0xBdlpPMnh2UTd6OEd0WXVUS1ZzZVJ3SE5LRXh0T19OamcxcTVaaUxKMnRnTDV5czdaWGJEWDBlTmQ5RnlrdXJRX213WnFJbF9tb2xWRG1kMGdockNVdUlmQlZ5Vg?oc=5",
@@ -2258,6 +4058,16 @@
     "published_at": "2026-11-28T05:25:42+00:00",
     "first_seen_at": "2026-11-28T06:51:33.309313+00:00",
     "title_ko": "T-Mobile의 Pixel 사용자, 11월 Android 17 업데이트 미출시로 인내심 한계"
+  },
+  {
+    "id": "fbf46dc0ee029fcb",
+    "title": "Xbox Studio inXile Entertainment Hit By Gunfire",
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9QbS1NVTZjdktGNkdTVGNGSVpTSnNfd1AtelZ1THQyd250ekFBT0JtVjlXcnBYdVlsdEc4VXRQTUtSVndSUkpBdGhwZlRrVEdFUlRDZTc2S0J2Q1NyYUJXbg?oc=5",
+    "source": "IMDb",
+    "company": "Microsoft",
+    "published_at": "2026-11-28T05:24:45+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "Xbox 스튜디오 inXile Entertainment, 총기 난사 사건으로 피해"
   },
   {
     "id": "72a23c0455b29f3f",
@@ -2338,6 +4148,16 @@
     "published_at": "2026-11-28T05:10:55+00:00",
     "first_seen_at": "2026-11-28T16:00:27.289980+00:00",
     "title_ko": "Andoni Iraola의 Everton 사전 기자회견"
+  },
+  {
+    "id": "9e27f97ea2ed4588",
+    "title": "Azure Synapse vs Snowflake on the terms that matter",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPdF9abGNQZFNJdmtkc1RaUGZjdjdKdzNlNE96UGJ1VzhiVE5WUkFURzJza0hMbGlpcGt6VEtuVGxPQ1pKVVc5bGM5ZkVMMmpXUEI1djlXSENoUHJ2OEE1elRFaE9VZ0Nuc3NCYXpyWU1nRVpwTWYtdU1id2lxRXVPdGZuOFJsUWNzcnNoWEpxVGVuSmg5SU5qcGc2SUdzXzJzNUNGdnBXV0RxN1ppQkVULWY4N2l3VTVl?oc=5",
+    "source": "Reply",
+    "company": "Microsoft",
+    "published_at": "2026-11-28T05:08:03+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "Azure Synapse vs Snowflake, 중요한 조건들로 비교"
   },
   {
     "id": "89083ec89ee4bcda",
@@ -2538,6 +4358,16 @@
     "published_at": "2026-11-28T03:39:26+00:00",
     "first_seen_at": "2026-11-28T16:00:27.289980+00:00",
     "title_ko": "칠레 항소법원, 감시 시험 중 ChatGPT 사용한 치대생의 대학 제명 판결 유지"
+  },
+  {
+    "id": "1f3e3ac3925d172e",
+    "title": "Apparently the iPhone Air 2 isn’t going to be as big of an upgrade as we thought",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTnlCbHd3dlYwWVhRY0ZwREVabUIzN2haeV9BTlBFVVRrSmJaTWhmSXI3RXFqZ2ZRQmlfOUNPWDkxMFZRTS0yRm1BWVFZMGVVdWZkQXo0ZDFtLWJzSzFwS3NnOWU3RDFJQVhOa1JwdDlDUndFVHVIY25TNnZBV1JZYzcwZVJjUUFOUjJrMUxubHNRUkhaTzlaaw?oc=5",
+    "source": "PhoneArena",
+    "company": "Apple",
+    "published_at": "2026-11-28T03:36:24+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "iPhone Air 2가 우리가 생각했던 만큼 큰 업그레이드가 아닐 것 같습니다"
   },
   {
     "id": "55d757e38d3f8e03",
@@ -2750,6 +4580,16 @@
     "title_ko": "Amazon의 $599 MacBook Neo 블랙프라이데이 할인, 마지막 기회"
   },
   {
+    "id": "75f74f49c8de9540",
+    "title": "OpenAI is now accusing Apple of the very thing Apple sued it over",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxONXVyemFhX3h2bHFlVDJlSGh3ZUF6VVJHUEhCdC1MbXppWmtjS0U3UUwtX0ZsWWFCZEFocFhoRDdIeXVLWXFZNEFISzNwZ3VVZDV2ZXBOUmk1eC1KN25SOU9kQVY5UXVtNnh3WEFlbVRXNU9PR3Y0NklGSUZnWnZUME9EdDRuRlVlOFZDdF9DZThuS2kyc29fSHI3WXUyckFPMWtfbEFrSVpOZw?oc=5",
+    "source": "Digital Trends",
+    "company": "Microsoft",
+    "published_at": "2026-11-28T02:07:47+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "OpenAI, Apple이 자신을 상대로 제기한 그 같은 혐의로 Apple 비난"
+  },
+  {
     "id": "5515f72eb2ae0b25",
     "title": "Your NVIDIA GPU Driver May Be Destroying Your SSD. And the Fix is Causing Black Screens.",
     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQWkVtTU9sblNmdGg2cmplaGlaTldGZUhzYWpuaUNpMkYxREhxUXlhakxTeGdKS0JLMThMRi1PMEJQSDV5angtMkotUDFMSjI5Q1Rjd0lCcFR3S25OeVp1NzhKZ2UzWUxVcEtLU1RPQWNHa2dmbDV5Y0NIcW1uZDNEYUVONWlzVnY5TkFfSkIyLVBGaVhKaUNhNlE4SU0zUl9oYV9jdlRXRjhhbnQxenhYVzhkM1FnQ21XczRYa0FpSkx1LW5SQWZmRVdhcVBQeVU?oc=5",
@@ -2888,6 +4728,16 @@
     "published_at": "2026-11-28T01:01:00+00:00",
     "first_seen_at": "2026-11-28T06:51:33.309313+00:00",
     "title_ko": "Best Buy 블랙프라이데이 2026: 현재 37가지 할인 진행 중"
+  },
+  {
+    "id": "8c3b43294e1170cf",
+    "title": "I don't miss hunting for drivers on Windows because Linux just works out of the box",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPQ3NtYUFPOEx3SkhJRk16eHJXMVJNSk01XzRwbUVicFV4aXozeFg0Mmw3NFRUNkxYOW1TVjF1YVo0SWNyWk81Zm1Ya1gyYkU5UExIT0dBZTFXOVpFUjMyZ2FyNV9USXdmMy1jc2lvamxLWVRYSEVjY3hpdEdkOWNLakJTa1lTRDFOcVJBWjd0Q09VZzFhZFZsRUdkdnhINFVIaDMxUTJaYUZHT0N2eTBFbU81TWw?oc=5",
+    "source": "XDA",
+    "company": "Microsoft",
+    "published_at": "2026-11-28T01:00:00+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "Linux는 기본적으로 작동하므로 Windows에서 드라이버를 찾느라 고생하지 않습니다"
   },
   {
     "id": "d41cd1b1ddb25a5c",
@@ -3230,6 +5080,16 @@
     "title_ko": "WhatsApp, eSIM 판매 시작... 통신사들은 교훈을 얻지 못했나"
   },
   {
+    "id": "f2bfb2d1a32836e4",
+    "title": "5 Best New Movies And Shows To Stream This Weekend On Netflix, Prime Video, HBO Max, And More (Nov. 27-29)",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQlhKN3BaaTZmeUE3U2dFUzExeDdjTEIwSjJNQi1KQWh3S0RjcGI4U21LX1lTXzQzN3k4eWpEbHREWWJGV0RVQ21qN3I5MzBKWmFkNDBINTVMTnBGQzZOTzI5RVdzZHc4Qm9iUmVsel9FVDZoZHhNQ0xhaGM5enF1MlZZbVFVY24xRlVMSGxRQmhFSGpHbzJuUVluRU5KNDNDQXRxZ0h3ay1lZW5r?oc=5",
+    "source": "SlashFilm",
+    "company": "Amazon",
+    "published_at": "2026-11-27T23:00:00+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "11월 27-29일 Netflix, Prime Video, HBO Max 등에서 스트리밍할 최고의 신작 영화 및 드라마 5선"
+  },
+  {
     "id": "81b8da5429471814",
     "title": "Al Michaels shares text from Aaron Rodgers during 'Black Friday' Steelers game",
     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTGFqTnNJeHdHdHprQjRVZnF4RGZhTFhlT2xlN0ZuREZVOE9WMndSUjFEVUo1NGlJWHZ6X3JfbzdSMlhmTXRUc3NVeDVnb1lIS044UThaY3hxVDBsVXJvSDZ1cU54QW9uaUhWVmpsY3oza2ZDSHlLXzFWRS1BZTBaQl9GQjAyYjVDc2c?oc=5",
@@ -3308,6 +5168,16 @@
     "published_at": "2026-11-27T22:40:00+00:00",
     "first_seen_at": "2026-11-27T23:16:30.766834+00:00",
     "title_ko": "Chuck Lorre, 'Young Sheldon' 카메오 촬영 중 Elon Musk가 '정말 친절했다'고 발언"
+  },
+  {
+    "id": "76b9505c10394101",
+    "title": "Black Friday Deal: Amazon Marks Down AMC+ Subscription to Just $1.99/Month, A 75% Savings",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdU56RTEyUU9YRWdmUC1CdjF4NU1ib1pVeXlYaVBKUjdFQjN4WmNwVjNYVEdJTG5oSUpTQXVJSl9rWjhUWU56cXpGcG95TmFCVkVqWU9mc1FSM3JEQmVxM1FUMHhOeUJQQW1jRDZyaU1WbjR4NkY5T0FTck95SEhDNVQ1blp4Szdkd3BIVGRVQmQ2UWZTWjB1S2lMZW5GS1FJM0gtbEZ4UzRaVGVPTzZjbEowM2dFTnRxVVNF?oc=5",
+    "source": "Billboard",
+    "company": "Amazon",
+    "published_at": "2026-11-27T22:38:42+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "블랙프라이데이 딜: Amazon, AMC+ 구독 $1.99/월로 인하 - 75% 할인"
   },
   {
     "id": "2f0ce04738bea378",
@@ -3718,6 +5588,16 @@
     "published_at": "2026-11-27T21:05:06+00:00",
     "first_seen_at": "2026-11-27T23:16:30.766834+00:00",
     "title_ko": "Prime Video 생중계: Broncos, 세이프티 후 Aaron Rodgers의 세리머니 조롱"
+  },
+  {
+    "id": "f1152c4752c2aa69",
+    "title": "Pay once for Microsoft Office 2021 with this $22.97 Black Friday deal",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPV0ZCNHhJTE8zT3pwRGNSU3lvcVVRbnRUaGo4Rzljek9mamxZeWdHd2NsNXR4WjJJclJiVzRtTWNMVHFYR2JkZVdLbC1uaTJtc2JCOHV4Y21rZ2NwcTlvY21WbzVaQ2ZhY3ZHcXpKZ0wzeUlWSnBBQWgzTThHVm1halBmY0x6bHEyQnlrSWx5TVE?oc=5",
+    "source": "SFGATE",
+    "company": "Microsoft",
+    "published_at": "2026-11-27T21:01:57+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "Microsoft Office 2021 한 번의 결제로 구매 - 블랙프라이데이 $22.97"
   },
   {
     "id": "d5adbddd90e4c983",
@@ -4640,6 +6520,16 @@
     "title_ko": "Ray-Ban Meta, 필리핀 출시, 차세대 AI 안경 제공"
   },
   {
+    "id": "0bb9f5bf76568e12",
+    "title": "Trump to visit groundbreaking for semiconductor manufacturer that supplies Nvidia",
+    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNWUdjZHEtamo1cF80S3dpX1JYaWdORUJDSXhaTzlfRWJNam1CZ3pXdGVtTGJNSGR1TzJBLU5NdVlXR05za21LYWw3WGF2Z2xFTDZBc0xnUWxlZlotRWl3MVdwdUdYWmFHa1JzUEpIcVgwZWswWkU3MzBmM3phOUFYXzN0b2_SAYoBQVVfeXFMTm53MkdRcUtTRHFSVUFocWo0U2JzanlSdjFQNk1qNExfVTdlOERCSm1HU3lLdkZtb0hYM3dRNGVKWlNnSDE4X19UUnJQVUptRzlYWFF2c3lqUHQzOWpsSk4wdWgxY2ZqLW9XdmIwT2FtNUxxaGJBakI1bDhMVU9CNzR6TU1nbl92YnFR?oc=5",
+    "source": "The Hill",
+    "company": "Nvidia",
+    "published_at": "2026-11-27T18:49:00+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "Trump, Nvidia에 공급하는 반도체 제조업체의 착공식 방문"
+  },
+  {
     "id": "be51e95129145dd0",
     "title": "OpenAI countersues Apple for stealing trade secrets, FT reports",
     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5URmQ2TnhPQWtJVjhQOEItdm96RllnR3Z4eFFkVFhMd1FGRnZpVUZSYkt3UGF2V1NJR2xubWFkMnZkcTZ2ejlMOWNhRG5XUlVtSGxNN2d5ckRhcm1SMnlfZkZmVS1oM3RUcGc?oc=5",
@@ -5418,6 +7308,16 @@
     "published_at": "2026-11-27T17:06:00+00:00",
     "first_seen_at": "2026-11-27T23:16:30.766834+00:00",
     "title_ko": "Musk가 Cybertruck 단종 후 중고차 가격 급등, 150만 달러 호가도"
+  },
+  {
+    "id": "14d7cb95708a1e45",
+    "title": "I found the best XBOX Black Friday deals at Walmart, Amazon & Target — but they won’t last long",
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQd1M1QkJLZ2xyX25ZWjBWN3F5bW1YVy1nR3BBTHFWQVpBU2ZqMmhNak1xZU95T0R3dzhlSWFrT0hsS3FEQ0JxZXlBQnVTT25uX0dDTWpoZGMxaFRiZVd4Y2xjR1V4YmdwSkNuTG9RckRLbVV6WEZjbndfOUpXaUtjamczM2dyUF80Sm5aRUdzMjZaWEFsLTl2VXk2RU9WRnAxZEJFZjJnemdNR2tDZ05XS2owNW1ONXRmeDltRXBPajBhYUJVUktXbWtR0gHeAUFVX3lxTE1jakJDU1lia2xEa3pxTDd6WmExVS10eDl4bG15bWhTLWRGOWdPN08tNGI0bmtzSnpGVnh2WDg1U1lwRC02T3IxZTNaa0otVkhORmVFMlFIRFUxWDVCenIybUFENVhXeGhIU1ZsTWkxeWlRc3BhOUpFdFpsZHN0VVFsczg2Y1NHY3Nia3BqSi1fcjcydFdGRmx6c2VsMFZfWEZ6WHp5OXBhX2htWWp0YjBtYjRCSVhJc2ZTamZpY21VaVk2WDV0Q2NoblNLSWVxVVRIMmY0SVBkQzU4dGpPdw?oc=5",
+    "source": "AL.com",
+    "company": "Microsoft",
+    "published_at": "2026-11-27T17:05:00+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "Walmart, Amazon, Target에서 최고의 Xbox 블랙프라이데이 거래를 찾았습니다 - 오래 가지 않을 것입니다"
   },
   {
     "id": "f992e918b818a2ec",
@@ -6430,6 +8330,16 @@
     "title_ko": "텍사스 차기 AG, Tesla와 SpaceX 표적: 2027년 1월 2개 조사"
   },
   {
+    "id": "6003bd1567d5be52",
+    "title": "I Turned £199 Into Over Two Years of Game Pass Ultimate This Black Friday – Here’s Exactly How",
+    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNTW81TERkYjdJWWJVejhLcXJ2MVF5SWl5ZjgyN0U5YWlwZVhoX0xna3o2MkR4SFREYkd2b01tbmhGZVhleHNianBsSmJsakNiN05aMm9lZ3dteEx3QXYzN3U1eFlaS0FIQldGQ0lWaWMzazJoVTNxUXBjNXZVRjNNcEQ0MjJOaG1zUDE5SkVRb2hUZi1uajhMQTJrR3JyaVJ2V015ci1NQnlrbnNjUENzUWt0ejBEVjhnTFNPemYxc2NaaFBWMGkzTUFldTJJQQ?oc=5",
+    "source": "IGN",
+    "company": "Microsoft",
+    "published_at": "2026-11-27T15:13:13+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "£199로 2년 이상의 Game Pass Ultimate를 구매한 방법 - 블랙프라이데이 꿀팁"
+  },
+  {
     "id": "20d5ed4b1ca2aa16",
     "title": "Chinese firms installed Nvidia’s Blackwell chips in Shanghai, Bloomberg reports",
     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNeUFYWHJkSnB1a1JrM3VkLUtpcTFPVDNYZ2lEUEsxVkdsVktnOG9vVFJRSnVkMi1zUGFtLUNyZDdmM1BpUmhRa0R5cmNIMXRDQnhQam1RcDRWcVRZVkpwTGtTLU1GdklvNXpCWWlCRGxkRjJtZWx5VnVocGt1d2lyLWxuRmpOS1Nhc21idjQ2ZXQ5UmVJVE1WOFRKMWxsNnpESDVRTFN2bmUwc2lOUkhOVlBR?oc=5",
@@ -6888,6 +8798,16 @@
     "published_at": "2026-11-27T14:08:00+00:00",
     "first_seen_at": "2026-11-27T14:47:09.699866+00:00",
     "title_ko": "Microsoft의 Copilot 개편, AI PC를 에이전트 PC로 전환 중"
+  },
+  {
+    "id": "782466b03dd1d5ac",
+    "title": "Apple iPhone 18 And iPhone Air 2 Designs Revealed In New Images",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSXB0TlRTRDRRTUVhOTN0Zi16VEN1VnZ2cWttcURPM2lsekhXOW9BWmtmUklnRW1ZelNIa0tkN1NzX2diam9RRUhnQjIyRFFSMEU0Qi04cFMtTHNmTERyVnIwR20wQ2FlSUppV3hUUmxuSUotU1phbkxFWjNCS0w4Ukh6MlRrUi1yYWxmZjFRUUViTXNxcXhFM2tfN09TN0J6MGdmNHRXVDJIbU9PM09nWUNjWFVLLXc?oc=5",
+    "source": "Forbes",
+    "company": "Apple",
+    "published_at": "2026-11-27T14:08:00+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "Apple iPhone 18과 iPhone Air 2 디자인 새로운 이미지로 공개"
   },
   {
     "id": "06da0f5bcb000e00",
@@ -7468,6 +9388,16 @@
     "published_at": "2026-11-27T13:16:39+00:00",
     "first_seen_at": "2026-11-27T14:47:09.699866+00:00",
     "title_ko": "Meta, TV용 Instagram을 곧 인도에서 출시한다고 발표"
+  },
+  {
+    "id": "1b8476915463e703",
+    "title": "Everything New On Prime Video In December 2026: Full List Of Movies & TV Shows",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPOVd2bDNmTHZpSXBqajM5Ym5ORV82M3lJb2NuUm1WaXNxWmM5UUtrazQxMTRkMlMzbFBneUtUeWJBekI2VU51R1BTd2VPZHFId19GYXBxaVZpNFJseUlPX0pad3g4ZVA4MG90djRYNTgzZy14bHdlemNLZGdDenNGREtaSWVVMGM?oc=5",
+    "source": "SlashFilm",
+    "company": "Amazon",
+    "published_at": "2026-11-27T13:14:58+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "2026년 12월 Prime Video 신작 완전 목록: 영화 및 TV 프로그램"
   },
   {
     "id": "89c95d3d9d4a92d8",
@@ -8260,6 +10190,16 @@
     "title_ko": "\"거짓말을 정말 잘한다\": ChatGPT 내부고발자, OpenAI CEO Sam Altman이 AI 업계에서 가장 신뢰할 수 없다고 주장"
   },
   {
+    "id": "e72ecf6c7483e6ae",
+    "title": "Claude’s AI-Built Tools Move to the Desktop, and IT Inherits a New Software Supply Chain",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQLThleVpyc25BcTNzQjZTRHV1ZXpCUWN1MnVfRUJ6MkJTUUdONURZaWhKUy1UTlpOeDZOSXExVWNqUU9tUUdwZUhGUUpUeDNIZ0oyTmFScTJVVnZIQnFyRHZtZ21NSC1FSGxvOVRIc2lscXFOUUVaNE5IUmJBcTZ4LThRSXRteWVzZkpSV0xIVC0yODZ5QlI1YWZOdE5nY3Vxc1g3anNDRUg?oc=5",
+    "source": "DevOps.com",
+    "company": "Anthropic",
+    "published_at": "2026-11-27T11:56:15+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "Claude의 AI 기반 도구, 데스크톱으로 확대...IT에 새로운 소프트웨어 공급망 과제"
+  },
+  {
     "id": "ae7a4a4da7262b6e",
     "title": "I'm a fitness editor: my pick of the smartwatch deals is the Apple Watch Ultra 3, with a huge £254 discount at Argos",
     "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxPWGJtaHdCQUlaU3RLa01wamNWTEZnaGFVeVNrTWhJUWNqU3dPcF9oUDFsLVpOYVIyYWRRYkl6SU5OLXJnQ0xLRlVtbmVGZEpFRGY5RXVreFZyMkI2VEdWREt5R2IxSFZCUGcyWW9Edmd2RjBDSThteHJOeDM1djdkN05NWlNZTFVpNnRVZE1HbXhmNEJNX1l4U1F2Um1oQ0h0S3gzN2FHZlEyZ1lwNUt6NDFLZnZsaU9DTC1IYUhIZjFCTjAzZDIxdXJONWNXbzBBaFRWalVVdjFnZjY4Um9xVVlYWGR5cFRsZjRsZmk0bWI5WUlad08zTVlJMzVmT1pkOHBBWWZHUXBJYmNJbmFLbVdWM19tX2ZKQUZBc3VlOEgxdjg?oc=5",
@@ -8880,6 +10820,16 @@
     "title_ko": "Apple TV의 'Way of the Warrior Kid'를 사랑했다면 볼 만한 7가지 유사 영화"
   },
   {
+    "id": "5095e294cf539d9d",
+    "title": "Google’s New Flagship Pixel 11 Pro XL at Lowest-ever Price in Amazon’s Black Friday Sale",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNamNiTFFhUGlobVdrbk1jYW8tOVFwVEpuVGstY3dxMDJMdlQwWllkMzl5dUtMYVhrUE1UNUVBeXNQUnkwY2FOdWQ1eVJXYmR5RENINjFwYkpMd1U4eW03SGZfRkVMM29id2g4OEdMb1NVSFhfbGdUXy16cjdyZG9CQkM3M3pxR3pCSHBpcFE4cTFsWUtKM2QtMEw5YTN6WVgtc3daTVFJLWFNbVNhUkFN?oc=5",
+    "source": "Tech Advisor",
+    "company": "Google",
+    "published_at": "2026-11-27T10:51:47+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "Google의 신형 플래그십 Pixel 11 Pro XL, Amazon 블랙프라이데이 세일에서 사상 최저가"
+  },
+  {
     "id": "fb0b6ffbcdd800ee",
     "title": "Ooredoo Qatar renews Google Cloud partnership",
     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcWp0UkZucFNjbFVTR3N4X0JFRjMyUnF4ZVlUdjVpODlwdEN3eENCSS1LNno0aXJiZ1RNelk4RE9CeWxURVhiTUpHYm1BY1lWQlBSTnBVa0hZSHpjNjJJUk4wSVZTSlQ2TFZjYV9JdWxQN1JhcHNTZml3QVVxUlZIZll2Q256b1Q4Y28yMXFIdDc3QQ?oc=5",
@@ -9138,6 +11088,16 @@
     "published_at": "2026-11-27T10:13:52+00:00",
     "first_seen_at": "2026-11-27T14:47:09.699866+00:00",
     "title_ko": "Apple TV 'Bad Monkey' 시즌 2 티저에서 Vince Vaughn 만나기"
+  },
+  {
+    "id": "effe092591ab9046",
+    "title": "OpenAI fixes GPT-6.2: quotas will be depleted faster",
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQc2N3UUFEYktkZUhJbDNSQ2V5SDRCRENUV2tndjd5bE1JbG5CekxxVUJuam10bDlhOUl4TFdvVXdKZWxrcTBDYVRJOGx4UTJESnA0M2JvZ3VEZEFhemFjbGJJbEExZHoxYTlKYTZOWllMM3NlSnJJNWxfMjQ3a1RUai1KRnhiX0p5NHQ5VGRn?oc=5",
+    "source": "Brief IA",
+    "company": "OpenAI",
+    "published_at": "2026-11-27T10:09:08+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "OpenAI, GPT-6.2 수정: 할당량이 더 빠르게 소진됨"
   },
   {
     "id": "8a4589bdba7314e1",
@@ -11688,6 +13648,16 @@
     "published_at": "2026-11-26T20:55:04+00:00",
     "first_seen_at": "2026-11-27T04:50:55.264417+00:00",
     "title_ko": "GitHub의 AnyPS5 포스트, 이중 기준 논쟁 촉발"
+  },
+  {
+    "id": "837236537e004cbc",
+    "title": "Anthropic expands Claude Code’s review tools with automated fixes and approvals",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPemtuRGp4cDNhNVQxdnlfbjlNajlKb2NnZnpiSmF6Z2hCX1E1YnJvZlRLUnVWNzIwakpKVUMwVlJBSmgwZDRJZTgyM0dUNVBIdjYxNnR2UWhlb0laVkJtODB1cjVEQ3NZaGxZbFB3bFpoNTFGUTQ4Y3c0blVpMDdqYW5QVHVDclh5ZmVfVkZBbEFMMXg4UlozNw?oc=5",
+    "source": "Yahoo Tech",
+    "company": "Anthropic",
+    "published_at": "2026-11-26T20:51:12+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "Anthropic, 자동 수정 및 승인 기능으로 Claude Code의 검토 도구 확대"
   },
   {
     "id": "5a14535568b26345",
@@ -16980,6 +18950,16 @@
     "title_ko": "AI 에이전트들, 당신의 데이터를 거머쥐려 애쓴다. '개가 폭주했다'는 변명은 통하지 않는다"
   },
   {
+    "id": "ff831a86c3214bb5",
+    "title": "Early Testers Showcase Claude Opus 5.6's Stunning AI Animations",
+    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE56VEY4dnNmZTc2Z1NUbDVMSXU2dTFUNzFwUDF0Vnp3RUoxb3hQbkNYbHVLSE5zYnpzdVBXYm12aUxVV2tJcmFUX0M2WGs5LXNhaWd6NHp0Yw?oc=5",
+    "source": "X",
+    "company": "Anthropic",
+    "published_at": "2026-11-26T08:00:00+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "초기 테스터들이 선보인 Claude Opus 5.6의 놀라운 AI 애니메이션"
+  },
+  {
     "id": "c25dd42d2f7ae583",
     "title": "Dario Amodei Rejects Idea Of Surrendering Human Control To AI",
     "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOVWxrVWdveGNVMHZhU1laTWZFUTYyWnRtVHNyc2tOZGVFa0NHSFQxbHo1eXg5YVhMNVByVUxCU3lDcFlBOHZ5NFlRWkNYdGY5cGsyVFh1ZlFFeE9qLTU5Umhwcnl4aW5Yb0RCSE5qeTV5OWdJVjFjak1SUkNYam1oenAxS3Mwb0lnc1prRWd6aDF2Z3BoUnZWeUVDdGI0X0xTNnFRSlJhWlRqZVVUcTVtclg5QnMxXzVVZVZTY19ocWs3eW9qRG9JVFhaUmYydHFMUTllelZNUHZwX2VjczcyU1ZsdF9uWFUwYXc?oc=5",
@@ -18758,6 +20738,16 @@
     "published_at": "2026-11-26T01:04:32+00:00",
     "first_seen_at": "2026-11-26T04:00:15.985169+00:00",
     "title_ko": "OpenAI의 MedChemBench, 의약품 연구 결정 관련 GPT 모델 테스트 | ETIH EdTech News"
+  },
+  {
+    "id": "90ed9fa26f93f874",
+    "title": "Palo Alto Networks, Meta Platforms, Amazon, Li Auto and SpaceX: Why These 5 Stocks Are on Investors' Radar Today",
+    "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPNnJvc3Jqb0p3eUJZQ3NKX1ZKODdZMVBNM3oxcnVsUFl2cVBfcnVVdWdBOWZMbWJ1aFhKNTh2SWZmbGhWM18zc2N5ZEFCeUxxeVdvelJZQVZhZVJZVTdPRVNQcW9iYTNRa0FQc1Fnb2dmdk1HcFZSQkdWZHgzWTUtX2NnVE8zblB3Q1lPNnBOOHZVT1ctNlBJZWVVWFdZRkU1QmxBSTAwaGItNnNYNi1mbE5mM2Jsc3BsdVJQQVZ5QUlPN0xHZGp2c0NfQ0hPUXJGSUZrc2J3SklqN3c4Y3ZhcGpVSEEtdmw1Y1BMWDN4T3FITHhMWmxV?oc=5",
+    "source": "Benzinga",
+    "company": "Meta",
+    "published_at": "2026-11-26T01:01:05+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "Palo Alto Networks, Meta Platforms, Amazon, Li Auto, SpaceX: 투자자들이 주목하는 5개 종목"
   },
   {
     "id": "cc83bfd85c173e05",
@@ -20688,6 +22678,16 @@
     "published_at": "2026-11-25T19:44:24+00:00",
     "first_seen_at": "2026-11-25T21:17:12.524724+00:00",
     "title_ko": "Anthropic의 Dario Amodei, 인간 통제를 AI에 양보한다는 비난에 '터무니없다' 반박"
+  },
+  {
+    "id": "f484e3407abf8c94",
+    "title": "Dario Amodei Rejects Idea He Wants To ‘Surrender Human Free Will’ To AI",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMG9VRnowMkRVaHlVWjN3a0JXdlBwU0I2MVhsWlRuZmdRTzAyUk9zY0ZCVlY1NTFjTjJBQ1Y4YUhOX0huUWN2UnJkbUdrZ1NOTFF5SmJOa1I1TVFjU055UnlJYVN0REI4V0pubmZ2ZlItRmVQY3pOcV9HQkExcl93UkZGWFotS1kyQmtWZmd5UWc4Y1B6UHE3MDMyaw?oc=5",
+    "source": "Yahoo Finance",
+    "company": "Anthropic",
+    "published_at": "2026-11-25T19:42:49+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "Dario Amodei, AI에 '인간의 자유의지를 포기하고 싶다'는 주장 거부"
   },
   {
     "id": "3282410156724b55",
@@ -29110,6 +31110,16 @@
     "published_at": "2026-11-24T23:25:00+00:00",
     "first_seen_at": "2026-11-25T02:00:00.776999+00:00",
     "title_ko": "최신 AI 모델들, 민간인을 반복적으로 군사 목표로 오인...Vals 테스트 결과, Anthropic이 가장 심각"
+  },
+  {
+    "id": "2f0b5428ef535cd4",
+    "title": "Clay helps sales teams win with Codex and ChatGPT",
+    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBBb0tGWUktSUdfb2dqV293TksySWhia1FQRl9jVzJZWE5XZWpGZjBHbzdUazBFbjZ1dUpGYk56cVpDQ3d3TDdPSFVrSDBsS1JOSGtSQjFaWFFodFdjbTRyMUdXNmdIdFp5aE40cU5NWm9WZko2NDB1V3hrMA?oc=5",
+    "source": "OpenAI",
+    "company": "OpenAI",
+    "published_at": "2026-11-24T23:24:41+00:00",
+    "first_seen_at": "2026-11-28T22:28:39.832010+00:00",
+    "title_ko": "Clay, Codex와 ChatGPT로 영업팀의 성공을 돕다"
   },
   {
     "id": "9ecd57355e98e9af",
