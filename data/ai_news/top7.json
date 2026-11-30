@@ -1,69 +1,69 @@
 {
-  "generated_at": "2026-11-30T03:12:22.272290+00:00",
+  "generated_at": "2026-11-30T15:00:09.048449+00:00",
   "method": "llm",
   "items": [
     {
-      "title_ko": "미국 수출 규제 강화 속 중국 텔레콤, 화웨이 칩으로 AI 모델 훈련",
+      "title_ko": "오픈AI, 애플의 하드웨어 사업 진출 방해 주장",
+      "title_en": "OpenAI says Apple is trying to crush its hardware ambitions",
+      "link": "https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions/",
+      "source": "Ars Technica",
+      "published_at": "2026-11-30T14:40:03+00:00",
+      "category": "기업·투자",
+      "first_seen_at": "2026-11-30T14:59:30.948726+00:00"
+    },
+    {
+      "title_ko": "아마존, AI 기반 문서·스프레드시트·슬라이드 출시로 마이크로소프트·구글에 도전",
+      "title_en": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
+      "link": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
+      "source": "TechCrunch",
+      "published_at": "2026-11-30T13:47:50+00:00",
+      "category": "제품·출시",
+      "first_seen_at": "2026-11-30T14:59:30.948726+00:00"
+    },
+    {
+      "title_ko": "구글 딥마인드 대표, AI 모델이 더 나은 AI 개발에 도움을 준다고 발표",
+      "title_en": "Google DeepMind chief says AI models are now helping build better AI",
+      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOWlZuMmp6M1UtVmM3OEwzb3pvQkMxZ2FhNGFqaGp5LXIxS2Vod2FzZlZNaUR3QnpJMXBfaDBSWHNObzMzWHFHcUdtU0hyb3N6eTZRM0RiN2UzTGM3MHlDeFVEWkJvYzhFUElhcUp0Nk5xS2pVa29ac3A4NlhWRklFTjF2dTNEWm5QQTF0ZWNldkhJZ0dIOWNuRElsVjNPLTd2VXlOc0QyMmZoNU43ei1tR2U1dnBnTWJYTF9hOGhja0R5VmI4WkhQdFd3cndHR1RxV0pxTzZuUnhaWFE2QlVJTkIwbnc2c29RVTAtazln0gHzAUFVX3lxTFBCMEt2elg0S2VFXzZCV2d5ZHVXeHRERFp1enBhT0lzQnh4TG04cUE1ZUN3VHVUQkZ5eHhpTGhQU1VtdTZBb1VsdWdndDQ0Q0hoTFVaZ3A0X1p0V2tpeVVEMURPeFFTdk9zVVRFNGxOeERrQWZaMzhuMjk2bjJ6NS1UbEd2MUxlMlpVOS1fUWtaNE1ZdGlNOEV2VnFWOTRSMXBwVmlTdklRODJxdEpUNjk0OHFBOFBPZGh3bmtHaXY3YmxrUGxXLUYwRHdvbE1yTTBjTk91bWx1ZXhUaUZFMF9uX1RDZ1ZpRFFTV2VCcmVPYWJHNA?oc=5",
+      "source": "Business Standard",
+      "published_at": "2026-11-30T09:31:09+00:00",
+      "category": "연구·기술",
+      "first_seen_at": "2026-11-30T14:59:30.948726+00:00"
+    },
+    {
+      "title_ko": "앤스로픽, 아시아 최대 규모 AI 데이터센터를 한국에 구축",
+      "title_en": "Anthropic zeroes in on Asia’s largest AI data center in South Korea",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE83Vy14S2lWZGhHWnBDNEdiZ0NkU2NIZkx1TFJqbFpsTE1ZWHFNTEphM0x3TG1YZ0pCWGVLMXgyWVZZdFVTV3Y4TzN5S051M3JWaVhSc0ZJMDlOT0JkalZocFV2V3FHX2xJUjNRQ1JWRFFaaG5EUUQ4d0ZPcmxZaGM?oc=5",
+      "source": "KED Global",
+      "published_at": "2026-11-30T07:53:00+00:00",
+      "category": "기업·투자",
+      "first_seen_at": "2026-11-30T14:59:30.948726+00:00"
+    },
+    {
+      "title_ko": "미국의 칩 규제 강화, 중국의 AI 모멘텀 저해할 수 있을까",
+      "title_en": "The U.S. shut a chip loophole. Could China’s AI momentum stall?",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE96eHhIV3FpYmtOdmpGcm5EOFNuT1B3MElfbHBoTTl5dS1BM1cwN2ZObFlaRFpjWnpkQmNWSjV3OE83WG5VOXhoNjFuSFF2SzR3OGFFb0I2aWs3am9jdDlBMWdpU3RHcEM2X09wdlRtblp0NUZI0gF6QVVfeXFMUFRGQUxiY2tFczlSRl95ZjVMYzR3d21RdFZRTXRsYzZJcUNHeGJKV2l4SXFqY21pdUt1VTk0SmNIN0E0MmlLWlA0MlZ4RmhkNWo2NHlSeDRzdVItUERnQmdKdGd3SEZYZDhDbEFXckJTOWl4MTdOMklvOGc?oc=5",
+      "source": "CNBC",
+      "published_at": "2026-11-29T23:03:44+00:00",
+      "category": "정책·규제",
+      "first_seen_at": "2026-11-30T14:59:30.948726+00:00"
+    },
+    {
+      "title_ko": "미국의 수출 규제 강화 속에 중국텔레콤, 화웨이 칩으로 AI 모델 학습",
       "title_en": "China Telecom trains AI model on Huawei chips as US tightens export curbs",
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQT3RjS3NTNklZNmJuemxqVWFyNG5GcmMtY0R6SDFtOGJFeUg1ZHZuMERMZmsxcXREV0s3UkpEamNuT3hTOEFHMWxyZXRuQkUweXRXeFJXOGhvc2RIZkwzdWtwTFRGUE5aQ3JJMkY4Y3llVnc4N052ckZRQVRzTHR2WVlzcE1JcHpWX2N5VU1EZWdPdVlmTEc0VTF2dTFjcVpxb1V5aTVXUmE4OUs0UEVPQ2ZwYnRaSFc1blHSAboBQVVfeXFMT3I4TUJjZ0JPLUFDUDF4cE81aE94ZGtUVzEyZlcwUFNMWjZtUXM2V0xWdGlZbE5aQllhbERES0xkLVp4TWZtMXFTcWdfUmNfQlBhOWtRZ0dKZGd1V2d4bVFFM2lpMHFVQWlsUXJjOFh6b1FKNmxlMlk5bURHNGRHd09fOWxSVGd6N2tISWd3TTExZlJBejNOUi1BdVM4ekNLcWFhQWhQRWpUVW10SEhzSzd3dnZoeEsyZ1B3?oc=5",
       "source": "South China Morning Post",
       "published_at": "2026-11-29T12:58:29+00:00",
-      "category": "정책·규제",
+      "category": "기업·투자",
       "first_seen_at": "2026-11-29T21:35:56.429670+00:00"
     },
     {
-      "title_ko": "SAP, AI 혁신으로 인한 경영 재편으로 1만 명 감원 추진",
+      "title_ko": "SAP, AI 혁신으로 인한 구조조정으로 1만 명 감원 추진",
       "title_en": "SAP Weighs 10,000 Job Cuts as Artificial Intelligence Reshapes Europe’s Software Industry",
       "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5yYjh5UDhaeWhpZ1pQbDJ6aVA0QmVQbXBKV2dPVXRqN1dqNkRUaThnckUxallNVmFpbGRBNWQxVFMtWEJZdmkyeGZqeE1ZWTNpNmRIcjVoSW45SU1zVTBQbEFxU3hja1I0NFVJZUhJblBralZGbi12OQ?oc=5",
       "source": "EU Today",
       "published_at": "2026-11-29T08:06:34+00:00",
       "category": "기업·투자",
       "first_seen_at": "2026-11-29T21:35:56.429670+00:00"
-    },
-    {
-      "title_ko": "OpenAI, 애플을 상대로 역소송 제기 - 불공정한 거래 행위 및 지적재산권 침해 주장",
-      "title_en": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
-      "link": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
-      "source": "TechCrunch",
-      "published_at": "2026-11-28T17:46:47+00:00",
-      "category": "기업·투자",
-      "first_seen_at": "2026-11-28T22:28:20.693026+00:00"
-    },
-    {
-      "title_ko": "일본 Sakana AI CEO, 자체 개발 모델이 국가 안보를 넘어선 의미 강조",
-      "title_en": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
-      "link": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
-      "source": "TechCrunch",
-      "published_at": "2026-11-28T14:00:00+00:00",
-      "category": "기업·투자",
-      "first_seen_at": "2026-11-28T16:00:04.861202+00:00"
-    },
-    {
-      "title_ko": "AI 연구소들이 '폭발적 비밀'을 품고 있다는 경고 - 전문가들 글로벌 혼란 우려",
-      "title_en": "AI labs sitting on ‘bombshell’ revelations that could cause global chaos, experts warn",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdk5mQnJsSjlGQ1JxaHhFRWI2a0xYVTZQUEVQdWxpNWxFNUVRN1FFYXlhSkwxM2JDNzdQSXdwSTc1TlQzNE9IeV8zd1YzcVVhNXJVSUNTakFTRVNKdmI3M28yUFZmU3hTWXlZcG1SQU81dkdrWjNaRVA3ZEJPazVJQ19ZSlFsdzh2Q3J2LXNuZHNYZHFHWEQ4UFBnWlRzVTBnb2Zr?oc=5",
-      "source": "The Guardian",
-      "published_at": "2026-11-28T05:00:00+00:00",
-      "category": "보안",
-      "first_seen_at": "2026-11-28T06:51:13.162245+00:00"
-    },
-    {
-      "title_ko": "AI가 암호화를 깨뜨릴 수 있을까? 수학적 돌파구의 사이버보안 함의",
-      "title_en": "Could AI break encryption? What mathematical breakthroughs mean for cybersecurity",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNNHAxM3BibFJQcXdRTThreUROWVplVFpnQnVjRktrbHJROHZxLWs0a1JnejVVeW93RjVOb0dZX25JcXhVUWttUFNwQnVkenRQM3p6ZHN1ankwazRIWFI2SWdKZlNkQkRxSHJ5cEFsbXZMV28yZTZ5SmZVeWdWbHBpck5uM1BCbEVhQ0tUVWtVRnhTYm52ZmdJdXExOUF5dWtGUVg2NkUwaUZjTUFpd29XbF9IWVMxSlJZVFlLUmR6djJyN3hEMjI3NVZXYw?oc=5",
-      "source": "The Guardian",
-      "published_at": "2026-11-28T05:00:00+00:00",
-      "category": "연구·기술",
-      "first_seen_at": "2026-11-28T06:51:13.162245+00:00"
-    },
-    {
-      "title_ko": "Anthropic의 대규모 진출로 취리히가 주요 AI 허브로 부상",
-      "title_en": "With Anthropic's arrival in force, Zurich becomes a major artificial intelligence hub. Are the Lake Geneva region and EPFL being relegated to the second tier?",
-      "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxNRUJoTEQ1LUlIc0dMaEJzV0xRNlMycUR1bGhzS3k1TnBObno5NlpZUHprNDBjaFdOTm5naXZKNmo2MW9PM1BrR0EtaklxZ2xxRVhVUm5IRFpWcG5nSlVzY2pxUHIxb3RUOVdmS0tFZXhwVlpIWmt6alZndndNdkZhdS01QTdmQUxPNk9RQlVrS1M3MlJnSlRDeGl1THVkTXFiaUlHU3FWYnllTXZLTVVKYUZPU0JCbk1OMDJwSkhvOHh2THE4T0wtZVVSazdzLTZCWmIyaG5CbWxGOTFUNUVyYVRrSTdkbFlRVU5YSW9yTGcyT090aVhUWDNCak1OUjJEUUY1aTFpV0hteHBEUkhHWlhKaEQyMVpGcG5ibjBKV2ExTHdvX3RMZ0lFeDczOTEweThPUTJB?oc=5",
-      "source": "Le Temps",
-      "published_at": "2026-11-28T04:30:05+00:00",
-      "category": "기업·투자",
-      "first_seen_at": "2026-11-28T06:51:13.162245+00:00"
     }
   ]
 }
