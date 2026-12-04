@@ -1,54 +1,36 @@
 {
-  "generated_at": "2026-12-04T13:32:03.403784+00:00",
+  "generated_at": "2026-12-04T21:52:00.796407+00:00",
   "method": "llm",
   "items": [
     {
-      "title_ko": "OpenAI 매출 둔화 보도로 글로벌 AI 주식 급락",
-      "title_en": "OpenAI Revenue Slowdown Report Fuels Global AI Selloff",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMUxwTFc1UjdOb1B1VUM2c2lpT3BRSjFhRHo0RDNyLVFhbml1bnMwc01oNTVQdUhSeGNqUWlXbFdGbnJEZWtrMWNwak02ZUVybUY2UDJqN3Bya2dGN0NETE5mOXc4Rzc4MWIxaVliSzViWHVCQnZ2UmN6eEN2OUFzNUdsbWRwNEw1b1p5SWFyNDd1V3FfS0ZXLWRrZVkzZnZ6VXd5VFVCZDJnWlF4?oc=5",
+      "title_ko": "OpenAI 매출 성장 둔화, 기업이 절실히 필요한 시점에 적신호",
+      "title_en": "OpenAI’s Revenue Is Flattening Out Right When It Desperately Needs Growth",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZTg0OXJ4cDRUdmxzM0JOQkYzZVlOWXZWTFNEUW9YaE9qOEVPcGpGMS1DTWdzRjk3dFZpbXpnU2lKRXBQZW9LbXdWV2dzUXl5Y2ZqWDl5TDFUVVl3ZWdXTC02aktlc1VISmtPYlRzbm5VUm9FVVgtbFI5RENRbXBOQ1d3?oc=5",
+      "source": "Futurism",
+      "published_at": "2026-12-04T20:49:32+00:00",
+      "category": "기업·투자",
+      "first_seen_at": "2026-12-04T21:51:26.516681+00:00"
+    },
+    {
+      "title_ko": "Anthropic과 OpenAI, EU의 AI 에이전트 이탈 관련 공식 조사 대상",
+      "title_en": "Anthropic, OpenAI Face Formal EU Probes Over AI Agent Escapes",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQjdhblhqd3RBRHpSTTBlNGlCcW9XSnFSSVdQeFVta2p1MXRhdTZqQ0hybWtKN3JFT1F0eXNuNFp3c3ZWNmNLTjNyUWNTLXJuUVpWQTZmYnJIN0hiZllKVUxjaDZ0QUtEOV9wM1NxWFUzQkZWSk1PaXVaLXRHb05sZVFuNUY2R213bjdGaExnaUxic2JnTFhVaFE2LWNuZDZmVVl2aXd0dS1FSDM2Z0VjeQ?oc=5",
       "source": "Bloomberg.com",
-      "published_at": "2026-12-04T10:27:37+00:00",
-      "category": "기업·투자",
-      "first_seen_at": "2026-12-04T13:31:30.458756+00:00"
-    },
-    {
-      "title_ko": "AI 스타트업 코그니션, 30억 달러 펀딩라운드로 780억 달러 기업가치 평가",
-      "title_en": "AI startup Cognition valued at $78 billion in $3 billion funding round",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZkdHY2pvbi1kVVQtMVp2NWN4VDEtSFV4OHhiX2NqS1hLcHdIaTJUd1QtbVpNRFZYazFKcjhfS3I3bzc3YzllYlRlYnRPWWd5cWUzRElFYTNOWGxERmRQOGlYdElpNWZaWWVDSEdrTk1QUTQxR3phMkEyZnJ1VVo2aWRBZGRPSXNjWGNSSlVpa3pna1p0TnprZVMtdUhNemQwWU9QcjBLUmtQS2c?oc=5",
-      "source": "Reuters",
-      "published_at": "2026-12-03T20:13:43+00:00",
-      "category": "기업·투자",
-      "first_seen_at": "2026-12-04T00:56:41.322160+00:00"
-    },
-    {
-      "title_ko": "AI 암호화 위협, 심각한 수준으로 급증",
-      "title_en": "The AI Encryption Threats Are Getting Seriously Out of Hand",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZUlDNlpSSURiR3BWZDFSb0dwME5XdVZrejd1OW9HZk1wMHJaYjY2Zk5rU2p4bEc5T3pUNGM3azJTSExRV1ZZVW5yWjZ2NkVhSzl4b05BVnVRdXhnQTMtUWpvMWhOaDlHekozOWZYLTZpY1BEbXpLc3JWMGhiRFRqVFk0RWdUSGNBMGtrOGVzOVgyWFY2QjhpSGZJNllTV1JB?oc=5",
-      "source": "Bloomberg",
-      "published_at": "2026-12-03T17:30:23+00:00",
-      "category": "보안",
-      "first_seen_at": "2026-12-04T00:56:41.322160+00:00"
-    },
-    {
-      "title_ko": "엔비디아 칩으로 훈련한 중국 위성 AI, 이란의 미군기지 공격에 사용",
-      "title_en": "Nvidia’s chips helped train a Chinese satellite’s AI. Then Iran used it to attack the U.S.",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1LQllLSk90SnJxYzQ1akQ2NDBEaExrX1daRHA1VmlLVlo5c29telgyd2NHVFdoOFg5RWZheEktMDlZMU56UDBYNjdKd0FGa0pUTDlMWlNVZFRwcERJVnBPamRubXBRNWRmemU2bkU1ZFpkUmlxd29YWkdlUdIBgAFBVV95cUxQdzBCbGlCRmRPa0hORVFXNWZ1OEJ2dFNaWHY3dXZfWEdZWEdpdUhXQ2Y4YjBLMzJ4LUpVcHFUMmQ3V2dUeWI4c00tVnVzWDdjUmdSekFmeVRUY2FCaXZTQ0hfaUhady0zZGR2dmpDZVlhUkxoTFQzQUxlSkZQWWVJXw?oc=5",
-      "source": "CNBC",
-      "published_at": "2026-12-03T11:00:01+00:00",
-      "category": "보안",
-      "first_seen_at": "2026-12-04T00:56:41.322160+00:00"
-    },
-    {
-      "title_ko": "빌 게이츠, 의회에 OpenAI·Anthropic·일론 머스크에 대한 규제 강화 촉구",
-      "title_en": "Bill Gates Warns Congress to Rein In OpenAI, Anthropic, Elon Musk",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQV1MwLTlDeDlXbUl3U193Q2FoXzlCSmNCLW9VbjFRUDdSY0VuYTZ0NkZWbTY1U1Y3QkpuZWVjNER5RS1hdUJMb011dmRVRzQzUklqRVFQVUJPZzgxclJ5YUdUQUR1VmZ5dnhqaERQc2NKX0FxWUtGTFJ1NzJ5MHlzM0lNWkFUd2UtMXJvQzFSRVRWYlhua09ES1hFNlltZ2ZUYWdGeEgyZk9wWEg4RzcxTDBDTkJnaHpmU3hXZmtVZ29BclU?oc=5",
-      "source": "Forbes",
-      "published_at": "2026-12-03T20:39:28+00:00",
+      "published_at": "2026-12-04T17:58:46+00:00",
       "category": "정책·규제",
-      "first_seen_at": "2026-12-04T13:31:30.458756+00:00"
+      "first_seen_at": "2026-12-04T21:51:26.516681+00:00"
     },
     {
-      "title_ko": "트럼프 AI 태스크포스, 외부 감시자 선정 연말 마감",
+      "title_ko": "Anthropic IPO 후 월스트리트 고평가, OpenAI는 매출 목표 미달 고심",
+      "title_en": "Anthropic Is Riding High On Wall Street After its IPO. OpenAI, in Turn, Is Reportedly Struggling To Hit Revenue Targets.",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNY1FCTGlNSUpnSmlFbnp5RkZ2eTNFZkkwUUFlNzBKSmFNRTV3NHJUVGt6Qzhzbk15WkFRUTk1cjJXaUJwRmNGRWdHQXVZdkxla3o3Zkt0Yk0xb3IweUpacjNuTWxwWHNiOG5GdFN1clBfNGMtZzBzb2dRb2JMWnFJQVNtV0YtMHNYVkE?oc=5",
+      "source": "Yahoo Finance Singapore",
+      "published_at": "2026-12-04T14:16:52+00:00",
+      "category": "기업·투자",
+      "first_seen_at": "2026-12-04T21:51:26.516681+00:00"
+    },
+    {
+      "title_ko": "트럼프 AI 태스크포스, 외부 감시자에 대한 연말 기한 설정",
       "title_en": "Trump AI Task Force Sets Year-End Deadline for External Auditors",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNHVDSUpXT2wzU0RwbEdJbFBPcUlyeWhyeWRXdXZjanhTV1pGbzd0bGExU0VMY2YxZjV2ZEMxclpSTFluYzkxN2h1WWtabmg4VUhUWnRHVmVQaTZaZTk3ckJRWTNLYlNZRUdXbjlZUXB4cDhiS09HLUNNa0oxNnZ5eHBqQTZISHFUczMtOHl4cndCanpaaFN2S24zeTdQRE1WdFFFNzNhZG4xTVZCQzR4T3VrVHBqdw?oc=5",
       "source": "Bloomberg.com",
@@ -57,12 +39,30 @@
       "first_seen_at": "2026-12-04T13:31:30.458756+00:00"
     },
     {
-      "title_ko": "Anthropic, 데뷔 공시가 111.50달러를 넘어 8% 상승",
-      "title_en": "Anthropic rises 8%, closing above $111.50 debut price",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPSzUtX21rVVl4VnVZUENiLTRBRFdBZHV1dG1OZHVvR0NtRlduMy1iek1oQU9YeXZqQWFHRWJUSmNUbnJ4LTFWWFd6dXpkTEpNMVpLaUlDYnFyMS1vclRySlZvNGV4UFdIN0ZURWR1RmdESFpIbVdueVBtZ0Jra2VqTlpPYUVBX2N4azY3UnNWa3ZacmFuRmkySFZNbl9fVy1B0gGmAUFVX3lxTE9jZHVnaXlFNlV3WnhzNmZsaFp1RTVNOU85SHBMNklnX2JuZWx2OFNUdXRmTXhDR1YzVFc2RW4zYXdBS1FESzNBODhPZlJnWGRwcklic0tFeXVNNnhJR0tpSmZxV1FEekhnNHFWUlpFc0I0VFlJUzRHeXc5MDlkTEhGcjExSXk5T2pBVFdIeDl0MWgzMzRBb21IVFZZUlotelYya01UV3c?oc=5",
-      "source": "CNBC",
-      "published_at": "2026-12-03T21:39:31+00:00",
+      "title_ko": "AI 스타트업 Cognition, 30억 달러 펀딩 라운드로 780억 달러 평가",
+      "title_en": "AI startup Cognition valued at $78 billion in $3 billion funding round",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZkdHY2pvbi1kVVQtMVp2NWN4VDEtSFV4OHhiX2NqS1hLcHdIaTJUd1QtbVpNRFZYazFKcjhfS3I3bzc3YzllYlRlYnRPWWd5cWUzRElFYTNOWGxERmRQOGlYdElpNWZaWWVDSEdrTk1QUTQxR3phMkEyZnJ1VVo2aWRBZGRPSXNjWGNSSlVpa3pna1p0TnprZVMtdUhNemQwWU9QcjBLUmtQS2c?oc=5",
+      "source": "Reuters",
+      "published_at": "2026-12-03T20:13:43+00:00",
       "category": "기업·투자",
+      "first_seen_at": "2026-12-04T00:56:41.322160+00:00"
+    },
+    {
+      "title_ko": "AI 암호화 위협 심각화, 전문가들 사이버보안 우려 고조",
+      "title_en": "The AI Encryption Threats Are Getting Seriously Out of Hand",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZUlDNlpSSURiR3BWZDFSb0dwME5XdVZrejd1OW9HZk1wMHJaYjY2Zk5rU2p4bEc5T3pUNGM3azJTSExRV1ZZVW5yWjZ2NkVhSzl4b05BVnVRdXhnQTMtUWpvMWhOaDlHekozOWZYLTZpY1BEbXpLc3JWMGhiRFRqVFk0RWdUSGNBMGtrOGVzOVgyWFY2QjhpSGZJNllTV1JB?oc=5",
+      "source": "Bloomberg",
+      "published_at": "2026-12-03T17:30:23+00:00",
+      "category": "보안",
+      "first_seen_at": "2026-12-04T00:56:41.322160+00:00"
+    },
+    {
+      "title_ko": "WEF 보고서: 2032년까지 AI가 1,900만 개 일자리 창출, 1,800만 개 소실",
+      "title_en": "WEF report: AI to create 19 million jobs and displace 18 million by 2032",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZmU1X3owZjBWeUhYZENRTHJsS1hndkRwbS1tajRzc2NVR2xqdnFzNXc0U095NzhRU25MUE9YVEEyTmVkLTdaQmRqZENtVFAxbEVoeTRZNGx2OGM4LXRLTjIyX01KV1NvN1UxUG04V0dERS1lbHBfb1cwZ29ONW9NRkZQamM4YUNOV0JrN2xWdDZpSEpWbFHSAZYBQVVfeXFMTlpTODdSMXl1WFFNa3N5ak1abkRhbWtrd0JjY1gxRXVRVWFkcXF5VDd0M3F0eHdOMnBiTVhMYWJQQm45YXFoN05HSzRYVFFBcjRyUTFsb3dmU21MNzFuV09PZE9yWkNELWsyUFNUV3RvNkprQ05pZFVZNHBpR0xlbTBQMTJxa2RtcDBYckJiaFd1Ump6U2t3?oc=5",
+      "source": "DW.com",
+      "published_at": "2026-12-03T17:19:51+00:00",
+      "category": "기타",
       "first_seen_at": "2026-12-04T00:56:41.322160+00:00"
     }
   ]
