@@ -1,9 +1,18 @@
 {
-  "generated_at": "2026-12-04T00:57:41.380045+00:00",
+  "generated_at": "2026-12-04T13:32:03.403784+00:00",
   "method": "llm",
   "items": [
     {
-      "title_ko": "AI 스타트업 Cognition, 30억 달러 펀딩라운드에서 780억 달러 기업가치 평가",
+      "title_ko": "OpenAI 매출 둔화 보도로 글로벌 AI 주식 급락",
+      "title_en": "OpenAI Revenue Slowdown Report Fuels Global AI Selloff",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMUxwTFc1UjdOb1B1VUM2c2lpT3BRSjFhRHo0RDNyLVFhbml1bnMwc01oNTVQdUhSeGNqUWlXbFdGbnJEZWtrMWNwak02ZUVybUY2UDJqN3Bya2dGN0NETE5mOXc4Rzc4MWIxaVliSzViWHVCQnZ2UmN6eEN2OUFzNUdsbWRwNEw1b1p5SWFyNDd1V3FfS0ZXLWRrZVkzZnZ6VXd5VFVCZDJnWlF4?oc=5",
+      "source": "Bloomberg.com",
+      "published_at": "2026-12-04T10:27:37+00:00",
+      "category": "기업·투자",
+      "first_seen_at": "2026-12-04T13:31:30.458756+00:00"
+    },
+    {
+      "title_ko": "AI 스타트업 코그니션, 30억 달러 펀딩라운드로 780억 달러 기업가치 평가",
       "title_en": "AI startup Cognition valued at $78 billion in $3 billion funding round",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZkdHY2pvbi1kVVQtMVp2NWN4VDEtSFV4OHhiX2NqS1hLcHdIaTJUd1QtbVpNRFZYazFKcjhfS3I3bzc3YzllYlRlYnRPWWd5cWUzRElFYTNOWGxERmRQOGlYdElpNWZaWWVDSEdrTk1QUTQxR3phMkEyZnJ1VVo2aWRBZGRPSXNjWGNSSlVpa3pna1p0TnprZVMtdUhNemQwWU9QcjBLUmtQS2c?oc=5",
       "source": "Reuters",
@@ -12,25 +21,16 @@
       "first_seen_at": "2026-12-04T00:56:41.322160+00:00"
     },
     {
-      "title_ko": "Warren 의원, 엔비디아 Huang CEO를 중국 칩 판매와 트럼프 연계 문제로 맹비판",
-      "title_en": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties",
-      "link": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/",
-      "source": "TechCrunch",
-      "published_at": "2026-12-03T15:48:02+00:00",
-      "category": "정책·규제",
+      "title_ko": "AI 암호화 위협, 심각한 수준으로 급증",
+      "title_en": "The AI Encryption Threats Are Getting Seriously Out of Hand",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZUlDNlpSSURiR3BWZDFSb0dwME5XdVZrejd1OW9HZk1wMHJaYjY2Zk5rU2p4bEc5T3pUNGM3azJTSExRV1ZZVW5yWjZ2NkVhSzl4b05BVnVRdXhnQTMtUWpvMWhOaDlHekozOWZYLTZpY1BEbXpLc3JWMGhiRFRqVFk0RWdUSGNBMGtrOGVzOVgyWFY2QjhpSGZJNllTV1JB?oc=5",
+      "source": "Bloomberg",
+      "published_at": "2026-12-03T17:30:23+00:00",
+      "category": "보안",
       "first_seen_at": "2026-12-04T00:56:41.322160+00:00"
     },
     {
-      "title_ko": "중국 DeepSeek, 글로벌 AI 안전 우려 속에서 오픈소스 모델 제한 조치",
-      "title_en": "China's DeepSeek sets limits on open-source models as global AI safety fears mount",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPYlBMWFZvMG5pb1R0RUFWdUhVaUk0dnpjcUZWcFJVeHowNDVPOXUyeU1aSTVoc0V0RWxWMGNXOThQeDlFTUxqSjdyTlc1aW1JTlpBQy13WnNkWkR5OVlHNzZITE9NVXhMd2pfYzZXdXFVQjZyRXoybDdqMnV4SndPdjFxSXJSNVN1V3ZuZzdneU1IZGtUMS1RNHRWTGRjdDNwaVhVVjlXQVBBQVNRVEVLcEc1M0VodlI5RnJSalY2S2xNc2NNQ3lZ?oc=5",
-      "source": "Reuters",
-      "published_at": "2026-12-03T15:24:11+00:00",
-      "category": "정책·규제",
-      "first_seen_at": "2026-12-04T00:56:41.322160+00:00"
-    },
-    {
-      "title_ko": "엔비디아 칩으로 훈련된 중국 위성 AI, 이란의 미국 공격에 활용",
+      "title_ko": "엔비디아 칩으로 훈련한 중국 위성 AI, 이란의 미군기지 공격에 사용",
       "title_en": "Nvidia’s chips helped train a Chinese satellite’s AI. Then Iran used it to attack the U.S.",
       "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1LQllLSk90SnJxYzQ1akQ2NDBEaExrX1daRHA1VmlLVlo5c29telgyd2NHVFdoOFg5RWZheEktMDlZMU56UDBYNjdKd0FGa0pUTDlMWlNVZFRwcERJVnBPamRubXBRNWRmemU2bkU1ZFpkUmlxd29YWkdlUdIBgAFBVV95cUxQdzBCbGlCRmRPa0hORVFXNWZ1OEJ2dFNaWHY3dXZfWEdZWEdpdUhXQ2Y4YjBLMzJ4LUpVcHFUMmQ3V2dUeWI4c00tVnVzWDdjUmdSekFmeVRUY2FCaXZTQ0hfaUhady0zZGR2dmpDZVlhUkxoTFQzQUxlSkZQWWVJXw?oc=5",
       "source": "CNBC",
@@ -39,31 +39,31 @@
       "first_seen_at": "2026-12-04T00:56:41.322160+00:00"
     },
     {
-      "title_ko": "OpenAI, 심각한 재정 문제 직면",
-      "title_en": "OpenAI Is Hitting Serious Financial Trouble",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1XVk9OeW9TWFdrMERhMUVyTE8wWjlHbXQ4OGVMVzZ2bWNTd29KVUpoWm1oRGREOHFYaHpraU1qMDVnb3BaV3RPWmR2ZllqT0pUSzNGN0JxQ0Z2SHN2bjlKVGM3Z1dFOTRuN2hvaWIyajR4VVZTNmpmdQ?oc=5",
-      "source": "Futurism",
-      "published_at": "2026-12-02T19:59:49+00:00",
-      "category": "기업·투자",
-      "first_seen_at": "2026-12-03T00:00:13.108650+00:00"
+      "title_ko": "빌 게이츠, 의회에 OpenAI·Anthropic·일론 머스크에 대한 규제 강화 촉구",
+      "title_en": "Bill Gates Warns Congress to Rein In OpenAI, Anthropic, Elon Musk",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQV1MwLTlDeDlXbUl3U193Q2FoXzlCSmNCLW9VbjFRUDdSY0VuYTZ0NkZWbTY1U1Y3QkpuZWVjNER5RS1hdUJMb011dmRVRzQzUklqRVFQVUJPZzgxclJ5YUdUQUR1VmZ5dnhqaERQc2NKX0FxWUtGTFJ1NzJ5MHlzM0lNWkFUd2UtMXJvQzFSRVRWYlhua09ES1hFNlltZ2ZUYWdGeEgyZk9wWEg4RzcxTDBDTkJnaHpmU3hXZmtVZ29BclU?oc=5",
+      "source": "Forbes",
+      "published_at": "2026-12-03T20:39:28+00:00",
+      "category": "정책·규제",
+      "first_seen_at": "2026-12-04T13:31:30.458756+00:00"
     },
     {
-      "title_ko": "전 Google 수석 과학자 Jeff Dean의 AI 스타트업 Discovery Loop, 12억 달러 시드 펀딩 조성",
-      "title_en": "Ex-Google chief scientist Jeff Dean's AI startup Discovery Loop raises $1.2 billion in seed round",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPc2ZGZ3B2LWY0M3RSVTU2aUVzVmV0OE9wMXV2dnpnMkRKMXpSal9vLUxLMVBvSHJQQVJPNnJfYWJSY05LY0JtOHB1NGxwUVlFd1dzZjE3Q1Ytcmx1cnlXaW9ST0h3N1BvaklJUEFjS2pQRTZXVHZiQXplMU9ieG5HR01MNUhvVWlFNGtHZUhwQzVhZnA3d0E3YW9zMHlrT2tGWTdZODRLUHdSTkM4TFhZNDVIa0lrcHJDcE1FMGdUQkY2X3c3X3c?oc=5",
-      "source": "Reuters",
-      "published_at": "2026-12-02T18:19:41+00:00",
-      "category": "기업·투자",
-      "first_seen_at": "2026-12-03T00:00:13.108650+00:00"
+      "title_ko": "트럼프 AI 태스크포스, 외부 감시자 선정 연말 마감",
+      "title_en": "Trump AI Task Force Sets Year-End Deadline for External Auditors",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNHVDSUpXT2wzU0RwbEdJbFBPcUlyeWhyeWRXdXZjanhTV1pGbzd0bGExU0VMY2YxZjV2ZEMxclpSTFluYzkxN2h1WWtabmg4VUhUWnRHVmVQaTZaZTk3ckJRWTNLYlNZRUdXbjlZUXB4cDhiS09HLUNNa0oxNnZ5eHBqQTZISHFUczMtOHl4cndCanpaaFN2S24zeTdQRE1WdFFFNzNhZG4xTVZCQzR4T3VrVHBqdw?oc=5",
+      "source": "Bloomberg.com",
+      "published_at": "2026-12-04T02:31:00+00:00",
+      "category": "정책·규제",
+      "first_seen_at": "2026-12-04T13:31:30.458756+00:00"
     },
     {
-      "title_ko": "Business Insider, AI가 웹 트래픽을 뒤흔들면서 직원 25% 감원",
-      "title_en": "Business Insider to cut around 25% of staff as AI upends web traffic",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSll6a2dtQW1HTEExUHFyUUZVMkExM3U5ZFhaSzhOQ050NVdLUmdTM0RLLUlUWWZBeEFEaWV2VmNOLWJSS1FsUkR4OWMycnlmVWxIUHptdldFR3B1TlQ1bEN6dTZubkN4MTduMzd4WWtlR19nbE9MbWJMWVpvbVhHa0hfMXBHZU1kZDVLZm5KeXphX0RubEI0bGxiSFJ4Q2FvcGdsY2xxcGk0VmNaSkE3MXNR?oc=5",
-      "source": "Reuters",
-      "published_at": "2026-12-02T16:48:42+00:00",
-      "category": "기타",
-      "first_seen_at": "2026-12-03T00:00:13.108650+00:00"
+      "title_ko": "Anthropic, 데뷔 공시가 111.50달러를 넘어 8% 상승",
+      "title_en": "Anthropic rises 8%, closing above $111.50 debut price",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPSzUtX21rVVl4VnVZUENiLTRBRFdBZHV1dG1OZHVvR0NtRlduMy1iek1oQU9YeXZqQWFHRWJUSmNUbnJ4LTFWWFd6dXpkTEpNMVpLaUlDYnFyMS1vclRySlZvNGV4UFdIN0ZURWR1RmdESFpIbVdueVBtZ0Jra2VqTlpPYUVBX2N4azY3UnNWa3ZacmFuRmkySFZNbl9fVy1B0gGmAUFVX3lxTE9jZHVnaXlFNlV3WnhzNmZsaFp1RTVNOU85SHBMNklnX2JuZWx2OFNUdXRmTXhDR1YzVFc2RW4zYXdBS1FESzNBODhPZlJnWGRwcklic0tFeXVNNnhJR0tpSmZxV1FEekhnNHFWUlpFc0I0VFlJUzRHeXc5MDlkTEhGcjExSXk5T2pBVFdIeDl0MWgzMzRBb21IVFZZUlotelYya01UV3c?oc=5",
+      "source": "CNBC",
+      "published_at": "2026-12-03T21:39:31+00:00",
+      "category": "기업·투자",
+      "first_seen_at": "2026-12-04T00:56:41.322160+00:00"
     }
   ]
 }
