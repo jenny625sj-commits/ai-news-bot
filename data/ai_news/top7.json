@@ -1,27 +1,18 @@
 {
-  "generated_at": "2026-12-06T12:58:23.883583+00:00",
+  "generated_at": "2026-12-06T21:12:09.479088+00:00",
   "method": "llm",
   "items": [
     {
-      "title_ko": "OpenAI와 Anthropic, 인터넷 암호화 시스템의 취약점 발견",
-      "title_en": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
-      "source": "The Verge",
-      "published_at": "2026-12-05T19:52:40+00:00",
+      "title_ko": "OpenAI·Anthropic, AI 모델의 보안 결함 발견 후 암호화 개편 2027년으로 단축",
+      "title_en": "OpenAI, Anthropic accelerate encryption overhaul to 2027 after AI models uncover security flaws",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRklFck1seWNrYnBVRGxjX2s0NlE3SEgzZ1JIVVNXMGZmblpWaEtJQzhRMnRKTm40LW5zdGJfLWRsVzNWbV9TZG9RNTRud001V2QyOWhfcnJFZXFzLURUQUdyUF9BMmRwSTNrOERaeUxQbGxyX05EVHd3VHhjdkRCRmpIemE3T1ZBbmh5VkExQzBfalNaMmdsUUlTT2NJUEpNcG9MN05MeFFTUzltMkktNDBvUXE1VFpKanFrWEFvSG95QUtzODMzMU9sd9IBywFBVV95cUxNRklFck1seWNrYnBVRGxjX2s0NlE3SEgzZ1JIVVNXMGZmblpWaEtJQzhRMnRKTm40LW5zdGJfLWRsVzNWbV9TZG9RNTRud001V2QyOWhfcnJFZXFzLURUQUdyUF9BMmRwSTNrOERaeUxQbGxyX05EVHd3VHhjdkRCRmpIemE3T1ZBbmh5VkExQzBfalNaMmdsUUlTT2NJUEpNcG9MN05MeFFTUzltMkktNDBvUXE1VFpKanFrWEFvSG95QUtzODMzMU9sdw?oc=5",
+      "source": "Fox Business",
+      "published_at": "2026-12-06T14:29:00+00:00",
       "category": "보안",
-      "first_seen_at": "2026-12-05T21:46:12.969407+00:00"
+      "first_seen_at": "2026-12-06T21:11:50.516850+00:00"
     },
     {
-      "title_ko": "Anthropic과 OpenAI, EU의 AI 에이전트 이탈 관련 공식 조사 대상",
-      "title_en": "Anthropic, OpenAI Face Formal EU Probes Over AI Agent Escapes",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQjdhblhqd3RBRHpSTTBlNGlCcW9XSnFSSVdQeFVta2p1MXRhdTZqQ0hybWtKN3JFT1F0eXNuNFp3c3ZWNmNLTjNyUWNTLXJuUVpWQTZmYnJIN0hiZllKVUxjaDZ0QUtEOV9wM1NxWFUzQkZWSk1PaXVaLXRHb05sZVFuNUY2R213bjdGaExnaUxic2JnTFhVaFE2LWNuZDZmVVl2aXd0dS1FSDM2Z0VjeQ?oc=5",
-      "source": "Bloomberg.com",
-      "published_at": "2026-12-04T17:58:46+00:00",
-      "category": "정책·규제",
-      "first_seen_at": "2026-12-04T21:51:26.516681+00:00"
-    },
-    {
-      "title_ko": "OpenAI 연간 수익 500억 달러 대에 이를 것으로 보도",
+      "title_ko": "OpenAI 연간 매출 500억 달러 수준으로 집계",
       "title_en": "OpenAI’s annualized revenue reportedly hovers at $50B",
       "link": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
       "source": "TechCrunch",
@@ -30,40 +21,49 @@
       "first_seen_at": "2026-12-05T03:25:23.943193+00:00"
     },
     {
-      "title_ko": "Anthropic과 OpenAI, AI 발전에 대응하기 위해 적극적으로 시스템 변경 중",
-      "title_en": "Anthropic and OpenAI 'aggressively' changing their systems to cope with AI advances",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUlBTWmxkMy1rZURHc0gybk1uSl9DR0VzRHFDNERuaE1Wd29xN1ZBVm9SRG1VdHZvY3N3NnhCLWhCb205aUhkTlJrcTdkYVRYR1NxMnhFQVJ0WUxyQmY5ajRCVl9KTlVGUjRYNnVteThnUmJZaFh1WmhOc1N3eFBvU2paZFBxX3o1cUxpN0ljWWJRLUpXaU8wbHZ5NkdrUldnY1Fkbnh6bVNRdGV4cmJWRHVJbUFfRW8?oc=5",
-      "source": "Sky News",
-      "published_at": "2026-12-05T19:19:46+00:00",
-      "category": "기타",
+      "title_ko": "영국 정보부장, AI의 '치명적 위험'과 사이버 혼란 경고",
+      "title_en": "British spy chief warns of AI's 'catastrophic risks' and cyber disruption ahead",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOczFWTHNNOTB3SVlVOTZkZlJLM183LWRhdzlhcjdTVE5PaU5QRUxxeGhGZC1Nb1hfNnlzamh5VTEzXzZVT09RY3NxNDJhM2g5YkktM0VPRW5MdThzWDI3ejhXNnNkV3I3aG94WklQQTR1QWtFcHZYdXVmbmlkdUpvR1J0RnJyenRpbnlOQVpuRWtMV0RZM1k4WkdlLWNxVzR3YndEUG1R0gGrAUFVX3lxTE44NlRVVUlkWUxvQjc3eFJrZTZXaU93MzBxWFZSajVSU0lKTWU0Rmt1bkxBUkVfMHZiLU1TMko3UnQ3UWVlN0hzWGdWN01jOWpXTFQ2elhmTEtZSWQ1RjRPR2RHTFlFcFVmbEIyWUVhdkNMYWZQVlM1UnN3MmJaX0NkenNkZTM5Qk9WNS1HR2xLZzhnWmxrWmxyUTdqNGo3QXlWVGJ0cHJYWW1UZw?oc=5",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "published_at": "2026-12-05T17:39:18+00:00",
+      "category": "정책·규제",
       "first_seen_at": "2026-12-05T21:46:12.969407+00:00"
     },
     {
-      "title_ko": "유튜브, AI 생성 음악의 구독료 지급 중단",
-      "title_en": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
-      "link": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+      "title_ko": "런던에서 AI 규제 요구하는 대규모 집회 개최...정치진영 초월해 결집",
+      "title_en": "‘Unified across the political spectrum’: protesters march in London to demand AI regulation",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUEdJRkxSM2w4Y1IwX0dpNGdMNlRyWndMcXFhQksxcTM3ZXpwZ0s4OHNMajRoUjB3b0hrR3RySzdRbFZ3ckd0VzdraWZ1WWhJX0Noa2V3cHZkd080eVM2bDhrWUtfMURDNERsTS1tQVF6amtpb1hzQ0IzQ2FVYkwyaTVwSWRMVmRKT0l3YmlfcGpPMDlMSHZYR09UOA?oc=5",
+      "source": "The Guardian",
+      "published_at": "2026-12-05T18:45:00+00:00",
+      "category": "정책·규제",
+      "first_seen_at": "2026-12-05T21:46:12.969407+00:00"
+    },
+    {
+      "title_ko": "OpenAI의 AI, 100년 미해결 4D 푸앵카레 추측 해결",
+      "title_en": "[Science Through Covers] OpenAI’s AI overturns smooth 4D Poincaré conjecture after 100 years",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5qdC1qMW1rVktTaEc3X3VjLW9Tdngtam1Kc3o1dllELVRGTm1OeGxuMmVrTHg3R3ZpdGJaSlg4RVlscHd4aGl1eWl5bmZreU9HY252MA?oc=5",
+      "source": "DongA Science",
+      "published_at": "2026-12-06T03:00:00+00:00",
+      "category": "연구·기술",
+      "first_seen_at": "2026-12-06T12:58:08.254138+00:00"
+    },
+    {
+      "title_ko": "TSMC, 칩 수요 증가로 애리조나 공장에 1000억 달러 추가 투자",
+      "title_en": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+      "link": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
       "source": "TechCrunch",
-      "published_at": "2026-12-05T18:51:03+00:00",
-      "category": "제품·출시",
-      "first_seen_at": "2026-12-05T21:46:12.969407+00:00"
+      "published_at": "2026-12-04T22:07:35+00:00",
+      "category": "기업·투자",
+      "first_seen_at": "2026-12-05T03:25:23.943193+00:00"
     },
     {
-      "title_ko": "찰스 국왕과 테크 거대 기업들, 인간중심 AI 개발 원칙 합의",
-      "title_en": "King Charles and tech giants set out principles for human-centred AI",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaTNNdHEzT240NVlOcENFVTBCdzljdVBzbGh6SU1nVVpXQ19nVS1UX0dNSldvTW9qUEJlTjVjZXgyaF9qOHhJcENGYVJzTFg3MVZscFNFR2p4TXVyZ19WaVJHSmxLQXFvSWREdTBZUnp2RWJyc3NIbDBoYV9CZ1A1UFV4bmRfN1hnZlZkWWdXd25pR3NJNF80eTJla3poSlNpRXZNT2JOS3ZaejU0UnB3LXZVbw?oc=5",
-      "source": "Reuters",
-      "published_at": "2026-12-04T17:23:16+00:00",
+      "title_ko": "캘리포니아, AI 챗봇 사용자에게 인간 상담원 접근 권리 의무화",
+      "title_en": "California to require human agent access for AI chatbot users",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSW1rLWRiNUZPcW5nNU0wRUJoZG9EZEpYV2FTclRTYVRIUElZWjItMFQ5SmtPXzJIcXZHRFI3d3pUUUVub1JrVVVpdTd5QjNKWmxlVHdCLWU3VUhhRExQSnlXS05jMXlhT3gySVV4NjVuSVg4RUJrMHpuQTVBRHJYRnZhaTVzZUh10gGcAUFVX3lxTE9GbV9IZF9VTndLc0JxMVI4OVMwbnF4X0FLaVlJcGs5ajlCNkJxdmRWQzdBMGlVeFJsQ3o5YVltV0pWekZOUHR6SWlfWjVWSjZld1dTRGVSbTBaR0paMDN1b0RiaWh5YWFCSHpRbGhuODVKMDhOWjdoNGRndDQzLWVRY0NPaVdHZ1J1V1hYNnRNVzBBNkh6dm5zbDFnWg?oc=5",
+      "source": "Chosunbiz",
+      "published_at": "2026-12-06T02:20:00+00:00",
       "category": "정책·규제",
-      "first_seen_at": "2026-12-04T21:51:26.516681+00:00"
-    },
-    {
-      "title_ko": "UN 사무총장, 글로벌 AI 안전 체계에 대한 협상 촉구",
-      "title_en": "UN chief urges talks on global AI safety framework, warns of historic shift in power",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUWtzY0dKMDdscjBNZGxhTWpyLUdsZWJpUjRZSUhUa2hJTVozNXl2NldjRUcyUGZzVTdNcXd6WWFWQ1pBNWNCMmVydkZ0YmNkZTdORWpLaUdLZGo4REJuVnd0ZWFYeV9SSzF1WWcxSWN5bERRZHNjdjRpX1JEdnRkVE8ybUk5SE9PWE1jY1lvcVh0ZEQ0QjlkX1JzdWVaYlVTTkh5WWYwamh6YlRMV1E?oc=5",
-      "source": "Welcome to the United Nations",
-      "published_at": "2026-12-04T14:37:06+00:00",
-      "category": "정책·규제",
-      "first_seen_at": "2026-12-04T21:51:26.516681+00:00"
+      "first_seen_at": "2026-12-06T03:01:51.442764+00:00"
     }
   ]
 }
