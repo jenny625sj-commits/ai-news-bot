@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T21:46:39.049037+00:00",
+  "generated_at": "2026-12-06T03:02:01.544940+00:00",
   "method": "llm",
   "items": [
     {
@@ -12,7 +12,16 @@
       "first_seen_at": "2026-12-04T13:31:30.458756+00:00"
     },
     {
-      "title_ko": "Anthropic과 OpenAI, EU의 AI 에이전트 이탈 관련 공식 조사 대상",
+      "title_ko": "OpenAI와 Anthropic, 인터넷 암호화 취약점 발견",
+      "title_en": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+      "source": "The Verge",
+      "published_at": "2026-12-05T19:52:40+00:00",
+      "category": "보안",
+      "first_seen_at": "2026-12-05T21:46:12.969407+00:00"
+    },
+    {
+      "title_ko": "Anthropic과 OpenAI, EU의 AI 에이전트 이탈 관련 공식 조사 대면",
       "title_en": "Anthropic, OpenAI Face Formal EU Probes Over AI Agent Escapes",
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQjdhblhqd3RBRHpSTTBlNGlCcW9XSnFSSVdQeFVta2p1MXRhdTZqQ0hybWtKN3JFT1F0eXNuNFp3c3ZWNmNLTjNyUWNTLXJuUVpWQTZmYnJIN0hiZllKVUxjaDZ0QUtEOV9wM1NxWFUzQkZWSk1PaXVaLXRHb05sZVFuNUY2R213bjdGaExnaUxic2JnTFhVaFE2LWNuZDZmVVl2aXd0dS1FSDM2Z0VjeQ?oc=5",
       "source": "Bloomberg.com",
@@ -21,48 +30,39 @@
       "first_seen_at": "2026-12-04T21:51:26.516681+00:00"
     },
     {
-      "title_ko": "OpenAI와 Anthropic, 인터넷 암호화 시스템의 취약점 적발",
-      "title_en": "OpenAI, Anthropic identify vulnerabilities in internet encryption systems",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOZ2draGlURDdJZEE1M3JneWdMWVJqSDNfMEg3Tk9wb001NUlpVF9MSUktenR5cGdhQTJyY0xTcGt2YXlEakFqdnVOWkJQUFNJM25iTGhUSlBfb0I0SXRFalhvSVlCdnlsamZBSlpTRy0tVUZHWmlKT3dtdmllT09uTldFOUhuMVF1eEREbmpxX2UxUjZOcnh2ZXBaMFNlUDB0MzZnUGZsX1daUmFidFk5NnI3V3MtQ29TZkN4aTRhbzBUUi1aQ0Yw?oc=5",
-      "source": "Anadolu Ajansı",
-      "published_at": "2026-12-05T21:05:49+00:00",
-      "category": "보안",
-      "first_seen_at": "2026-12-05T21:46:12.969407+00:00"
-    },
-    {
-      "title_ko": "유튜브, 완전 AI 생성 음악 구독 수익 배분 중단",
-      "title_en": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
-      "link": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
-      "source": "TechCrunch",
-      "published_at": "2026-12-05T18:51:03+00:00",
-      "category": "제품·출시",
-      "first_seen_at": "2026-12-05T21:46:12.969407+00:00"
-    },
-    {
-      "title_ko": "찰스 국왕과 테크 거대기업, 인간 중심의 AI 원칙 수립",
-      "title_en": "King Charles and tech giants set out principles for human-centred AI",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaTNNdHEzT240NVlOcENFVTBCdzljdVBzbGh6SU1nVVpXQ19nVS1UX0dNSldvTW9qUEJlTjVjZXgyaF9qOHhJcENGYVJzTFg3MVZscFNFR2p4TXVyZ19WaVJHSmxLQXFvSWREdTBZUnp2RWJyc3NIbDBoYV9CZ1A1UFV4bmRfN1hnZlZkWWdXd25pR3NJNF80eTJla3poSlNpRXZNT2JOS3ZaejU0UnB3LXZVbw?oc=5",
-      "source": "Reuters",
-      "published_at": "2026-12-04T17:23:16+00:00",
+      "title_ko": "주요 테크 기업들, 영국 국왕과 함께 AI 개발 10대 원칙 합의",
+      "title_en": "Tech giants agree to 10 rules for AI development after meeting with the King",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB2cWVNQ3dKRmxHeUMyTWdkNjdlWnhUV2hEZ3NLNlEzZUNSUE9yNk54bU1XYXRFbGV4LS13UHlKMEZ5UGJfRTdIdGl4N1h6clBDaTRrWUpsZnQ3LTQ?oc=5",
+      "source": "BBC",
+      "published_at": "2026-12-04T18:26:00+00:00",
       "category": "정책·규제",
       "first_seen_at": "2026-12-04T21:51:26.516681+00:00"
     },
     {
-      "title_ko": "Anthropic, 인도에 응용 프론티어 AI 연구소 설립",
-      "title_en": "Anthropic to set up applied frontier AI lab in India",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5WVXR3Zy05QTRwS3JobmJfcnZ3STNmNFpoemNsazU4c2trYnFzMzJlX0lha0RPY0Q2NWFBNDRIZnBza254N3hMbnJkeno0cjhBeVFPNUt1RUVWdUxZVldxNDd1bUhJU2s3QlduZk5hVmttS0hEYWt2aUNFZXc?oc=5",
-      "source": "Tech Xplore",
-      "published_at": "2026-12-04T10:20:05+00:00",
+      "title_ko": "Anthropic, 월스트리트에서 IPO 후 호황 누리는 반면 OpenAI는 매출 목표 미달 고심",
+      "title_en": "Anthropic Is Riding High On Wall Street After its IPO. OpenAI, in Turn, Is Reportedly Struggling To Hit Revenue Targets.",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNY1FCTGlNSUpnSmlFbnp5RkZ2eTNFZkkwUUFlNzBKSmFNRTV3NHJUVGt6Qzhzbk15WkFRUTk1cjJXaUJwRmNGRWdHQXVZdkxla3o3Zkt0Yk0xb3IweUpacjNuTWxwWHNiOG5GdFN1clBfNGMtZzBzb2dRb2JMWnFJQVNtV0YtMHNYVkE?oc=5",
+      "source": "Yahoo Finance Singapore",
+      "published_at": "2026-12-04T14:16:52+00:00",
       "category": "기업·투자",
       "first_seen_at": "2026-12-04T21:51:26.516681+00:00"
     },
     {
-      "title_ko": "TSMC, 애리조나 팩토리에 1000억 달러 추가 투자",
-      "title_en": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
-      "link": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
-      "source": "TechCrunch",
-      "published_at": "2026-12-04T22:07:35+00:00",
-      "category": "기업·투자",
+      "title_ko": "Anthropic 투자자, AI로 인한 '인류 멸종' 위험 경고",
+      "title_en": "Anthropic investor warns of 'human extinction' in years",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1yamJxLVJxQWlBOHdhQ2gwclFGejRON1QxemZEVm9PYkg3V2NiSzZFNGQtazduOGJMWGZjSjJ5dDdLSHpjNFlZRUZlSV82dDFadkh0TUxSWEtVOGlhTHBOQVRjbUFpXzcwcXVWRmxGbw?oc=5",
+      "source": "RTE.ie",
+      "published_at": "2026-12-05T17:30:48+00:00",
+      "category": "기타",
+      "first_seen_at": "2026-12-06T03:01:51.442764+00:00"
+    },
+    {
+      "title_ko": "미국 초당파 하원 의안, 프론티어 AI 안전 요구사항 창설 추진",
+      "title_en": "Bipartisan House proposal looks to create frontier AI safety requirements",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNZmFiNEpGTnZUdUtmWERMckdHdkV5aFlFMjBRdGRPblhLZXc1UW9rcTdIdTVxWkpsMEdtSnFfVDFWZ2ZvdndEaUE0cG5XTmhKcjJjSlZXU244d05NUjNlTkRsYmo0T2ZJa0ctcEtqY0VXam0wQUpvSkpUTmsyTGh2a1BybDFja1VUUlhMN1ZWMG1oNXVETnlIc3hhYkxydi1zVXNjSXdmQlp6YkhKR0tyMWxTSlg0cWxBLXo3VkJWN05yR0FRUDA0TERMYld5OWc?oc=5",
+      "source": "Nextgov/FCW",
+      "published_at": "2026-12-04T22:52:00+00:00",
+      "category": "정책·규제",
       "first_seen_at": "2026-12-05T03:25:23.943193+00:00"
     }
   ]
