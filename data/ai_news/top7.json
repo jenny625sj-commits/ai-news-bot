@@ -1,15 +1,42 @@
 {
-  "generated_at": "2026-12-07T14:50:22.551204+00:00",
+  "generated_at": "2026-12-08T04:03:57.868570+00:00",
   "method": "llm",
   "items": [
     {
-      "title_ko": "OpenAI와 Anthropic, 인터넷 암호화 시스템의 취약점 발견했으나 즉각적 위협은 없다고 명시",
-      "title_en": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
-      "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
-      "source": "TechCrunch",
-      "published_at": "2026-12-05T20:22:40+00:00",
+      "title_ko": "OpenAI, Anthropic, 암호화 공격 방지 위해 보안 노력 가속화",
+      "title_en": "OpenAI, Anthropic Speed Up Efforts To Prevent Cryptography Attacks",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNd3ZySGx4T1hlZF91aU42UW84UDV4ajc4TXRfclJ4SEp4WklOX2lMTEtOZHZDdUx2cHZ4RWYyNVhSTkx5RW5xVEZWeE51dWRqRkVPWUNjOXo2ZFo1RmdxejctN1JVYWxyOXM3XzVZQ2ktampUa1p6YWpWZlkxTnpPS2JyYXZPSjN2bVFSRmdITEZYZDdjcVgxRWJfYUxqZXJYMllHaTFXRWxhXzdmNVZUV3d4UmhBbFM2SGxUQ2xFWjhpQVXSAcMBQVVfeXFMTXd2ckhseE9YZWRfdWlONlFvOFA1eGo3OE10X3JSeEhKeFpJTl9pTExLTmR2Q3VMdnB2eEVmMjVYUk5MeUVucVRGVnhOdXVkakZFT1lDYzl6NmRaNUZncXo3LTdSVWFscjlzN181WUNpLWpqVGtaemFqVmZZMU56T0ticmF2T0ozdm1RUkZnSExGWGQ3Y3FYMUViX2FMamVyWDJZR2kxV0VsYV83ZjVWVFd3eFJoQWxTNkhsVENsRVo4aUFV?oc=5",
+      "source": "NDTV",
+      "published_at": "2026-12-07T03:53:00+00:00",
       "category": "보안",
-      "first_seen_at": "2026-12-05T21:46:12.969407+00:00"
+      "first_seen_at": "2026-12-07T14:49:47.760662+00:00"
+    },
+    {
+      "title_ko": "Anthropic CEO, 전 세계 AI 개발 둔화 임박 예측",
+      "title_en": "Anthropic’s Amodei Sees Global Slowdown in AI Development Coming",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPRlJrajZDVFNQckxueUQ1VjVZT1FZRS1FTVJ6VmZVT2d0T05aQTROeHpkczNQakx1U1hOZnZKTHNYYUcyV3FKV21HMlM4V2xtdFdkdkVCOHRVeWlES0k3aHA0bzRmUTVQQTFRWExuOElvMmZOWnk4RWRrWDlzMXRfZHFvN0oyQlc3eHVMWjZIU0FEVXpPZ1A5a0pzZkl5TzBzU3JWc0pXZlNqNGdxdE9MRFpYODhPV05xRXc?oc=5",
+      "source": "Bloomberg",
+      "published_at": "2026-12-07T11:31:50+00:00",
+      "category": "기업·투자",
+      "first_seen_at": "2026-12-07T14:49:47.760662+00:00"
+    },
+    {
+      "title_ko": "캘리포니아 주의장, AI 안전장치 강화 및 '속도 제한' 법안 도입",
+      "title_en": "California AG, state senator, introduce bill to strengthen AI guardrails, enact \"speed limits\"",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPeXNibW0taXpQQWZXRENEV0FqNjc4NlVWdGhWeTZsaHhnem9FTlNvRDRDQzhWQzR4VW1Bakl1NkNCcTBPQmRXTW9aaUExZnM1LTJaWHlLUFpTM0hqMjZLeDc4YTFfYXo0MlJXTWlBdy1oLWgwY0hRZ2ZCQ1V3RldfYl9yZndUNGhLLWI2cWVzMnFaNk5ack9kVC1mOUxBZ05rRUZGLXphNA?oc=5",
+      "source": "CBS News",
+      "published_at": "2026-12-07T21:35:00+00:00",
+      "category": "정책·규제",
+      "first_seen_at": "2026-12-08T04:03:22.912127+00:00"
+    },
+    {
+      "title_ko": "Nvidia, OpenAI, Microsoft, AI 에이전트의 유용성 증대를 위해 협력",
+      "title_en": "Nvidia, OpenAI, Microsoft Unite to Make AI Agents More Useful",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNM0NCZXJ1RkNxNDQtcXpVVFVqdXVSS1NXSUlXdVViX0J1X0h3VG0yUnQ2NFhwbkN4Y05rUkJRRTVOelB1MjVLQjByMmI5R0k5b3NGUzcyM192NGJtRFV3eFh2U1JJdzhYajBWZW9oejVpcUtvc1JPZmZ3OW5IZ1A4Vk1nNWpyU2UwdTk1UDlSVFVjZlc4TUkxOHFqZjBhWm9UOG5hNHlZNFZGdkJxaHNJ?oc=5",
+      "source": "Bloomberg.com",
+      "published_at": "2026-12-07T16:30:00+00:00",
+      "category": "기업·투자",
+      "first_seen_at": "2026-12-08T04:03:22.912127+00:00"
     },
     {
       "title_ko": "AI 데이터 스타트업 Datology, 10억 달러 평가액에 1억 달러 투자 유치",
@@ -21,49 +48,22 @@
       "first_seen_at": "2026-12-07T14:49:47.760662+00:00"
     },
     {
-      "title_ko": "Anthropic CEO, 글로벌 AI 개발 둔화 전망 제시",
-      "title_en": "Anthropic’s Amodei Sees Global Slowdown in AI Development Coming",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPRlJrajZDVFNQckxueUQ1VjVZT1FZRS1FTVJ6VmZVT2d0T05aQTROeHpkczNQakx1U1hOZnZKTHNYYUcyV3FKV21HMlM4V2xtdFdkdkVCOHRVeWlES0k3aHA0bzRmUTVQQTFRWExuOElvMmZOWnk4RWRrWDlzMXRfZHFvN0oyQlc3eHVMWjZIU0FEVXpPZ1A5a0pzZkl5TzBzU3JWc0pXZlNqNGdxdE9MRFpYODhPV05xRXc?oc=5",
-      "source": "Bloomberg",
-      "published_at": "2026-12-07T11:31:50+00:00",
-      "category": "기타",
-      "first_seen_at": "2026-12-07T14:49:47.760662+00:00"
-    },
-    {
-      "title_ko": "한국 과학기술정보통신부, 'AI 안전·신뢰 마스터플랜' 초안 완성 및 AI 기본법 개정 추진",
-      "title_en": "Ministry of Science and ICT Completes Draft of ‘AI Safety and Trust Master Plan’... Also Pushes to Revise the Framework Act on the Development of Artificial Intelligence (AI Basic Act)",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1QdXM1dnhHYVBPN2o2aHBVY3FSTlhraUJiSnZPcm9oVTlNcnNQaFJYVHh4bWY1VWtlMFkwMTNSNzNGelJaeEcxOHZZaw?oc=5",
-      "source": "매일경제",
-      "published_at": "2026-12-07T08:23:32+00:00",
-      "category": "정책·규제",
-      "first_seen_at": "2026-12-07T14:49:47.760662+00:00"
-    },
-    {
-      "title_ko": "이탈리아 하원, 의원들을 위한 AI 행동규칙 작성, 주권 문제로 제시",
-      "title_en": "Italy’s lower house writes an AI rulebook for lawmakers, and frames it as a sovereignty issue",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPT2FiUEFNbFNMajRkNExWY0szQWhyVFJULVBwaS05dGktWm5Kbl9hWFRodW9pZXF6VWxkUVBRWHVOc3VvT2t4akd3WVRBYlJqMlREZDVQSWVJQzJRY2FXazVrT1dHZWJmWURvSi1XejhCSjJzbkVocERIU1ZiekxmYmRDemF4UmR4QXRzcFphYWRMTElYTGRxSVNHVmNtWWhSSE5sNw?oc=5",
-      "source": "Decode39",
-      "published_at": "2026-12-07T14:03:45+00:00",
-      "category": "정책·규제",
-      "first_seen_at": "2026-12-07T14:49:47.760662+00:00"
-    },
-    {
-      "title_ko": "소프트뱅크 신용위험도, OpenAI 우려에 2009년 이후 최고 수준으로 상승",
-      "title_en": "SoftBank Credit Risk Hits Highest Since 2009 on OpenAI Concerns",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdURuZ1Z6el9VejljbWxDR2lNTUpOLXpZUHZla1QxY25fYzhMdmVVOGFTN1RIaEJSMjJHZHFybERFZ19ia1VuQ194dTBhTGIxSl8xbWFJVG5PWFFmNmIwNkpqSDFFN0I3Zk94R0xlMVFKZXllbXAwV2xIb3dtQS0zTEc5X3hHRW9tU2w1YktHWEdLSDBXUURDR0hxQWIwVEhwelRiQi1zRUUwd1YzVFFN?oc=5",
-      "source": "Bloomberg.com",
-      "published_at": "2026-12-07T01:50:00+00:00",
+      "title_ko": "Harry Potter 출판사, Anthropic과 저작권 합의로 720만 파운드 획득",
+      "title_en": "Harry Potter publisher gets £7.2m payout from Anthropic",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNNkUtZ2hsSDdJLWNXYmM1VGtBa05xbGF2aFZfOXJJSHVlNU1ZSXBIX0R3YlI2ODZxTHJ1d3VCekpKQ216UEJMeEYtQ2NzaVhQdUdjWlRhOEZPZ2hoYkllWFVfQjNWQkFTdmdha3dyWFNnbGxCYXZwMHRNb1BVSXVsdFdJejZ1M0k5NGlMYnFKaDFkOHpPOUExcGxGTkJ6WjRyV3hMQ0dTUG95bWMtSzAxSjFFVVI5a3JlR3RubHYyejZYb2dJUGdHcXVkYnQyUQ?oc=5",
+      "source": "The Times",
+      "published_at": "2026-12-07T08:42:26+00:00",
       "category": "기업·투자",
       "first_seen_at": "2026-12-07T14:49:47.760662+00:00"
     },
     {
-      "title_ko": "OpenAI의 AI, 100년 미해결 4D 푸앙카레 추측을 뒤집다",
-      "title_en": "[Science Through Covers] OpenAI’s AI overturns smooth 4D Poincaré conjecture after 100 years",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5qdC1qMW1rVktTaEc3X3VjLW9Tdngtam1Kc3o1dllELVRGTm1OeGxuMmVrTHg3R3ZpdGJaSlg4RVlscHd4aGl1eWl5bmZreU9HY252MA?oc=5",
-      "source": "DongA Science",
-      "published_at": "2026-12-06T03:00:00+00:00",
-      "category": "연구·기술",
-      "first_seen_at": "2026-12-06T12:58:08.254138+00:00"
+      "title_ko": "AI, 은행 데이터 및 국가 기밀 보호하는 암호화 시스템 위협",
+      "title_en": "Artificial intelligence threatens encryption systems that protect banking data and state secrets",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQa1AtOFdQeE5MSjhKMHcwaDZqb3RBYU5sengxbmRZRVUtMUtOYTRlcmJzOVlDN2VBenhsQzE0cFA0TzBoZ01WM3JuYTFYdi1CTS1NZzF4alVOOTBROTBVa3BHSUJySTQ1MkViLWJ1MndBaHBDYlZqS3U2MlFydmlhNVVzRFExUzA5cGFpcEJxVkxITlF5MUZqLWl1TjNMbnBJSExKd2Z3ZGxKUlhjQUVubGE2NWpHY1BfZ1hZ0gG6AUFVX3lxTE4tT0x0SV9Qc0gtUExtZjJMcmN0cjJJWURqTjNKb21xcnlrakpEVC1YM3I2N0dDWk9KN1hoYklRblZsOFFrTFdER0VXZ21MNUh4WU1oUDVaNFZkSUhIMjNVQzNtR2h6NGZwOGRTekdST1dBcHpIa3ZlVldEMHNqcmVYS3UyXzRBZ05OOGFUbEFwNGdsU1AtMHl2cEJ4TkNrR2VVamhCOHVkVkhqV05kQlREQ1VrWG9Db2ExQQ?oc=5",
+      "source": "Українські Національні Новини (УНН)",
+      "published_at": "2026-12-08T03:15:48+00:00",
+      "category": "보안",
+      "first_seen_at": "2026-12-08T04:03:22.912127+00:00"
     }
   ]
 }
