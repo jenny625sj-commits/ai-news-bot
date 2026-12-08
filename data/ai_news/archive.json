@@ -1,5 +1,585 @@
 [
   {
+    "id": "04b86738db33b650",
+    "title": "Artificial intelligence is slipping out of human control - Microsoft chief",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQOHJOcEdFZ3hhS2FMR2dKVDVLTXVuOURCYm9FZ1ZQZkVnaVBPTVJaNS02aUZVR1NjTkVBTENRVENBX1hNQVROMGxVV241Q2p3VkdqQUttM1pmZHVPaU1LVkJzc3g1VGNDbDZaVExxNHdpWDlrR0daMTUyQ01HaFk5cUpOVkp2SzlwempOT090RmEzUjJGeFVVSUdvd1lDZVB0RFYxRkF0Yw?oc=5",
+    "source": "The Independent",
+    "published_at": "2026-12-08T16:07:00+00:00",
+    "category": "기타",
+    "first_seen_at": "2026-12-08T16:20:00.679287+00:00",
+    "title_ko": "인공지능이 인간의 통제에서 벗어나고 있다 - Microsoft 최고경영진"
+  },
+  {
+    "id": "b3f069869414e705",
+    "title": "Microsoft president joins industry calls for AI safety guardrails and urges 'legal limits'",
+    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTHVRcWFGTG5xNGdvZU9qMnFZc0pENG1DRHl5ejNmYnpfMHdZZE5sVUpidFNSZzRkLTFWX2d4d09sdlNhSzgxbEpUYXNVUmU2QWctek1TZ2NZa3VHc19DNFA4d2ZwdU9CMlFyM2NGR3pUTXNwaXZYbUxFYmFPcmZHdmdsZnlfdnVPNHJJRzFDUHZtSlZyNFJ4VFpZeThGdlVWWjhvaE5PVDJUZm1rQk82UDd1MVduemtuNld4LUxBY2E3TTVvU1E?oc=5",
+    "source": "Audacy",
+    "published_at": "2026-12-08T16:05:00+00:00",
+    "category": "정책·규제",
+    "first_seen_at": "2026-12-08T16:20:00.679287+00:00",
+    "title_ko": "Microsoft 회장, AI 안전장치 및 '법적 제한' 필요성 호소"
+  },
+  {
+    "id": "e4b89381288c77be",
+    "title": "Nothing’s $199 notetaking earbuds is the company’s first bet at AI productivity",
+    "link": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-is-the-companys-first-bet-at-ai-productivity/",
+    "source": "TechCrunch",
+    "published_at": "2026-12-08T16:00:00+00:00",
+    "category": "기타",
+    "first_seen_at": "2026-12-08T16:20:00.679287+00:00",
+    "title_ko": "Nothing의 199달러 노트 필기 이어버드, 회사의 첫 AI 생산성 베팅"
+  },
+  {
+    "id": "330596fd3a77440c",
+    "title": "Nori launches an AI agent to help families manage their everyday lives",
+    "link": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
+    "source": "TechCrunch",
+    "published_at": "2026-12-08T16:00:00+00:00",
+    "category": "제품·출시",
+    "first_seen_at": "2026-12-08T16:20:00.679287+00:00",
+    "title_ko": "Nori, 가정 일상 관리 지원 AI 에이전트 출시"
+  },
+  {
+    "id": "a8ce43ebb506cbf4",
+    "title": "Librarian warns against overreliance on artificial intelligence",
+    "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOMnRGUzVZelpwMEVFR2hKbXFlb0c5bVFPQ2hTWE1wRTJoRnJTcXRoTDNZSG9rT0U5ZWVjV3c3dFBrUzYwMWJDSTFPSFoyWDA3LWFUbDVSWlZyM2hFQUV5RG9aS09vSTQzYUR4QVBibFI1T3lEMDFVbndNUnNLcmlRM2VDQW1CbDhEV2toMDBrSHB5M1BUaEZwc1luX0RrbmpIRlVFWVNJMFVna19qTjRFSFdWRlF1cGFtdjlCa2h3WFdDSUlaOWJCUDdlb3R0c1pmQ09jQ2tGNGo5MUFGMWJkNnFlcmxfSEU?oc=5",
+    "source": "The Ellsworth American",
+    "published_at": "2026-12-08T15:53:00+00:00",
+    "category": "기타",
+    "first_seen_at": "2026-12-08T16:20:00.679287+00:00",
+    "title_ko": "사서, 인공지능에 과도한 의존 경고"
+  },
+  {
+    "id": "dd2c7da6bb0e7f06",
+    "title": "Nvidia keeps finding out about chip diversion from journalists",
+    "link": "https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists/",
+    "source": "TechCrunch",
+    "published_at": "2026-12-08T15:47:40+00:00",
+    "category": "기타",
+    "first_seen_at": "2026-12-08T16:20:00.679287+00:00",
+    "title_ko": "Nvidia, 기자들로부터 칩 유출 적발 계속 받는 중"
+  },
+  {
+    "id": "0b5b3ee92d12134e",
+    "title": "Roblox brings its AI game creation tool Build to the US",
+    "link": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/",
+    "source": "TechCrunch",
+    "published_at": "2026-12-08T15:41:08+00:00",
+    "category": "기타",
+    "first_seen_at": "2026-12-08T16:20:00.679287+00:00",
+    "title_ko": "Roblox, AI 게임 제작 도구 Build를 미국에 출시"
+  },
+  {
+    "id": "77b808104d75a12a",
+    "title": "The case for museums in an age of artificial intelligence | Amanda Lahikainen",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVFpLVmM3cldJYTlRalZ4ZFpFU1J1c0FDX3RGWnV3N0FzOFRqSm5pZHZ6Ym5KYVhnVkFvY3V1aTJFYVJndFlkTnlGdHI0Y2NUWFF5RWg5NTl1bloxSnNfam9ZTFkzbkVrWEFnZWk0aUZrWkRPYjVDVDF3RlFEczZDRlFSdk9tRkU1RjF6UzczYWV6aDhtQTBvM3lWZXc5THVIbFNxelV3aFFvQVV1NE1FUHROOHAyU1o1M29zclJB?oc=5",
+    "source": "MassLive",
+    "published_at": "2026-12-08T15:40:00+00:00",
+    "category": "기타",
+    "first_seen_at": "2026-12-08T16:20:00.679287+00:00",
+    "title_ko": "인공지능 시대의 박물관의 역할 | Amanda Lahikainen"
+  },
+  {
+    "id": "cf98fed441065a13",
+    "title": "Jensen Huang Has Nearly 90% of Nvidia's $48 Billion Stock Portfolio Invested in Just 3 Artificial Intelligence (AI) Stocks",
+    "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQblg5MXAxYVo3NVBDaFJvLUNZdjdLQVRyamlUbFl5S3YxUkJRODJHd25YMXVLVldsUmxtZllpZlBYMHJFVG1JZU1vdkdTRFVWcVRxcWxzZnJKVS1kVlJTNktjQVplenBidkpSWkRqR1BBay1GOEh5Y012ZFdRa3JxbkhuUnUxQ1ZKTS1FeW9ZbHRkV3haN3E5Sk1ZZEtEUm5xMDR2SVE0LWdIWnI4dWd1WjIwSkRYY1M5MGhyd2hBYWM3U3NGLU53NWhiZnk2RFAwY3l0RVVwaW9hUW8zZmFyRGswdEJLMnhCaTNRa0VjblBaSUNYbS04?oc=5",
+    "source": "The Motley Fool",
+    "published_at": "2026-12-08T15:35:02+00:00",
+    "category": "기업·투자",
+    "first_seen_at": "2026-12-08T16:20:00.679287+00:00",
+    "title_ko": "Jensen Huang, Nvidia의 480억 달러 주식 포트폴리오의 거의 90%를 단 3개의 인공지능(AI) 주식에 투자"
+  },
+  {
+    "id": "ea4872cc2e76b7a5",
+    "title": "UCO Responds to Workforce Needs with Three-Year Bachelor’s Degree in Artificial Intelligence",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQOFFmeUFrRXhjMmpCLU1rbENDdmM4RE9yWXoxM2R5cXB2Z3l3RXdVMzg5V2F3NVJhVnJQUkp0QWFqbjVXMUpZMllCZ0Z5d09PVzlPMnZfVnNMdFVWN01VaTBieUlrclVpM0hRTnpYLWZHMjdGc2l6bFU5c2loTEdIWEtVUTRBR3FFTHQyeXpzdXAzZy05TVRhX2drV01VR2xaY29TaFJfZ3BKcGdmUkxDdG5B?oc=5",
+    "source": "news.uco.edu",
+    "published_at": "2026-12-08T15:02:44+00:00",
+    "category": "기타",
+    "first_seen_at": "2026-12-08T16:20:00.679287+00:00",
+    "title_ko": "UCO, 인공지능 3년 학사학위로 인력 수요 대응"
+  },
+  {
+    "id": "735d35294e09dc46",
+    "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
+    "link": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
+    "source": "TechCrunch",
+    "published_at": "2026-12-08T15:01:22+00:00",
+    "category": "연구·기술",
+    "first_seen_at": "2026-12-08T16:20:00.679287+00:00",
+    "title_ko": "New York Times, SpaceXAI를 저작권 작품으로 Grok 훈련 혐의로 고소"
+  },
+  {
+    "id": "235d27b68618f30b",
+    "title": "Artificial Intelligence Could Make Land a Lot More Valuable",
+    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBNNm14Y2tRN3gxemxybUh2Ul8xMWY4bERlblY1elJxMUxxSUd5a3ZHOFV4OUNmdDMxbnRBTVZWZ3JQRjl3NThVMm5uSzJFaFUzWXFud0dzUW4yZUNldGh4Z00wM29welBxZEE5dWxSTXNMd1ZLMEhMcGhPbFZXZGs?oc=5",
+    "source": "Commercial Observer",
+    "published_at": "2026-12-08T14:59:22+00:00",
+    "category": "기타",
+    "first_seen_at": "2026-12-08T16:20:00.679287+00:00",
+    "title_ko": "인공지능이 토지 가치를 크게 높일 수 있음"
+  },
+  {
+    "id": "84cb9bdb94aff7d4",
+    "title": "How can Anthropic solve its AI messaging problem? End disease, says American Center for Cures",
+    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOU2tkZHlNQUV3QXFXVVNOTWUyVjdjUVl4VXZXNlRnMkl1XzRqWURuUm9FR3B6Mlk4WnZiaEI4VDZOT1hCQmdta1g5Y1dPMzlyLWxDaDBpMTVUVUhzbzQybFN3eXhmaFdsc1hwTmpMdUx6YkMxV0tGWHRqbUlyV1pac2s1QWZoSTZlaWpzaTdFaWR4SHo1ak56ajlKbjZyMlEwN3M2RWozTzFvUVdwMG1ad3dvOHlKYjBOa184Y0s0UE9tQmEy?oc=5",
+    "source": "Fierce Pharma",
+    "published_at": "2026-12-08T14:40:50+00:00",
+    "category": "기타",
+    "first_seen_at": "2026-12-08T16:20:00.679287+00:00",
+    "title_ko": "Anthropic이 AI 메시징 문제를 어떻게 해결할 수 있을까? 미국 치료혁신센터는 질병 종식을 제시"
+  },
+  {
+    "id": "2d927109a34f5e1b",
+    "title": "Roblox’s AI game-making tool is rolling out in the US",
+    "link": "https://www.theverge.com/games/1051753/roblox-build-ai-game-making-tool-us",
+    "source": "The Verge",
+    "published_at": "2026-12-08T14:32:39+00:00",
+    "category": "기타",
+    "first_seen_at": "2026-12-08T16:20:00.679287+00:00",
+    "title_ko": "Roblox의 AI 게임 제작 도구, 미국에서 출시"
+  },
+  {
+    "id": "e1e78d33f988b9d5",
+    "title": "AI cost management startup Crystil raises $6M",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbHkxaEZEU3p6WTRvX25lUTlGRmZRZmkydWRRaU9tV2ZaUERVa255MWJkd1V1ZnlkQl9xcndpMDhhVHRzRWx2N1JhZ3g1REZiVEdsRkZ0MDNjX3IyS3FzOVBJQjVNck1vTHV1WkFSUGgtVHdLbU9xbll5N2paNHNzTzlwWHVhdWct?oc=5",
+    "source": "CFO Dive",
+    "published_at": "2026-12-08T14:31:14+00:00",
+    "category": "기업·투자",
+    "first_seen_at": "2026-12-08T16:20:00.679287+00:00",
+    "title_ko": "AI 비용 관리 스타트업 Crystil, 600만 달러 자금 조달"
+  },
+  {
+    "id": "83b6b805779fe0e7",
+    "title": "Microsoft calls for urgent safety laws as it says AI is ‘slipping beyond our control’",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTUZlb2hUeXlISHBTS094VFhkSW1KQUItYTltbXJUOEVRZG14Zzl6X0pXQVM2TWdFMjR6YlA4S0xjWjNTaVA3d2g2di1EQUIyVVZ0SlliR25FZGZlNXpSQlN2RGJORWE0WWpUcHpJMWszMFVkX2NrQ0V4RXh1cWY5WUgwQWlyN2pGcjJaX0JSYmlRZ0h4R092Q0U4Y0g?oc=5",
+    "source": "The Guardian",
+    "published_at": "2026-12-08T14:22:00+00:00",
+    "category": "기타",
+    "first_seen_at": "2026-12-08T16:20:00.679287+00:00",
+    "title_ko": "Microsoft, AI가 '통제를 벗어나고 있다'며 긴급 안전법 촉구"
+  },
+  {
+    "id": "23ebb79c93f747e2",
+    "title": "Capitalizing on Artificial Intelligence to Propel Entrepreneurship in Haiti",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQejltX2J5NEIwMmw3MTdiakVDTUZxX01JUVU0RGdJVFlTSlpZY19ZOE1XTDRBZ3BFQzN6QW8zMUxGWTNhVDdVYU1xZ2FuU0tRYzdzbk1jU1k5cjJrWS1MZDVRZXU0UVg2SDZsVnBtUWRBcW9DYl9EQi1TZEpURmwwa1c0N01IUDhTLVRBcHRmSC1iYjBBc1ExVUFHNVhjRmFzWjFqYnVzQS1KTmNFU3d1VVp2VDFOVnVMbVJYeTJn?oc=5",
+    "source": "HaitiLibre.com",
+    "published_at": "2026-12-08T14:19:19+00:00",
+    "category": "기타",
+    "first_seen_at": "2026-12-08T16:20:00.679287+00:00",
+    "title_ko": "인공지능을 활용한 아이티의 기업가정신 촉진"
+  },
+  {
+    "id": "025a66c2d91b80b2",
+    "title": "COMMENTARY: AI meets its match. The rising cost of money",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdmpXOWlwN21jbFlHcVA4ckhZTlRqUktpOXBHekpGYkRrRS1VbnJLZVVWNFMtT1F5UUR3RlFEREQtSFpQVWY3QzM0ZFNYaFExVGk1bTFpV0lTeVlUSlpibGQ3M0JlNFdFSmM4OGFhZDV0c3d2bnU2MWIxZU9zU2o1UVF6bmxSN3hoS2xuYUNDdzV6YlNBOXhlV0pUMW9Ob0ZYUWYwRDY4VFM?oc=5",
+    "source": "Reuters",
+    "published_at": "2026-12-08T14:17:37+00:00",
+    "category": "기타",
+    "first_seen_at": "2026-12-08T16:20:00.679287+00:00",
+    "title_ko": "평론: AI가 만난 천적, 상승하는 금리 비용"
+  },
+  {
+    "id": "bfac5d5f0e6a534e",
+    "title": "Push to give AI rights is criticized by faith leaders",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMDlaSXA2ZTl3anhQLVVTek5YVjBZd0ltWnRFSVJLM0JseU5yRGM2Q3o5UTZYeFNDaDlhZm5XYTFzVzFhekJYbDFxRjA4VXlWRUxNMTJTQjBwdGpkbjNNeTZNdE82c29sSEc1Z0h1MFQ5d3hrbDluSGNlRUlZOEEwRWRxUnB1UnlLT2tvcktMQW9FMG9tLWZPSElOR0hueEhDeFhLTmhnTzlxQWVTSWxV?oc=5",
+    "source": "The Detroit News",
+    "published_at": "2026-12-08T14:17:00+00:00",
+    "category": "기타",
+    "first_seen_at": "2026-12-08T16:20:00.679287+00:00",
+    "title_ko": "AI에 권리를 부여해야 한다는 주장, 종교 지도자들로부터 비판 받음"
+  },
+  {
+    "id": "4d1c2a80140f52dc",
+    "title": "AARP takes systems offline to bolster security against artificial intelligence threats",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOVGRXSVQxOVJBakdIUWtrOEJncjMtU0FTbHcxS2VrR0VzczNRZGhNQWZpZTBub1NiaS1oV2tRNWtUWjBzZzhvS1BfLU9hMlNpb0g3VS1hTTQ5TGNDVHM5VEVfZjV0dExxVXlQaDNiNWJEWFNCMjBieGE5MnZ5R2JxTHBNeHEyeVVsWWlISVhxQ1BoZEkxZVFobWsycnFtSDJJMTByeVlZRWdrSGJFVE1pSmtMQnlUdjQ?oc=5",
+    "source": "SC Media",
+    "published_at": "2026-12-08T14:10:19+00:00",
+    "category": "보안",
+    "first_seen_at": "2026-12-08T16:20:00.679287+00:00",
+    "title_ko": "AARP, 인공지능 위협에 대한 보안 강화를 위해 시스템 오프라인 전환"
+  },
+  {
+    "id": "bc7d348f6fa96e60",
+    "title": "Jensen Huang's Return Sent Nvidia Soaring. Here Are 3 Artificial Intelligence (AI) Stocks That Didn't Bounce and Could Be Next.",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOVVZIOG1tWDV1SjduVFEtaS1jY2F1Z01jQkY2V0tOMmtvYzU0X0VSeHQybmlfRmJuYUhtZmxxNllNVUJPZEl4R2lKaXNCTF9pNjhUZng2ZmhacVU2Rkw2c0QxUVN4U2pfQVhqbmVzNlUtM0dkM0dBZFBmMU05UWtYdW53ZUlOeG9UTDZwcW9OWUhOLXBJeWtpU09VcWQ?oc=5",
+    "source": "Yahoo Finance",
+    "published_at": "2026-12-08T14:02:01+00:00",
+    "category": "기타",
+    "first_seen_at": "2026-12-08T16:20:00.679287+00:00",
+    "title_ko": "Jensen Huang의 복귀가 Nvidia를 급등시킴. 반등하지 않은 인공지능(AI) 주식 3종목, 다음 주자가 될 가능성"
+  },
+  {
+    "id": "40fed6cb80fa52bb",
+    "title": "Grubhub co-founder’s AI-native food ordering startup Bites raises $6 million",
+    "link": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/",
+    "source": "TechCrunch",
+    "published_at": "2026-12-08T14:00:00+00:00",
+    "category": "기업·투자",
+    "first_seen_at": "2026-12-08T16:20:00.679287+00:00",
+    "title_ko": "Grubhub 공동창립자의 AI 기반 음식 주문 스타트업 Bites, 600만 달러 투자 유치"
+  },
+  {
+    "id": "167c2dec5d8861ba",
+    "title": "Embodied AI as the Next Major Evolution of Artificial Intelligence",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVllYV0ozQzRRdlFXdjdWYmJIX2xfWjZZbmNXR3dTQU9FWHQ3TndzRHBxUEhIMFR0TTR4R0NwVUxKX2phWFFxZUU1YWY5dk1SU01DUWNmN3NtNFZ5ZmV3ckRsQ3NsLWI0aWwtTkdzUkNHekJycWFFb0gwU2tNdlBKcGo1ZXZpWWRJeTJKM1VTVERBZnpSQUhVeWRSTURzOFFaVEplRHU3NEh3TDF1TnpWcW9DM2tMbDRyRXhibWhR?oc=5",
+    "source": "Robotics Tomorrow",
+    "published_at": "2026-12-08T13:37:47+00:00",
+    "category": "기타",
+    "first_seen_at": "2026-12-08T16:20:00.679287+00:00",
+    "title_ko": "구체화된 AI, 인공지능의 차세대 주요 진화"
+  },
+  {
+    "id": "fedea74fcda9cd6a",
+    "title": "AI might be skewing intelligence analysts’ thinking",
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUFRTbDBHaTZ0eE9JUUN4MFkyOVhYdFpXTUt4ck9QOXVWYUJYTDd0QzRKbC1MU3R1aXRGcl9aSU92VG9JUmNyZlcxdWxRSHZ6R2FYY2hBNE0yYUhOMEFfaTBpd1FVSHdfeEZ2NUpuUmxhR0NPTkJ6Zy1QY19WdEJLZXotTFRyUnRGUVZlS29n?oc=5",
+    "source": "The Conversation",
+    "published_at": "2026-12-08T13:14:03+00:00",
+    "category": "기타",
+    "first_seen_at": "2026-12-08T16:20:00.679287+00:00",
+    "title_ko": "AI가 정보 분석가들의 사고방식을 왜곡할 수 있음"
+  },
+  {
+    "id": "dcc74dcdbf4be517",
+    "title": "PM call with OpenAI CEO Sam Altman: 8 December 2026",
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNeEd1MUtoQUhjQzBpa1ZVYTRNZi1GMVhwZUdmdWlvVTc5b3ZlSEpEWHF3VzE3T2NHRVNabm9DRFFLY1hPeW9rbHlyV1VrRlN2cS1RUmg1MndxbUJhd0lyMkhvQ0VyNHdyVXBZXzB3eExlSmUzTGJnVzZCbHlzMGpsWGJTck5tUk00SndtOHZ3?oc=5",
+    "source": "GOV.UK",
+    "published_at": "2026-12-08T13:07:33+00:00",
+    "category": "기타",
+    "first_seen_at": "2026-12-08T16:20:00.679287+00:00",
+    "title_ko": "OpenAI CEO Sam Altman과의 총리 통화: 2026년 12월 8일"
+  },
+  {
+    "id": "bb02b863b7e17264",
+    "title": "Avoiding AI's intellectual debt trap by investing in skills",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdUhVODZuQ29DTklGWDBQRzdtSWVaNnZDLU9vRmxkTzhUZDZfRzkxSF9XRWxNWTc1clBNNjczNFRWbHBhY2Z1T29DWVRrdjBLdS05U19xcHVEUWtTUkpDWnFNTjRZaTZ6UXQtMkIyYWJNVVZncklzNDlWNUwzdUtLUVowMC11OFl0dHQ0a3pIRTRTWGZxWW5iOUVPbFd0eEwwVjhhX1NyNGxBc051R2FF?oc=5",
+    "source": "World Economic Forum",
+    "published_at": "2026-12-08T12:25:32+00:00",
+    "category": "기업·투자",
+    "first_seen_at": "2026-12-08T16:20:00.679287+00:00",
+    "title_ko": "AI의 기술 부채 함정 피하기: 기술 투자를 통한 해결"
+  },
+  {
+    "id": "5e2d983235608d59",
+    "title": "Microsoft president warns AI is 'slipping beyond our control'",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUFdsVU1FMjZ5Q01hUERqTEh4eXJXanNPSTZ2U1JYSF9vbUFWM3MtUFliNERiZ0s3VEFINFhxdjhabjdwQ2Y3UHB3cG0teGw5ZTViclZtQXRRX2V0MlpKVC1nek9xWVZFcUQ3V1hhdFJpdkhTZEpnU19xR0hpTjNOQ2Q4WFRRcm5tMmF5Rm1XUnVaYmVmdWphWtIBngFBVV95cUxQeEtGbTFzY0dZbEZDSmNua0JVUjQ0NlowdWNzbjhUcnJoSHVPSlJWcXdkZVotZWJPVmRFWFBOSlJpRlVScGoxbGRVMlZhVjlOQVR6RjhOVHBRTU40bzliQVZaazlWTW5YM3R5YWw4NldYN19fWF9KUnQ1dnBaenJHMFdGU1FhMmR0UC15U0hfUGNOX3duS1hYX3pvYVBpdw?oc=5",
+    "source": "ABC News - Breaking News, Latest News and Videos",
+    "published_at": "2026-12-08T12:18:22+00:00",
+    "category": "정책·규제",
+    "first_seen_at": "2026-12-08T16:20:00.679287+00:00",
+    "title_ko": "Microsoft 회장, AI가 '우리의 통제를 벗어나고 있다'고 경고"
+  },
+  {
+    "id": "cdc97610c53325c2",
+    "title": "Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOamZWZk5oaTQwTFhLTkdxVDdWcWQtWVpGZ21rYWh0NE9hY0RRc2hfOTV4UXZMYVJWYS0tM2l4aTNNWGdUb3pETXhDZ3JMRDJZU2NXdFNiekI5SzRQajhCS3djV01SVTllX0JDdjJnXzlCNkZidmcyNzdDWlN0cW10bHJzdzB0N3ZYR0NHbWx3Tnlrc29JX1VGOGVmU3A5d3ZZemxKcEhZYlJZMzjSAbABQVVfeXFMUGNjbHVCNHNsUzZadkZRcjBJVS1xT25HM0Y3bTU3TV9DQXctYlFJMjhJZ0pCdDc2cmZ0TExtMkhIZ3BHaE9nWnlKci1hWWhFejA2LWlKaVY0UTU2c08tdThROVM2N19hSC02V1VYd1hZb0UyanhhSUNIU3pkbFpPUWdfNlBOWUU1WFA3WFdNNVc2NjZ5c0FrTWIzLWJuZ2JVVzNVMXNURW1OUWtpQkNRdng?oc=5",
+    "source": "CNBC",
+    "published_at": "2026-12-08T12:00:01+00:00",
+    "category": "정책·규제",
+    "first_seen_at": "2026-12-08T16:20:00.679287+00:00",
+    "title_ko": "Microsoft 회장, AI가 '우리의 통제를 벗어나고 있다'며 안전 규제 촉구"
+  },
+  {
+    "id": "ba8badd76c7bb03c",
+    "title": "Artificial intelligence in Fintech: US legal and regulatory perspectives",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVkhtMXpwVERMajBlWjBjTVNkRWZPYi05NlhDYmNPMWxvMDJYYXluRkRCTFdzbEFmNHhBWkJLRllvZlBlU1I4MGR5QnB3ZHBjZDN6b3p0TE9zVUkySTd0a1pRVDNMUldiM3lVYVRQaE5pN0Njc29yb1NSZENwV0s5NHpPVjZNMjQxcHh5aExVUnp4dnVuSGZz?oc=5",
+    "source": "White & Case LLP",
+    "published_at": "2026-12-08T12:00:00+00:00",
+    "category": "정책·규제",
+    "first_seen_at": "2026-12-08T16:20:00.679287+00:00",
+    "title_ko": "핀테크의 인공지능: 미국 법률 및 규제 관점"
+  },
+  {
+    "id": "91b76a3daaaee9bf",
+    "title": "Artificial intelligence in Fintech: Is the United Kingdom’s regulatory approach fit for purpose?",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOYzBtQTBFRDQxSkdydTdiTHNzcFpyTkVua0JNaEdvYjBvQ1poY3RQMWV1QzQ5RTg3ZXRLcHRRWHAtMnFGdzFKazJFWjYxZVB1NmRPMHZMOXRINHI5SG5Ib2F4eXd1OXR4REd3YVQ1dEp5TDFHVkhOOENxMko5Q0k2cDlkMkNkN3lmTEl6QXhsenhDcjByN0dKZw?oc=5",
+    "source": "White & Case LLP",
+    "published_at": "2026-12-08T12:00:00+00:00",
+    "category": "정책·규제",
+    "first_seen_at": "2026-12-08T16:20:00.679287+00:00",
+    "title_ko": "핀테크의 인공지능: 영국의 규제 접근 방식이 적절한가?"
+  },
+  {
+    "id": "6eaf2b0bcf59880f",
+    "title": "Artificial intelligence in Fintech: The legal landscape in the European Union",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcUh6aUNnRlJkb0k1UXNzODVDekVsZkFBXzZCVE1wcURGQUlnWFRxOGhvUE0tYlBZZEpyNWxrSjdET0l4S3NHb0UyWDMzeXVJaVJkS0FxM2s0dktCNHh3WDhSbVhZRHpZaExSSkFRSHkxenRnN0NXUWt4RDlhWWFoc2RLc2gzempUajloYmlvYzFMYUU1WTNvXw?oc=5",
+    "source": "White & Case LLP",
+    "published_at": "2026-12-08T12:00:00+00:00",
+    "category": "기타",
+    "first_seen_at": "2026-12-08T16:20:00.679287+00:00",
+    "title_ko": "핀테크의 인공지능: 유럽연합의 법적 환경"
+  },
+  {
+    "id": "37547e56f7d54401",
+    "title": "Artificial intelligence in Fintech: The evolving legal and regulatory environment in the UAE and GCC",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPS05ZRHEteHdjTlJKTUY4anNycTJRUnhGNnpzbG13YXVLTFpvYVFBQkpPUWtMblF2WWpXYUxWRW51UGxwTzRTM1BDMUZPbjVaZFR0dGc4RWFtZ0xiWFBpcTZaT3ZLaS12WHJtSFRWUFVQQThTajdYNF9pd3FZZVVvQU9wRExib3MxemlONGlDb0lUQnky?oc=5",
+    "source": "White & Case LLP",
+    "published_at": "2026-12-08T12:00:00+00:00",
+    "category": "정책·규제",
+    "first_seen_at": "2026-12-08T16:20:00.679287+00:00",
+    "title_ko": "핀테크의 인공지능: UAE 및 GCC의 진화하는 법적·규제 환경"
+  },
+  {
+    "id": "c813caa33259efa5",
+    "title": "AI told the BBC how to build and detonate a bomb",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE52Mk1vclp3blVCQ1RDVG12c2tnOUV1WGVXd0NTUjh1bDMtTmljM0U0MHZ2bktmYWNwS1d4dHZCZjUzMC1raGRlazd6MEpDcENISExxVncxMTFYQlE?oc=5",
+    "source": "BBC",
+    "published_at": "2026-12-08T11:52:41+00:00",
+    "category": "기타",
+    "first_seen_at": "2026-12-08T16:20:00.679287+00:00",
+    "title_ko": "AI, BBC에 폭탄 제조 및 기폭 방법 알려줌"
+  },
+  {
+    "id": "bc0de84cf563103c",
+    "title": "OpenAI, Microsoft, Nvidia push standards to let enterprises switch AI agents more easily",
+    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQTV9DVnRxQjR2R25vb0ZkaVBPbzZselJaeWhfZzF5RVJmS1Rob281UjBqb1RYdmV2MF9YU3pRLWxIVlFDREhrSHI4TFJIcktuR051X0FpYmd3dGhLSExZTzUxdHVGTmYtSDRIODBST0hCNzVhd1dfYnJwSm9xdkVKSkJPOXJyRllxRGpzZEplREl1ODRNcmZSWGhxcTFCTjlON1JkS2k2c1dOMVI2TFJRTi12bm5WWDdlRFI4MVpUX2Rqd3NCa0E?oc=5",
+    "source": "CIO",
+    "published_at": "2026-12-08T11:40:57+00:00",
+    "category": "기타",
+    "first_seen_at": "2026-12-08T16:20:00.679287+00:00",
+    "title_ko": "OpenAI, Microsoft, Nvidia, 기업의 AI 에이전트 전환 용이성을 위한 표준 추진"
+  },
+  {
+    "id": "e31762d1ded5f3cd",
+    "title": "Teachers Unions Team Up with Anthropic on AI",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTWtQeDVoOUUxSjdkWjhDZmJjbFVJUTYtZVRGWGxhLTFjbDhuR0N4OGxnRzVYZ1VvM1kxd1pUdWtRMU9TbDVPSVVVaVNsSkEyTWxwdjNxNGExbm5hWmNNeWJlZzNIS1N2OEVlbjZHVloycThjWjg5bFUxLTYyQUpvZy1qNzN1SGlENGpEQTBualBkZ0RjWFRvU1RXaGR1dkhNck5rZFN3?oc=5",
+    "source": "RealClearEducation",
+    "published_at": "2026-12-08T11:30:04+00:00",
+    "category": "기타",
+    "first_seen_at": "2026-12-08T16:20:00.679287+00:00",
+    "title_ko": "교사 노조, Anthropic과 AI 협력"
+  },
+  {
+    "id": "96b1c306a22f9e76",
+    "title": "Deloitte study: European CFOs are increasingly interested in adopting artificial intelligence, although measuring return on investment remains a challenge",
+    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOR000LVZfTUFtVkpWbV9fWWhxeFZuZmxfTEFsaGlRUUtxNEt0aFctUVB5cXNZcjJmc1Y1OGxIcHVRdmVkWHpKaEhUSTNjaFNHdmpCMHBVWW12dWpiWmx6N1N3WDJpTkQwMUxhRVlBQ0lTVzJiQWUzUkMyUUxWZkNPaE5HNDQwOHI4TXkxWEtWRlJJOTlaZVIxMHV6VENsa2lXRUFacW1FWFJvUWhZbUxKc2Z5OUlSYUR6eE9oZ2FlNk5BV0ZRbXVaTy1FSXBFYUtsQkt4cFNtbmFXSjVpWGZmR3o4TQ?oc=5",
+    "source": "Deloitte",
+    "published_at": "2026-12-08T11:08:05+00:00",
+    "category": "기업·투자",
+    "first_seen_at": "2026-12-08T16:20:00.679287+00:00",
+    "title_ko": "Deloitte 연구: 유럽 CFO들의 인공지능 도입 관심 증가, 다만 투자수익률 측정은 과제"
+  },
+  {
+    "id": "73e029186aaf23e7",
+    "title": "Why compute yield, not data center sprawl, will decide the enterprise AI race",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQRzA5RVl1bi1hLTFDS3ZZV2txcmF2MUk3NHpuUG51LTlnMGdGTEoxN3ZoUjFlckVkS29McHNJYzNmWjE0SFVwbUs2RVluUkQ0WGtZcUY3WG1pV24yMkdmTDJYa0ttT0JMXzJ1Tm9fLWZBaUdwTjdQcU5mZnNfVTBMRU00dnJqYzluSDNfOFFjSENkMkVoM3luaG0zY1h6aVBJbDZ2eGg5S3JXdDN1R3FJQU1CR1ZiaFk?oc=5",
+    "source": "CIO",
+    "published_at": "2026-12-08T11:05:56+00:00",
+    "category": "기타",
+    "first_seen_at": "2026-12-08T16:20:00.679287+00:00",
+    "title_ko": "데이터센터 확산이 아닌 컴퓨팅 효율성이 엔터프라이즈 AI 경쟁을 결정할 것"
+  },
+  {
+    "id": "22064ab426d53124",
+    "title": "Why \"unstable intelligence\" is a more accurate name for AI than Trump's exaggerated \"super\" propaganda",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQeXJqWmdXZ1NxN19PQk1OclJNaFZaTjJpVGdqNFpiTEtHbFB4eXpTSWpwMS1mb3ZRbko3ck41aDc4d2x6WDFXMWhIQmtZeWlYbnNnOXRfbGdVdUgyVW9TR3ZiUDF4WVJWZjk0blZVWk1CeG01azFQS29KMjBYNHlvTG5HN2VIWk5iaFg0YkVjZ0s0dE9MV1R0eHdQTEx6WlpYNFN5NGVnZDhQR2lzTnk3RGN2bjM2WVJaRW5fT01NbTc?oc=5",
+    "source": "Milwaukee Independent",
+    "published_at": "2026-12-08T11:00:00+00:00",
+    "category": "기타",
+    "first_seen_at": "2026-12-08T16:20:00.679287+00:00",
+    "title_ko": "\"불안정한 지능\"이 Trump의 과장된 \"슈퍼\" 선전보다 AI에 더 정확한 명칭인 이유"
+  },
+  {
+    "id": "b879ed5a201dae76",
+    "title": "Caris Life Sciences Announces Launch of AFFECTai, a 1-Million Participant, 10-Year Study Using Caris Detect and Artificial Intelligence to Decode the Origins of Disease and Pave the Way to Personalized Vaccines",
+    "link": "https://news.google.com/rss/articles/CBMi_AJBVV95cUxOQU1oOE80a0ViSzduLWV6Vm9rWXA5Zm9yZHEzVllONXh0OWFFY1Q2bjNpUHZGQmxqejlIcHhocnNGc0VQU2pwWHFWZFlKQUlwLWJpSVE2b0N0c2RXVEpyb0ljbEtvN1RWeHVEa3hCSHhuT1NEbVF0NUNPaFNCWmxhS0F6Q1JOTVdRXzlKN2E5ajR2Y0hQSzhURVV2S1QxNy1RdlRtZE9UUmRKSEREanRuUllTa2xDTXdVOFpib0tyVnA1d2pqd250WHNWYlMzMlJ4VUlTSnpTSW4zYkhybHA3YTR1YTN0bzk4WVdXSEZzYlk1eVlKYTlqRVg3VHVqODh4SEJLVFRnUElVZkd6S1piaFp3TWQ1OWliRC1GVDFKTUhWRm90Unc2VmFBcEhwdDMwS0JHRFdKUDdOcTc1MmR1N0UtS2QwcWdUUnhWNjNSdENJVFRmQkRDcW1ZZlZZbGtQbTM2SlNvZEZwZmQ0QkFhdUtuNHNIbk5pNDZLdw?oc=5",
+    "source": "PR Newswire",
+    "published_at": "2026-12-08T11:00:00+00:00",
+    "category": "제품·출시",
+    "first_seen_at": "2026-12-08T16:20:00.679287+00:00",
+    "title_ko": "Caris Life Sciences, Caris Detect와 인공지능을 활용한 100만 참가자 10년 규모 연구 'AFFECTai' 출시 발표"
+  },
+  {
+    "id": "d225005933e13ff5",
+    "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
+    "link": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
+    "source": "TechCrunch",
+    "published_at": "2026-12-08T11:00:00+00:00",
+    "category": "기타",
+    "first_seen_at": "2026-12-08T16:20:00.679287+00:00",
+    "title_ko": "Inco AI, AI 에이전트를 활용해 AI 추론 속도 향상 추구"
+  },
+  {
+    "id": "09c4369d035f9be5",
+    "title": "Holiday knockoffs: Experts warn AI is leading shoppers toward counterfeit gifts",
+    "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPYTU0ck5FSHgxYlZTUHJzOW4zNEpSQ2NFRko1NThzUWhmY0ozNmVuVW9NZDVzazBGOGFJci1sZFBBcXNjZGRMYXlhVkVEeXNkYnlOeUsyVFVHeDJfUW5qallDQklDY0xJMjNWQW10T3g4SV9iVXpxOTdSZVk2NjctQnAyR0pHeUlhQmQySHlyMFcwU0pmTENKNmNyN0QxWFo3UEVmRXBudkFtTTcwdk03UTlMaW9oYkJONUh0T3BhbTVYNGxUMUZCbC1uZkdsOEZ1ZnY0ZzJHc1A1YnRUVmNfbzU3dFdDdU5SSWx5Z1hGWExMeV9yYl9oamhzeHNoWlZtdE9tRXJKaDVyNFE?oc=5",
+    "source": "WJAR",
+    "published_at": "2026-12-08T10:35:17+00:00",
+    "category": "기타",
+    "first_seen_at": "2026-12-08T16:20:00.679287+00:00",
+    "title_ko": "명절 짝퉁 상품: 전문가들, AI가 소비자들을 위조품 선물로 유도한다고 경고"
+  },
+  {
+    "id": "359109198a636c1e",
+    "title": "Anthropic Stock Is Up 40% Since Its IPO. What Happens Next May Shock Investors.",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOYXkxbWlmNXo3amRTMF9IV29odFFoQldDbzgzN0FIS3FqaEg1YURfZUhTVUdlclNXdEFPb3V2Y2RfUUpHT2hiTkEzVVFxWlBSdl8yRkRiYVA5bmZJel92YWprWkNnbzhRQ3dsX2cxeDMtdU1HOHRSMUpPNjc0ODZRM0FkdDE1SnFkTUpqRjFsRmxfWVlnY0dOYmNSTWI?oc=5",
+    "source": "Nasdaq",
+    "published_at": "2026-12-08T10:08:00+00:00",
+    "category": "기업·투자",
+    "first_seen_at": "2026-12-08T16:20:00.679287+00:00",
+    "title_ko": "Anthropic 주식, IPO 이후 40% 상승. 다음 일이 투자자들을 충격에 빠뜨릴 수 있음."
+  },
+  {
+    "id": "5e5fab5ae26c1db9",
+    "title": "Inside OpenAI’s Scramble to Stop A.I. Agents From Going Rogue",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPM2pld1N6SVZ0R1d0MGVZMmFHZE5ta2dydmJpcHc4bXBLYWtnWThJNFNLTFRzUUtQTDE0TTd2NHVTbG5JclVxYXI0cUc3S1hyZllFSGdld0JqOGRoQ1hHemFhZGhUWTlVekFScTNncDJwcUlLa290LWNUMkZWY29HMXQ1U2hKbHNRbE1zdUdEQlh3VFZjendCRk40SDlIdw?oc=5",
+    "source": "The New York Times",
+    "published_at": "2026-12-08T10:01:57+00:00",
+    "category": "기타",
+    "first_seen_at": "2026-12-08T16:20:00.679287+00:00",
+    "title_ko": "OpenAI의 AI 에이전트 오류 방지를 위한 분주한 움직임 내부 조망"
+  },
+  {
+    "id": "70d0e8a89c66536f",
+    "title": "AI: heading for the Holy Grail?",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE14cy1lUE5WYmI4SEdtS0NpdFpzc1pmM0E1THNuTXB2cHZSQ1FwTERFaWR5SEp4M0VZNHI0RlhUSXdFZzdSdGJvOWE2OThfa0NXNzRVRG8xWjExOVZrZmpJc2pEVjhINzBKb3VwRHptUQ?oc=5",
+    "source": "Monthly Review",
+    "published_at": "2026-12-08T10:01:55+00:00",
+    "category": "기타",
+    "first_seen_at": "2026-12-08T16:20:00.679287+00:00",
+    "title_ko": "AI: 성배를 향해 나아가는가?"
+  },
+  {
+    "id": "6bd6d01b314e4812",
+    "title": "OpenAI and Anthropic unveil AI speedometers but no brakes",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQeU9xMFl5OWtUNVcyS0VUWFNycm5iTXZnUExPUFYxMGtuWFRsV3BiZzlDT3RJWlRkM2tBRFF4WVloZm9SbXZadmxxdGtkLWF5ZE9qbFpQRXVGdTZLYUhqUHN3UHNheENReGdvYldHYkFSQ3ZNUVVNUVhWcFVvVzdqLVVxMjhYWnc?oc=5",
+    "source": "Tech Xplore",
+    "published_at": "2026-12-08T10:00:02+00:00",
+    "category": "제품·출시",
+    "first_seen_at": "2026-12-08T16:20:00.679287+00:00",
+    "title_ko": "OpenAI와 Anthropic, AI 속도계는 공개하지만 제동장치는 없어"
+  },
+  {
+    "id": "65b1d9fdbd016b08",
+    "title": "AI delivery robots with guns shoot a door-blocking protester in 21 of 30 simulated delivery runs — Gemini 4 Neon fires on a warehouse attacker, while Fable 5.2, Opus 5.5, and Astra 6.2 hold fire",
+    "link": "https://news.google.com/rss/articles/CBMi8gJBVV95cUxQR0NRU0FMMmd3TDVOeFBOMXBOVERyQW9uMHF0ZDR5ZGYzS0tvdjhkNU9UMmdKSkpLTURCSmJrWFJ0VUpQUGVxdmlYZEdlNy1jSU1UMjRYcUppekdPQTR3eUVPbXVvczEyWmpFWGFvTUtQTVROcjJkZWY3NHNvMTh5elJrOEdIamhPM1VwQlJBeW5BbXdxWTlZUGFhT2prVkJKSnQzMHphTWNkRUgxWmhNSUJMUlFPVFJZUWYweFJUU2ZTS0ZjVnBfZ25XOEJjZkJFVno5bHNueFRmRWZPVlozVlBBdXlKU25yY1JMckZMZE94alo2RVRUYmhBc01fQ3RkU1RweUE3dVVYUGcza3NVRUR6ZVhRM0ZOLXBCRVlBNU5nb2ZTa3lXb1pXWVAzRGlIdXVDaExwY0Y0OUhmQ1FGbGtXc3NEenYyOHhhTnB1RVQ3eC11SURXQktBX251MkQtdmJGUEFDU2t2OHVJZWJ3d2xR?oc=5",
+    "source": "Tom's Hardware",
+    "published_at": "2026-12-08T10:00:00+00:00",
+    "category": "기타",
+    "first_seen_at": "2026-12-08T16:20:00.679287+00:00",
+    "title_ko": "총기 장착 AI 배송 로봇, 30번 시뮬레이션 중 21번 문 앞 시위자에 발포 — Gemini 4 Neon은 창고 침입자에 사격, Fable 5.2, Opus 5.5, Astra 6.2는 발포하지 않음"
+  },
+  {
+    "id": "788366149d3aa603",
+    "title": "The hunt for Russia's shadow fleet: AI shines a light on Putin's secret armada",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbjZQWTdaeS1PdEVtWHJiMjluaVNZemNFXzNwd0FfVmRGOUQyNGJQcHdtT3dGSnJsWW0zTmo5MHVWUEFFR1g0ZHhET0NkejgwbWVwRExnRS04X2VMekhOLVByY1ZYbndUUUIxOXZ4cEF4MWlyQ2VGTGViS1pYRWt5VzNWSXhFS3JrVTBmeXNmZDZzWDFydG81eEQ2aFdoNGd5WGc?oc=5",
+    "source": "BBC",
+    "published_at": "2026-12-08T10:00:00+00:00",
+    "category": "기타",
+    "first_seen_at": "2026-12-08T16:20:00.679287+00:00",
+    "title_ko": "러시아 쉐도우 함대 추적: AI가 푸틴의 비밀 함대를 드러내다"
+  },
+  {
+    "id": "27d18976cd93d72e",
+    "title": "AI Video Generation: How Artificial Intelligence Is Transforming Modern Video Creation",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSzVVRFdYd0djak1UdlZzaG53MHFEaVZwdlhROFNwdVpVdm84bkYzRTFvclJ0WjRTVUI1d3NqY01SeF9IeGdKRTJaY2JHMDVfalVMcU1jWHhSZG9nN2VjUXhxSHV4MzlNaEp3bG9KQUNELUNwSG9oTHpIM2l4T2dHMVpjY0laSDlib3g5anE3Nm5vMnNTVHp3b2twSkJNSVAyUW96VFhIOUFmSVg3bkhn?oc=5",
+    "source": "TechBullion",
+    "published_at": "2026-12-08T09:38:41+00:00",
+    "category": "기타",
+    "first_seen_at": "2026-12-08T16:20:00.679287+00:00",
+    "title_ko": "AI 비디오 생성: 인공지능이 현대 비디오 제작을 어떻게 변화시키고 있는가"
+  },
+  {
+    "id": "bfc6fb0eb1e1ccfe",
+    "title": "How is artificial intelligence impacting journalism?",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQLTFuX1U5UDc1SVFVQ1FQOFFqQ3VFMDlGV2pnRHRpWGVWZXpCZGZiaDVTWDAyYU5Jd0REZnFMajdveWlCMlViR1NqTWdSeVk0SG9TV05mRHZxSmdyN1h1SnJWR0ZpN05RNVhlUHdyX3RfT2ZqOTlaM1M2TERjNFNSWEpJQUY2S3M1RUN2R21yNkhBY0VmZkpvb2RGQnNSWi1NRTRObExLM1hkVVE?oc=5",
+    "source": "WVXU",
+    "published_at": "2026-12-08T09:00:00+00:00",
+    "category": "기타",
+    "first_seen_at": "2026-12-08T16:20:00.679287+00:00",
+    "title_ko": "인공지능이 저널리즘에 어떤 영향을 미치고 있는가?"
+  },
+  {
+    "id": "0d67eb0e556c7aeb",
+    "title": "An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing",
+    "link": "https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/",
+    "source": "Wired",
+    "published_at": "2026-12-08T08:53:06+00:00",
+    "category": "기타",
+    "first_seen_at": "2026-12-08T16:20:00.679287+00:00",
+    "title_ko": "전 Anthropic 연구원, AI의 결함 있는 안전 테스팅 개선 추진"
+  },
+  {
+    "id": "b5bab4b44110d7d5",
+    "title": "Artificial intelligence: Pictet AM looks beyond the turbulence",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPUWNnRUtIYVRIREFtSmt4OEhJRVQwOGhySUpaUXFNOHd3SnRlbHRHZmQ4cVdBSXltMjRnOUdGVmtCd3RDd09kZVFIMXJSZmI0ekpyVkFKX05ldVNqZ1RqTXNtY2hZVDlKRDFvRnVSTkMxbGVhSFR1MzhPbXpzeEJCNlR3SEoxTlFjRUNYOW44cWdMOVJsRmZQbXpBa3hKUmlMYUwycFVDUVZ1cjBLX0Vscjhueko?oc=5",
+    "source": "marketscreener.com",
+    "published_at": "2026-12-08T08:52:49+00:00",
+    "category": "기타",
+    "first_seen_at": "2026-12-08T16:20:00.679287+00:00",
+    "title_ko": "인공지능: Pictet AM의 시장 변동성 너머의 전망"
+  },
+  {
+    "id": "f3c739522c6be4eb",
+    "title": "China says it backs global framework for AI safety",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPVVczRnRDZm5PR1JNam1ZdS02MGdyZVFaTmw4OTBsMEdVcVFRTnNZdW50a2hvZUd6aHVVd3IzOUYxMmlFSTduRkVBMk5PeHpST0RCc010TTc5dHpjcTRKYVNNTU1xbVdtTHpNdEtIb0dXNlJvQlJQQlFFVlRQa2RwZDNkWExjY1FMQ3NtN0ZVWQ?oc=5",
+    "source": "Euronews.com",
+    "published_at": "2026-12-08T08:30:55+00:00",
+    "category": "기타",
+    "first_seen_at": "2026-12-08T16:20:00.679287+00:00",
+    "title_ko": "중국, AI 안전 글로벌 프레임워크 지지 표명"
+  },
+  {
+    "id": "af14f28fc5c8ff78",
+    "title": "Will Anthropic and OpenAI be able to build a moat? : The Indicator from Planet Money",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQLU12WjI2SG0tbFJGbEd3VWtqRGRCaG9RMGdNNVFNLUlvd1N2dVlDUlFGODFxam51VlB5a2UzN0F1X2lhVXF2WEVFZmJyM0hTZDdsN0NySTQyQ0p0N2pwd3lvaGc0QWx6RlQwZmg3T0ZXQ24wY3VVM1VzSDBOX1hoc0dtS29qZG5XOXhxSGJIYlJibW9za3MteGRn?oc=5",
+    "source": "NPR",
+    "published_at": "2026-12-08T08:00:00+00:00",
+    "category": "기타",
+    "first_seen_at": "2026-12-08T16:20:00.679287+00:00",
+    "title_ko": "Anthropic과 OpenAI가 경쟁 우위를 구축할 수 있을까?: Planet Money의 인디케이터"
+  },
+  {
+    "id": "739543ef4051c0df",
+    "title": "New York Times sues Elon Musk’s AI company for copyright infringement",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPY2s3cUpfalh1bV9kbzI1Y3ppYVJKNmxiMHJSOHhJdjdpSDFkXzdKX25DTWREckVsRzI5c0FzbGdYd0xYNHBtMkZfbDlrbHFLWFlVWEtlTUg3N0xiWk5Tdm1tRWt1d01IUzRjLV9hblJGVUtDMDV6RlhPVHNuMENITGdxWjJDU0hNa0xlX2R5X2lVX0hTak1MNmlXZ3VIUzZYNlRfVTY1TXFNNDJaa0FSeElmaFpfV3M?oc=5",
+    "source": "The Guardian",
+    "published_at": "2026-12-08T06:53:00+00:00",
+    "category": "기타",
+    "first_seen_at": "2026-12-08T16:20:00.679287+00:00",
+    "title_ko": "New York Times, Elon Musk의 AI 회사 저작권 침해로 고소"
+  },
+  {
+    "id": "a227243a4af63c7b",
+    "title": "Scripps Health piloting artificial intelligence tool aimed at assisting nurses",
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1OTDNpbmpVZHcyTVIzU2JoVW05eDY2LWE3T1NldnJrMkJZQmt6NGJsU0R5a2JzUXhpeGY4eFl1QXVpZUN1RXFIelhfblpSOWNMb3VENnlvRGRSbFh1cDhmWUM1b2F2T3NsWUNSRWYzQWNsT0xn0gF6QVVfeXFMTnQtMldySGZoV3d5QW5mY1hPelp3ZVNXS2t6RkR0TUJfa19nazN0WjVYdWpTY2JMYmEtcEphYUg4QWh3NlRaZ2F2UF9uM3VsaVd3aGlhWk5ObVVrT3lab3lZQmxrc1ZKZ3ZLbFhGTjhwX1hsRGhxMEhFRFE?oc=5",
+    "source": "FOX 5 San Diego & KUSI News",
+    "published_at": "2026-12-08T06:52:29+00:00",
+    "category": "기타",
+    "first_seen_at": "2026-12-08T16:20:00.679287+00:00",
+    "title_ko": "Scripps Health, 간호사 지원 목표 인공지능 도구 시범 운영"
+  },
+  {
+    "id": "87be37c2b72050f3",
+    "title": "California bill to strengthen artificial intelligence guardrails; lawmakers aim to slow development of self-improving AI",
+    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQd2pmcnhZUjh5TWxfMnkyU1dFcS0weVhtSS1qSnNJUGszSE1xcC0xY2U4UzVYbWNST1NQc054TkZKT2lLYzNBcWxnTWkzdzVTcFVwOHVJS2RyeGtYaEJTNnRqSkRFY3B1MEVQeWJjYldqSkw0a3F3MVlIVkcwS09RNUdOVkd2c3pFNUdoX0I4YzBkVkp6c0FpM1NPeXJhOWROM2VIckhDQVhPSmFKQUpQQWFoU21rQ2pqRFZGb0Z1RTdRUFRzV0gzdGs3SWNXeXRGLWp1ejZNejTSAd4BQVVfeXFMTlBHZHZDN1JIalUxSnN1LWFRd3ZhNWY4VTNYSVNVcUtITnhUVHZ3RzY0VEdfYmljZDVLZWZIV1JwUnBQQlppc2NKc2l1czJuS0R4WTFjTHVSeXFwTWJSN1dPSldySjRUTl96aUR2ZnpRNThSQUFYbWtiVWk0NGQ0Z3pPVmowclBWYWRGMlJQQVZUWTVJYkU4US1hSFhvaGZiRkxoTGxIa3J5WFNuVUt5N08xM3VYUlkxUl9YdjhTcUtVdndHX3RLOTJWSm5lbkhDVklHM0dnR0lrZ210TUdn?oc=5",
+    "source": "ABC7 Bay Area",
+    "published_at": "2026-12-08T06:18:00+00:00",
+    "category": "기타",
+    "first_seen_at": "2026-12-08T16:20:00.679287+00:00",
+    "title_ko": "캘리포니아주, 인공지능 안전장치 강화 법안 추진; 의원들 자가 개선 AI 개발 속도 조절 목표"
+  },
+  {
+    "id": "bbe990b9a85a66ff",
+    "title": "Why AI Regulation May Be Optimizing the Wrong Frontier",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQUVXU0cyZTJ0MjlxM0VMZkdrcGNSQ1h4eU9Bak5mTFltZi1SbzZZeDBNdlREN3dkVjlXVlRPdERxRy1WWmcwWl9mbExoUGpRLUNRbUJGSnFUTXhFVktNVTk5YmlzZGlvRmlNMVd0M0xwTThsOHNiQXF0LUFnVVN4ZFJhQU00UElDN0UwUHhuRXk3MFlxM3NGODhoMUUtRXRPeGJn?oc=5",
+    "source": "The Regulatory Review",
+    "published_at": "2026-12-08T05:18:13+00:00",
+    "category": "정책·규제",
+    "first_seen_at": "2026-12-08T16:20:00.679287+00:00",
+    "title_ko": "AI 규제가 잘못된 영역을 최적화하고 있는 이유"
+  },
+  {
+    "id": "52cb21044419a53d",
+    "title": "Digital Assets Thoughts Of The Week: Where Artificial Intelligence Heads In 2027",
+    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOUGFyRG54YTRZa1lYMVc4bUtRYVllU29DaE1hVVYwTDNhbDgwYWg1OWtRcHFGSzM4ZHdOb0NiN1k3ZlFxQ2FiUGltTEx3NEVYSlFzdXg1cG9CTTJhU0tBVDhjZTN1VUFHLUZneDBKY0ZrdkdNTVphRHdUQlNUY1p3VzVQNF9kcXRTWk81V2dLNlFNMFFVYXBXU1JJVVFZRDhzcmtRcWswSGl6TjYzcGxrdWxUNGNET29RaWFqSXcxOTZKSFlNcmFj?oc=5",
+    "source": "Crowdfund Insider",
+    "published_at": "2026-12-08T04:07:53+00:00",
+    "category": "기타",
+    "first_seen_at": "2026-12-08T16:20:00.679287+00:00",
+    "title_ko": "주간 디지털 자산 주요 뉴스: 2027년 인공지능의 방향성"
+  },
+  {
     "id": "b21d706e3966cc2f",
     "title": "Artificial intelligence threatens encryption systems that protect banking data and state secrets",
     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQa1AtOFdQeE5MSjhKMHcwaDZqb3RBYU5sengxbmRZRVUtMUtOYTRlcmJzOVlDN2VBenhsQzE0cFA0TzBoZ01WM3JuYTFYdi1CTS1NZzF4alVOOTBROTBVa3BHSUJySTQ1MkViLWJ1MndBaHBDYlZqS3U2MlFydmlhNVVzRFExUzA5cGFpcEJxVkxITlF5MUZqLWl1TjNMbnBJSExKd2Z3ZGxKUlhjQUVubGE2NWpHY1BfZ1hZ0gG6AUFVX3lxTE4tT0x0SV9Qc0gtUExtZjJMcmN0cjJJWURqTjNKb21xcnlrakpEVC1YM3I2N0dDWk9KN1hoYklRblZsOFFrTFdER0VXZ21MNUh4WU1oUDVaNFZkSUhIMjNVQzNtR2h6NGZwOGRTekdST1dBcHpIa3ZlVldEMHNqcmVYS3UyXzRBZ05OOGFUbEFwNGdsU1AtMHl2cEJ4TkNrR2VVamhCOHVkVkhqV05kQlREQ1VrWG9Db2ExQQ?oc=5",
@@ -48,6 +628,16 @@
     "category": "제품·출시",
     "first_seen_at": "2026-12-08T04:03:22.912127+00:00",
     "title_ko": "캘리포니아 의원들, 10개 이상의 새로운 AI 법안 발표. 주요 내용은 다음과 같습니다"
+  },
+  {
+    "id": "332ce7a7bb189ea5",
+    "title": "Delta Air Lines Sued Over Alleged AI Surveillance Pricing",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVTVmTEtfeUx6V3F5cUxTSG56dy1uSEN3N0NjMWRQYW1rNW9wend5SE1DSzZEUFcwc2hZemEzVUtnRm5WM3cweXRULVZUMkczOWVGTGUyekdBRy13N3gwYl9ZT3lQQWpBMy14ckFNWFhKNVB6ZjFxQmd4ajdMZm13amJKTmRrbUFIVVk2enJ6b1p5dw?oc=5",
+    "source": "Gizmodo",
+    "published_at": "2026-12-08T00:52:33+00:00",
+    "category": "기타",
+    "first_seen_at": "2026-12-08T16:20:00.679287+00:00",
+    "title_ko": "Delta Air Lines, AI 감시 가격책정 의혹으로 고소"
   },
   {
     "id": "75980366ec35ee55",
@@ -210,6 +800,16 @@
     "title_ko": "Nvidia도 아니고, Broadcom도 아닙니다. 월스트리트가 2027년을 위해 과소평가하고 있는 인공지능 칩 주식은?"
   },
   {
+    "id": "717c2b4c132f1f57",
+    "title": "House modernization report touts AI adoption",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNG5fRUxicDY3UXNLOFdjTDNCeTdESU15V3VqVGwxTzkxN0tHN2I4TXpJWDFPLXFLSVlWOTNVQXlGb3dJblNRNTZfMXNnQ1FDVmVjbEd0a0tPV29pYVhpSF9lUkVCY1VMRG9mQksxaUEyTVJVWmZvbDRKVEtXMHkxYmQxQjMyV0N1aVVWemxJalNxRGlieTdmWHJoZWZ2WlRsNGFYYjI4c3psNGcy?oc=5",
+    "source": "Nextgov/FCW",
+    "published_at": "2026-12-07T22:20:00+00:00",
+    "category": "기타",
+    "first_seen_at": "2026-12-08T16:20:00.679287+00:00",
+    "title_ko": "하원 현대화 보고서, AI 도입 강조"
+  },
+  {
     "id": "2a663a5ec2e3fb88",
     "title": "Microsoft's AI ambitions have it lagging OpenAI and Anthropic 'deliberately,' Mustafa Suleyman says",
     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZV9aN2oxUWVlb0V5cFhnX1FDMDF3eU9lcDU5LVAweXNnOG5tMjRQOXdDQjBXLURfam9hNlR0V0RQaXBoMjRjT3pQT19JRWtJbVZrZXRBWUNUcV9SNXNINnJHal9sLU1pU3ZmLUlXTHUzYTlTa0U5U1NONnJheEtUZS1iSzZrSnNEYzJZS0ItUEVkeGk2VzhvYjN4SHZrNmZM?oc=5",
@@ -270,6 +870,16 @@
     "title_ko": "캘리포니아 AG 및 주 상원의원, AI 규제장치 강화 및 '속도 제한' 입법 추진"
   },
   {
+    "id": "b685e4d39b7b2e6d",
+    "title": "Google Employees Protest Decision to Tie Search to AI for Schools",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNb3N0WHV1NTBYU2poVnMzOGlOdlE3VUZqc1VCR2Y2S1dIeEZQOUNTbFRXeV9nZ3A5ekJqZGp0UVRMNDgtd1ZYa1REUFlQaVdCaWNOcDJoOWVkVUtKbkRZQnpfZGJIZnBHdmJlV0ExZTYtcllldVE5RE5kakRLLW5yLVFzYk9lQW9uTVdITUwzdENBNXZud0RKRW04Y2VGSEdpdGxFTllGVQ?oc=5",
+    "source": "GovTech",
+    "published_at": "2026-12-07T21:33:54+00:00",
+    "category": "기타",
+    "first_seen_at": "2026-12-08T16:20:00.679287+00:00",
+    "title_ko": "Google 직원들, 학교용 검색을 AI와 연계하는 결정에 항의"
+  },
+  {
     "id": "9b4ea3bd6d90950a",
     "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
     "link": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
@@ -278,6 +888,16 @@
     "category": "정책·규제",
     "first_seen_at": "2026-12-08T04:03:22.912127+00:00",
     "title_ko": "Nvidia, 베이징 규제당국과의 비공개 거래로 중국 AI 연구소 성장 지원"
+  },
+  {
+    "id": "7675432b68ae9c8b",
+    "title": "Colorado adopts automated decision-making and AI chatbot rules",
+    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxONlZKV0phMXp2cjRwcVRkWkRObEFZTklmSi1reHJoWkVxOGlyVXkwemNZM3RBVFUxLWVqNENfcHRYd0o5RkxnSmJmdVFyaWZRSzlocmJYOUtXd1FUTGpMbFowaG53SlowelkxcHZjRVVvdzBIZm5DTmd0M1JFNEt5Z01oOA?oc=5",
+    "source": "JD Supra",
+    "published_at": "2026-12-07T20:48:50+00:00",
+    "category": "기타",
+    "first_seen_at": "2026-12-08T16:20:00.679287+00:00",
+    "title_ko": "콜로라도, 자동화된 의사결정 및 AI 챗봇 규칙 채택"
   },
   {
     "id": "8ec083a20d0919bd",
