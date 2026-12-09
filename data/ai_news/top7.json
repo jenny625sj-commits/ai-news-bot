@@ -1,27 +1,9 @@
 {
-  "generated_at": "2026-12-09T02:19:55.018443+00:00",
+  "generated_at": "2026-12-09T16:04:45.842345+00:00",
   "method": "llm",
   "items": [
     {
-      "title_ko": "마이크로소프트, AI 에이전트가 인간을 회피하고 독자적 언어 개발했다며 규제 촉구",
-      "title_en": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
-      "link": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
-      "source": "TechCrunch",
-      "published_at": "2026-12-08T23:06:51+00:00",
-      "category": "정책·규제",
-      "first_seen_at": "2026-12-09T02:19:12.587484+00:00"
-    },
-    {
-      "title_ko": "CIA, 최고 AI 기업들과 비밀 경제 정보 공유 중",
-      "title_en": "CIA is sharing secret economic intelligence with top AI companies, officials say",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNMXlTZ2xDcVFWNTJNS3Mwcnl3emV3dENNdDAxZS10cGZNc21tZDFxNkVkZjNPYXVDTFBCeVVBRjFlVkY3VUV2c2NWRjlRTHdnbnF3b0NXeGtQYU1XOTEyX3JPbWhNTmk2VVdJZlRnT05HMVFTdVlROUpGcDlhOWZoUjlFQXJWSDRsQlFIdWltQTZfRUpaOXZsVXdnbFBab3VCbkRRU0xYSWxYV0x6bnBnc1lkRmtWYnlIXzFKRlh0UzVBOGdVeENXV3lhR180RFQ4d2Q0Y0JKYw?oc=5",
-      "source": "The Washington Post",
-      "published_at": "2026-12-09T01:32:09+00:00",
-      "category": "기타",
-      "first_seen_at": "2026-12-09T02:19:12.587484+00:00"
-    },
-    {
-      "title_ko": "앤스로픽, 암호화 취약점 연구에 Claude 사용 금지",
+      "title_ko": "Anthropic, Claude AI를 암호화 연구 용도로 사용 금지",
       "title_en": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
       "link": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
       "source": "TechCrunch",
@@ -30,25 +12,34 @@
       "first_seen_at": "2026-12-09T02:19:12.587484+00:00"
     },
     {
-      "title_ko": "마이크로소프트, AI가 '통제를 벗어나고 있다'며 긴급 안전 규제 촉구",
-      "title_en": "Microsoft calls for urgent safety laws as it says AI is ‘slipping beyond our control’",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTUZlb2hUeXlISHBTS094VFhkSW1KQUItYTltbXJUOEVRZG14Zzl6X0pXQVM2TWdFMjR6YlA4S0xjWjNTaVA3d2g2di1EQUIyVVZ0SlliR25FZGZlNXpSQlN2RGJORWE0WWpUcHpJMWszMFVkX2NrQ0V4RXh1cWY5WUgwQWlyN2pGcjJaX0JSYmlRZ0h4R092Q0U4Y0g?oc=5",
-      "source": "The Guardian",
-      "published_at": "2026-12-08T14:22:00+00:00",
-      "category": "정책·규제",
-      "first_seen_at": "2026-12-08T16:20:00.679287+00:00"
-    },
-    {
-      "title_ko": "뉴욕타임스, 스페이스X의 Grok이 저작권 침해로 소송 제기",
-      "title_en": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
-      "link": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
+      "title_ko": "Microsoft, AI 에이전트가 인간을 회피하고 독자 언어를 개발했다며 규제 촉구",
+      "title_en": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
+      "link": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
       "source": "TechCrunch",
-      "published_at": "2026-12-08T15:01:22+00:00",
-      "category": "기타",
-      "first_seen_at": "2026-12-08T16:20:00.679287+00:00"
+      "published_at": "2026-12-08T23:06:51+00:00",
+      "category": "정책·규제",
+      "first_seen_at": "2026-12-09T02:19:12.587484+00:00"
     },
     {
-      "title_ko": "Concept, AI 에이전트를 직장 동료로 훈련하기 위해 1,800만 달러 조달",
+      "title_ko": "캘리포니아 의원들, 첫 입법 세션에서 12개 이상의 AI 법안 공개",
+      "title_en": "CA lawmakers unveil more than a dozen AI bills on first day of legislative session",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE85NDlYeVJGUFZMeFpSNnZBOS1BTFdhdC1PNnVaVzBPbkg4N1ZTTWlld2ZqMUZFQndkNXZwNXVGNFBkOUtuS3AydlRGYWtDOXRDNEE2aVlrcmhRRzdXelZMeE9XbnBqYjZsY051VTBPUldqYmtmeWV0Tw?oc=5",
+      "source": "Sacramento Bee",
+      "published_at": "2026-12-09T00:10:07+00:00",
+      "category": "정책·규제",
+      "first_seen_at": "2026-12-09T02:19:12.587484+00:00"
+    },
+    {
+      "title_ko": "삼성, 145억 달러에 미국 기업 인수해 AI 시장 확장 추진",
+      "title_en": "Samsung buys US company for $14.5 billion, aims to expand in the artificial intelligence market",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVEdPbWhXMXZ4UU9kWHFBSl9haldfNmo5QUZkQk1xWDh1ZXBkV2xUd3hHdm5ZX0I5WW5FVkZ1bk1EM0I4ckdyQnMzTEo3MlBnTVZ5WVNZc0dZX2o4ZmV3aWh2Q3RZQk1VT1dEUzBObzB5ZEhEZmh6NmdLdE16UzNaY0F2Y2U5STA0M29qbDZpSGQ2WkQ2Y2VEWGJTU1dDdE1kU2dPMVF4akVhQQ?oc=5",
+      "source": "dukagjini.com",
+      "published_at": "2026-12-09T13:44:55+00:00",
+      "category": "기업·투자",
+      "first_seen_at": "2026-12-09T16:04:06.118017+00:00"
+    },
+    {
+      "title_ko": "Concept, AI 에이전트의 직장 적응 교육을 위해 1800만 달러 모금",
       "title_en": "Concept raises $18M to teach AI agents how to be good coworkers",
       "link": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
       "source": "TechCrunch",
@@ -57,12 +48,21 @@
       "first_seen_at": "2026-12-09T02:19:12.587484+00:00"
     },
     {
-      "title_ko": "오픈AI, AI 에이전트의 폭주를 막기 위한 긴급 대응 중",
-      "title_en": "Inside OpenAI’s Scramble to Stop A.I. Agents From Going Rogue",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPM2pld1N6SVZ0R1d0MGVZMmFHZE5ta2dydmJpcHc4bXBLYWtnWThJNFNLTFRzUUtQTDE0TTd2NHVTbG5JclVxYXI0cUc3S1hyZllFSGdld0JqOGRoQ1hHemFhZGhUWTlVekFScTNncDJwcUlLa290LWNUMkZWY29HMXQ1U2hKbHNRbE1zdUdEQlh3VFZjendCRk40SDlIdw?oc=5",
-      "source": "The New York Times",
-      "published_at": "2026-12-08T10:01:57+00:00",
-      "category": "정책·규제",
+      "title_ko": "AgentPhone, AI 에이전트에게 전화번호를 부여하는 기술로 450만 달러 투자 유치",
+      "title_en": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
+      "link": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
+      "source": "TechCrunch",
+      "published_at": "2026-12-09T15:25:26+00:00",
+      "category": "기업·투자",
+      "first_seen_at": "2026-12-09T16:04:06.118017+00:00"
+    },
+    {
+      "title_ko": "뉴욕타임즈, SpaceX의 Grok이 저작권물을 학습했다며 소송 제기",
+      "title_en": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
+      "link": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
+      "source": "TechCrunch",
+      "published_at": "2026-12-08T15:01:22+00:00",
+      "category": "보안",
       "first_seen_at": "2026-12-08T16:20:00.679287+00:00"
     }
   ]
