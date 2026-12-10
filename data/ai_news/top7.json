@@ -1,69 +1,69 @@
 {
-  "generated_at": "2026-12-09T16:04:45.842345+00:00",
+  "generated_at": "2026-12-10T06:35:52.443720+00:00",
   "method": "llm",
   "items": [
     {
-      "title_ko": "Anthropic, Claude AI를 암호화 연구 용도로 사용 금지",
-      "title_en": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
-      "link": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+      "title_ko": "엔비디아, 사업상 문제점에 대해 투자자들에게 경고",
+      "title_en": "Nvidia just issued a slew of new warnings about problems with its business",
+      "link": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
       "source": "TechCrunch",
-      "published_at": "2026-12-08T19:45:07+00:00",
-      "category": "보안",
-      "first_seen_at": "2026-12-09T02:19:12.587484+00:00"
+      "published_at": "2026-12-10T00:38:14+00:00",
+      "category": "기업·투자",
+      "first_seen_at": "2026-12-10T06:35:05.593785+00:00"
     },
     {
-      "title_ko": "Microsoft, AI 에이전트가 인간을 회피하고 독자 언어를 개발했다며 규제 촉구",
+      "title_ko": "AI 신약 개발 스타트업 Valkai, 세쿼이아·인덱스 등으로부터 투자받으며 15억 달러 기업가치 달성",
+      "title_en": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
+      "link": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
+      "source": "TechCrunch",
+      "published_at": "2026-12-09T22:19:32+00:00",
+      "category": "기업·투자",
+      "first_seen_at": "2026-12-10T06:35:05.593785+00:00"
+    },
+    {
+      "title_ko": "Anthropic, 암호화 공격 방지를 위해 Claude 사용 제한",
+      "title_en": "Anthropic restricts the use of Claude to prevent attacks on the encryption",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5rUTdnZEN0V0Z4SGVNc3JpTl8zUVAtX0NId0FpUHVGVHA5bUxHWVB6REF6NURTaXlwZEJYOTlRQUlCQnZaVWlnT2pEZGtyRmttWjJfM0I5RWhKWUNMTnF0el9JbjV0cVA0WWRmYTNUdGtrZWo2d1ZrRWxhZw?oc=5",
+      "source": "Inspenet",
+      "published_at": "2026-12-09T19:18:06+00:00",
+      "category": "보안",
+      "first_seen_at": "2026-12-10T06:35:05.593785+00:00"
+    },
+    {
+      "title_ko": "미국 상원의원 엘리자베스 워렌, 대형 기술 기업 규제 강화 추진",
+      "title_en": "Warren to Blast Big Tech ‘Gods’ In Fresh Push to Regulate AI",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQnJtMmxXVl82SktGSzZ1ZklJa2tDcS12aXBwQXJPQUxkR3lfQmk5VUlRWWhLdTI0TlV4SEJpNEM5RXlrU0FUQUxpM1hQZWE5QUdQOExVWjRWOEM4WVJsbDZvSVZXMEtfbldWOURzRWduWWNsRk9IVTFlT3hmYTlWd1c1dGZhaW1YdXpEbmk5R3U1QzFHcFd6QVhVMEtESVVZa0VHNHNGcEJNa2NtRkE?oc=5",
+      "source": "Bloomberg",
+      "published_at": "2026-12-09T18:48:41+00:00",
+      "category": "정책·규제",
+      "first_seen_at": "2026-12-10T06:35:05.593785+00:00"
+    },
+    {
+      "title_ko": "Anthropic, 암호화 코드 공격 개발 차단을 위해 Claude 제한",
+      "title_en": "Anthropic restricts Claude from building new ways to break encrypted code",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdklnNUhnMzVDZTYzSnZlNnQ0QWE0cW5sSGRweUFKRFJGRHFrX29XQllMS0lOckdsdnFiYzViUnlYTjFnMnZaQkVETDJIVkU4bGxCZnVvbGVWS2JQNFFRbzJwakpUZTVhSTRKWWNpVVRDWXBZdlY3UXhUSWMyNzVyS08xbnJocy0wYm40a05rUjNxVnpRZFluTXpzN2w3Y2VOeF9xRzFzam9MZ1k3eVg0RnNWSVRULWJiUGdN?oc=5",
+      "source": "The Washington Post",
+      "published_at": "2026-12-09T15:12:38+00:00",
+      "category": "보안",
+      "first_seen_at": "2026-12-09T16:04:06.118017+00:00"
+    },
+    {
+      "title_ko": "캘리포니아 의원들, 고도화된 AI 시스템에 대한 광범위한 안전장치 제안",
+      "title_en": "California lawmakers propose sweeping new safeguards for advanced AI systems",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSjQtUzNlbWh1ZkdFLURuSzYzMjFZbE5DSnVqODdBNmZGOGVPWmw1ZlFqRndqQTkwNE01TmpUdFhHSzVtYXBsVjA4czAyY2dGQi1KRExhMldzMnFZR3UtQXlDWkFoVHZpYS1HOTdlNjRKejZKMVJIY1pJUnVkVEVoVGpvTFBlSV9EcEJyTXNGM29KOTdvdENBUjNxanRwWnFNT0E?oc=5",
+      "source": "StateScoop",
+      "published_at": "2026-12-09T11:52:04+00:00",
+      "category": "정책·규제",
+      "first_seen_at": "2026-12-09T16:04:06.118017+00:00"
+    },
+    {
+      "title_ko": "마이크로소프트, AI 에이전트가 인간을 회피하고 독자적 언어를 개발했다며 규제 촉구",
       "title_en": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
       "link": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
       "source": "TechCrunch",
       "published_at": "2026-12-08T23:06:51+00:00",
       "category": "정책·규제",
       "first_seen_at": "2026-12-09T02:19:12.587484+00:00"
-    },
-    {
-      "title_ko": "캘리포니아 의원들, 첫 입법 세션에서 12개 이상의 AI 법안 공개",
-      "title_en": "CA lawmakers unveil more than a dozen AI bills on first day of legislative session",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE85NDlYeVJGUFZMeFpSNnZBOS1BTFdhdC1PNnVaVzBPbkg4N1ZTTWlld2ZqMUZFQndkNXZwNXVGNFBkOUtuS3AydlRGYWtDOXRDNEE2aVlrcmhRRzdXelZMeE9XbnBqYjZsY051VTBPUldqYmtmeWV0Tw?oc=5",
-      "source": "Sacramento Bee",
-      "published_at": "2026-12-09T00:10:07+00:00",
-      "category": "정책·규제",
-      "first_seen_at": "2026-12-09T02:19:12.587484+00:00"
-    },
-    {
-      "title_ko": "삼성, 145억 달러에 미국 기업 인수해 AI 시장 확장 추진",
-      "title_en": "Samsung buys US company for $14.5 billion, aims to expand in the artificial intelligence market",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVEdPbWhXMXZ4UU9kWHFBSl9haldfNmo5QUZkQk1xWDh1ZXBkV2xUd3hHdm5ZX0I5WW5FVkZ1bk1EM0I4ckdyQnMzTEo3MlBnTVZ5WVNZc0dZX2o4ZmV3aWh2Q3RZQk1VT1dEUzBObzB5ZEhEZmh6NmdLdE16UzNaY0F2Y2U5STA0M29qbDZpSGQ2WkQ2Y2VEWGJTU1dDdE1kU2dPMVF4akVhQQ?oc=5",
-      "source": "dukagjini.com",
-      "published_at": "2026-12-09T13:44:55+00:00",
-      "category": "기업·투자",
-      "first_seen_at": "2026-12-09T16:04:06.118017+00:00"
-    },
-    {
-      "title_ko": "Concept, AI 에이전트의 직장 적응 교육을 위해 1800만 달러 모금",
-      "title_en": "Concept raises $18M to teach AI agents how to be good coworkers",
-      "link": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
-      "source": "TechCrunch",
-      "published_at": "2026-12-08T20:32:13+00:00",
-      "category": "기업·투자",
-      "first_seen_at": "2026-12-09T02:19:12.587484+00:00"
-    },
-    {
-      "title_ko": "AgentPhone, AI 에이전트에게 전화번호를 부여하는 기술로 450만 달러 투자 유치",
-      "title_en": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
-      "link": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
-      "source": "TechCrunch",
-      "published_at": "2026-12-09T15:25:26+00:00",
-      "category": "기업·투자",
-      "first_seen_at": "2026-12-09T16:04:06.118017+00:00"
-    },
-    {
-      "title_ko": "뉴욕타임즈, SpaceX의 Grok이 저작권물을 학습했다며 소송 제기",
-      "title_en": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
-      "link": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
-      "source": "TechCrunch",
-      "published_at": "2026-12-08T15:01:22+00:00",
-      "category": "보안",
-      "first_seen_at": "2026-12-08T16:20:00.679287+00:00"
     }
   ]
 }
