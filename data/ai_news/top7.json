@@ -1,27 +1,9 @@
 {
-  "generated_at": "2026-12-10T23:49:35.586477+00:00",
+  "generated_at": "2026-12-11T14:05:52.926724+00:00",
   "method": "llm",
   "items": [
     {
-      "title_ko": "엔비디아, 젠슨 황 스캔들로 인한 재무 악영향 가능성 투자자에 경고",
-      "title_en": "Nvidia Warns Investors of Potential Financial Fallout From Jensen Huang Scandal",
-      "link": "https://www.wired.com/story/nvidia-warns-of-coming-financial-hits-for-jensen-huang-scandal/",
-      "source": "Wired",
-      "published_at": "2026-12-09T22:45:59+00:00",
-      "category": "기업·투자",
-      "first_seen_at": "2026-12-10T06:35:05.593785+00:00"
-    },
-    {
-      "title_ko": "앤스로픽 CEO, 토렌트 음악 무단 사용 AI 학습에 승인 주장으로 1억 700만 달러 소송 제기",
-      "title_en": "$107 million lawsuit claims Anthropic CEO Dario Amodei admitted to authorizing torrented music for use training AI — over 700 works identified as torrented, with a further 20,000 allegedly illegally used for AI training",
-      "link": "https://news.google.com/rss/articles/CBMirANBVV95cUxOSEw5T1FTb0F2U2hlSUFaSzJVcFVIV0laemRqcDg0RE5UVWJ0MEd2MjBIQURoOGx2THl4cVgxUGJ4R25EY2c0c0NZczJiRmV5TFdwckd3NnpvSWVEUmNZekE2d0lSZmFMT0FKdDQwVGZsTGZVVm5ZR1ZhVE1iY1pST3dlSGF1NS1OUXo2WmNxeHF2LWFzVURhRy1xVklocVpvUlFvQU5FN1JfbEc4b1VwZUNNMlJFNXJFM2JSOGNEc3E0ZzlQbThlZ2Nhazl6bnloTV8xaHVXbDFoWXphTHVTMldYUFlNb01HSFNrdEVRbGlGUUpaeXp0Y0JlX1B2YWhpbGZwVXAxbkFCdUJFVjNPS2xweTJKVGpPTXV0ZG1UVmw2aTJDV1pWemJicDNfWm4zbVpFMmJtSE5Qam14Skl6cjkwZTBsNnl1VVhnbTRiTEM3VnN4Y2c5Zk0zcThuY0xDM1dtMDZwaXFFOEtUaXVtMXJJQkI1dWxrVVRZME5QRlVkQ25mZ1pheDBVSzFDWFZZY2pRenBUSFA5UXZscC1oZmZPOWJlcGFpV2xwbw?oc=5",
-      "source": "Tom's Hardware",
-      "published_at": "2026-12-10T14:20:44+00:00",
-      "category": "기업·투자",
-      "first_seen_at": "2026-12-10T23:48:41.095896+00:00"
-    },
-    {
-      "title_ko": "앤스로픽 CEO 다리오 아모데이, 2026년 타임 올해의 인물 선정",
+      "title_ko": "앤스로픽 CEO 다리오 아모데이, TIME 2026년 올해의 인물로 선정",
       "title_en": "Anthropic’s Amodei named Time’s Person of the Year for 2026 amid AI uncertainty",
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOaDJqaDVRcGtUWEZycUc3SkQ3LWdWMExpTlNDVXBVaFltSWlBTGJlRDlDbk8tMFBPTU15NVdQZ1JydXZ3U3p2dzR5dzZsaDllb0taWUR5YVZvVExnQTRQUHBwck1fV3cyQzFQM2F2SFdKZE5lcUo3aXVHd2Vsd3FDTFRlSkFiS3hnNlg3cGRJSVVvcUIxbTBxNW5aby1WYTNtaXpma2VUMXk4MEk1c21qdTZlb3RhZnBnckE?oc=5",
       "source": "Baltimore Sun",
@@ -30,7 +12,7 @@
       "first_seen_at": "2026-12-10T23:48:41.095896+00:00"
     },
     {
-      "title_ko": "버지니아 주지사, 컴퓨팅 성능 제한 등 광범위한 AI 규제안 발표",
+      "title_ko": "버지니아 주지사, 컴퓨팅 파워 제한 등 광범위한 AI 규제안 제시",
       "title_en": "Virginia governor proposes sweeping AI regulations, including limits on computing power",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbDloT2RPMTFJUXFrT1U4OG1Wdlktb0JYOTltS29BSUl0UTUzZlRhaE5ka3Zob3Fkc1JQNWs2UUZMZjZQZUV4Slo5NmE4OFJoLTZ6cy1xN2RNU0xoLS1vTENBd2lGTmhQZ1V2ZkVuX1ZFYnA2Y1N0cm1JaEtjUFI3ZmFHbjdpWHNfbnQ4bmNQMnlTTkg1Z3hVN3JKX3RxOTV3b2xqY1kxalJQYm5KOUhF?oc=5",
       "source": "StateScoop",
@@ -39,30 +21,48 @@
       "first_seen_at": "2026-12-10T23:48:41.095896+00:00"
     },
     {
-      "title_ko": "AI 공격, 최소 17개 주의 실업급여 시스템 타격···7개 주 신청 포털 오프라인 전환",
-      "title_en": "AI attacks hit at least 17 states' unemployment systems and 7 take portals offline, AP source says",
-      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOanNuTWpMM2RLUE1hUGpxSFZvU0MyYnFvY082UE5zS3lBcVRjQ0V2QUdLTFI5YUFRSVdFX1A0VmdNc2hISjBYVERFWm04dXBZdG5XYzUwQWdvU080WERrTGloeUZONWNScl85MUVPd0thbFhZdnE5ZmFhWTBNQ3k5RzBaRTJNNGNsZ0ZBeWNCTkhJMlFGcmk0dmpaVFNfWUU3YVcxTXN3R3BJX1RaT2lDenJBMWRzcW9PQ0NQalNoV182Y2FGRkhMSzdWWlVqeGR4Nl9YdUpaVjVEby1jeHFB?oc=5",
-      "source": "ABC7 Bay Area",
-      "published_at": "2026-12-10T05:01:04+00:00",
-      "category": "보안",
-      "first_seen_at": "2026-12-10T06:35:05.593785+00:00"
-    },
-    {
-      "title_ko": "AI 신약 개발 스타트업 발카이, 세쿼이아·인덱스·a16z 투자로 15억 달러 기업가치 평가",
-      "title_en": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
-      "link": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
-      "source": "TechCrunch",
-      "published_at": "2026-12-09T22:19:32+00:00",
+      "title_ko": "젠슨 황 엔비디아 CEO, 칩 밀수 대응을 위해 AI 클라우드 시스템 소유권 유지 방침 발표",
+      "title_en": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+      "link": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+      "source": "The Verge",
+      "published_at": "2026-12-10T21:28:16+00:00",
       "category": "기업·투자",
-      "first_seen_at": "2026-12-10T06:35:05.593785+00:00"
+      "first_seen_at": "2026-12-10T23:48:41.095896+00:00"
     },
     {
-      "title_ko": "중국 AI 모델, 미국 경쟁사에 성능 추월···비용 격차도 해소",
+      "title_ko": "1억 700만 달러 소송, 앤스로픽 CEO가 토렌트 음악을 AI 학습용으로 허가했다고 주장",
+      "title_en": "$107 million lawsuit claims Anthropic CEO Dario Amodei admitted to authorizing torrented music for use training AI — over 700 works identified as torrented, with a further 20,000 allegedly illegally used for AI training",
+      "link": "https://news.google.com/rss/articles/CBMirANBVV95cUxOSEw5T1FTb0F2U2hlSUFaSzJVcFVIV0laemRqcDg0RE5UVWJ0MEd2MjBIQURoOGx2THl4cVgxUGJ4R25EY2c0c0NZczJiRmV5TFdwckd3NnpvSWVEUmNZekE2d0lSZmFMT0FKdDQwVGZsTGZVVm5ZR1ZhVE1iY1pST3dlSGF1NS1OUXo2WmNxeHF2LWFzVURhRy1xVklocVpvUlFvQU5FN1JfbEc4b1VwZUNNMlJFNXJFM2JSOGNEc3E0ZzlQbThlZ2Nhazl6bnloTV8xaHVXbDFoWXphTHVTMldYUFlNb01HSFNrdEVRbGlGUUpaeXp0Y0JlX1B2YWhpbGZwVXAxbkFCdUJFVjNPS2xweTJKVGpPTXV0ZG1UVmw2aTJDV1pWemJicDNfWm4zbVpFMmJtSE5Qam14Skl6cjkwZTBsNnl1VVhnbTRiTEM3VnN4Y2c5Zk0zcThuY0xDM1dtMDZwaXFFOEtUaXVtMXJJQkI1dWxrVVRZME5QRlVkQ25mZ1pheDBVSzFDWFZZY2pRenBUSFA5UXZscC1oZmZPOWJlcGFpV2xwbw?oc=5",
+      "source": "Tom's Hardware",
+      "published_at": "2026-12-10T14:20:44+00:00",
+      "category": "보안",
+      "first_seen_at": "2026-12-10T23:48:41.095896+00:00"
+    },
+    {
+      "title_ko": "중국 AI 모델이 뒤처지면서 미국 경쟁사들이 성능과 비용 격차에서 우위 점유",
       "title_en": "Chinese AI models lose ground as U.S. rivals dominate on performance, overcome cost gap",
       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBDYU5xV3NBM3R3Y3R4TFB3MnhVMWE3cjNBU1BXSHFQamcycVFzTnJtdk1fdUFwV2xOMUg1V0t5SzN0amtSMnAzS0k3SjYtOGZCLUFRcENWWlBfZ0g0R1QzYS1RRWk3SVVmMzZB0gFwQVVfeXFMTkJhb2xZLVllUEdDM2ZEeG9ITmd3clRDUlJrc3M5dGI5NDZRdGl1c0pCd2ZOdkpNUVVZRWZzTXQ2eXFUUkhsZ25MU2phd3hxY3VIVS1BUlk2c1FwZ3o0WkI5WjlNRGQwaEVRQk1iOVBSdw?oc=5",
       "source": "CNBC",
       "published_at": "2026-12-10T07:24:51+00:00",
-      "category": "기타",
+      "category": "기업·투자",
+      "first_seen_at": "2026-12-10T23:48:41.095896+00:00"
+    },
+    {
+      "title_ko": "엔비디아의 긴축정책으로 Nscale의 앤스로픽 데이터센터 프로젝트 중단",
+      "title_en": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
+      "link": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+      "source": "TechCrunch",
+      "published_at": "2026-12-10T14:58:02+00:00",
+      "category": "기업·투자",
+      "first_seen_at": "2026-12-10T23:48:41.095896+00:00"
+    },
+    {
+      "title_ko": "미국 상원 민주당, AI 관련 합동 특별위원회 신설 제안",
+      "title_en": "Senate Democrats propose creating a joint select committee on AI",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcVBySl9vcnZFd21vbmlTU1lHaW1YYUxnNnhZcDE0ZHdpa0trU0l4OXRSaGxvOVBIc2VlVWwyT19UbVliVDRicXFBYU9nd2htNEpLV3RzUzJsQi1QMG1Lc0J2T21KNUFreUlfVFN2U3FFQjg2ZnR1S0E4anhNb28yRllPcWE3REtRY2RTS3E3WnRfQTZQQ1BlcHdMa3ZOaTJuZUI1MUJiWQ?oc=5",
+      "source": "The Washington Post",
+      "published_at": "2026-12-10T17:52:52+00:00",
+      "category": "정책·규제",
       "first_seen_at": "2026-12-10T23:48:41.095896+00:00"
     }
   ]
