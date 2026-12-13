@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-12T23:47:21.271848+00:00",
+  "generated_at": "2026-12-13T12:13:49.933656+00:00",
   "method": "llm",
   "items": [
     {
-      "title_ko": "오픈AI, 제품 수익 목표를 42% 하회하며 주요 수익 둔화 보고",
+      "title_ko": "OpenAI 매출 목표 42% 미달, 성장세 둔화 보도",
       "title_en": "OpenAI Misses Product Revenue Goal by 42%, Report Says",
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQb2VBUjFVaV8yWVpsd3hUdm5rOFpCaUxKSUllcFhWRmZaMEgtaGZjREdHdUFfS2g4YmtJNGdPeWQtZ1lLbFhsZnh6ZGxpVGZib2VDVEVCc2hMb3h1cWFHdC1vM2o4ZW10cDBBTjQzX2F2RXRiOG5WUjBCenp5bFJHeFZGOXJwZzNhemxUV203S1EycENWX05femlJM3RjOW1nUXc?oc=5",
       "source": "Bloomberg",
@@ -12,7 +12,7 @@
       "first_seen_at": "2026-12-12T23:46:48.109845+00:00"
     },
     {
-      "title_ko": "앤스로픽, 나스닥 100 편입 확정",
+      "title_ko": "Anthropic, 나스닥 100 편입 확정",
       "title_en": "Anthropic to join ​tech heavyweights in Nasdaq 100 on December 21",
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNd05pdGF0ajNBM1RackVyYnR1cHFGSDZTaGRfdlBqWjQ1NGtVSWlYWlcwanpHY2xVYm1IRTVuNnFXb2EwbGlPdmtWeEVMbkp6SFF4UXE5QVd2NV9BSXBWSnl6b3pyOTZCMEJjOGRhUFdpREZtSW16bWt5WlV1a2NRODRyWTBmaGRVc05IRmcxYkpqTmFBUzRkbHpGRkRTT2JIU1NaT3RteFNqUHBEUlBNbGY4UGhkbDVLX3V6NV9R?oc=5",
       "source": "Reuters",
@@ -21,25 +21,7 @@
       "first_seen_at": "2026-12-12T07:26:19.605677+00:00"
     },
     {
-      "title_ko": "앤스로픽, AI 위험도 평가를 상향 조정",
-      "title_en": "Anthropic upgrades catastrophic AI risk assessment",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQeUVLRzZ6U2I5U2ladWNZQWJFajc2WUVlQVRHOG95VkQ5ZTZrNXp6enBrRjV0RnlYYTl3YzgwT0hJcmg0ZV9ZbFlqbDNmcnZEcXQtN0hMblhhVFN5cGtXSkZRODNsZzlvaVlfdVVueWNkX0IwSEtDaHlNWTM1dXlIUWpsME1lT3N1YkJKa0RNbnRCcktRV19mbXZn?oc=5",
-      "source": "Daily Sabah",
-      "published_at": "2026-12-11T08:38:00+00:00",
-      "category": "연구·기술",
-      "first_seen_at": "2026-12-11T14:05:23.748252+00:00"
-    },
-    {
-      "title_ko": "캘리포니아 주지사, 고급 AI 규제를 위한 행정명령 발표",
-      "title_en": "California governor issues executive order to regulate advanced artificial intelligence",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNd0dkU3Z4RnlfT3l4amo1R1llNi1zdl9veVYyM2RvUUdGMnE0RlhlNjVyTUVGdGdOZTA2WGhqTHQtb0hVZFFabWVkV3NSbzhWdGkyMGhMMnFPcDY0VlZwX3REWng0U243cU1ZeW1ydGRxZjVvQWEwa2szUDJQelZRakk5VEpQT0U0ME9PXzZDU0t6MEQ0TnhFU1JnWW1CWkV0SEgwZTJXdG51VDIyQmUxbTU5UzlrN3Bn?oc=5",
-      "source": "SC Media",
-      "published_at": "2026-12-11T22:59:32+00:00",
-      "category": "정책·규제",
-      "first_seen_at": "2026-12-12T07:26:19.605677+00:00"
-    },
-    {
-      "title_ko": "오픈AI, GPT-6.3 Astra로 비디오·오디오 네이티브 지원 시작",
+      "title_ko": "OpenAI의 GPT-6.3 Astra, 비디오·오디오 네이티브 지원 시작",
       "title_en": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
       "source": "The Verge",
@@ -48,22 +30,40 @@
       "first_seen_at": "2026-12-12T07:26:19.605677+00:00"
     },
     {
-      "title_ko": "과학자들, 앤스로픽·오픈AI의 AI 코드 브레이킹 방지 정책이 장기적으로 더 위험하다고 지적",
-      "title_en": "Scientists call out Anthropic, OpenAI, saying preventing AI from code breaking is riskier in the long term",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNaUxhZmR3bzZXa0F3MXlOZUFVekdxbUZNa1BpdUlyUG1mS24tUm5BeFRKejJ5WHBrU2ZMYXdhSC04S0RBcHVjVFpJMWZlVVdsSGN6ek9yZ19rYmZTbWJLcm91cU5QR1MtYUoyeVRkTFp1bVFCLXpubmNTYm1EZGhoT2x0dFJtMHFPdER1U3hSbkFLMTZvWExzRGo3U3oxT2JDRTQ2anpyb29zSkNZZ09MMGYtTzNrTjJSYktVSnQtZ0pzRjk2cnMxVkZRcG5RVUpOSEVfSDRDRFJDbFMyWGxuZw?oc=5",
-      "source": "Scientific American",
-      "published_at": "2026-12-11T17:30:00+00:00",
+      "title_ko": "캘리포니아 주지사, 고급 AI 규제 행정명령 발표",
+      "title_en": "California governor issues executive order to regulate advanced artificial intelligence",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNd0dkU3Z4RnlfT3l4amo1R1llNi1zdl9veVYyM2RvUUdGMnE0RlhlNjVyTUVGdGdOZTA2WGhqTHQtb0hVZFFabWVkV3NSbzhWdGkyMGhMMnFPcDY0VlZwX3REWng0U243cU1ZeW1ydGRxZjVvQWEwa2szUDJQelZRakk5VEpQT0U0ME9PXzZDU0t6MEQ0TnhFU1JnWW1CWkV0SEgwZTJXdG51VDIyQmUxbTU5UzlrN3Bn?oc=5",
+      "source": "SC Media",
+      "published_at": "2026-12-11T22:59:32+00:00",
+      "category": "정책·규제",
+      "first_seen_at": "2026-12-12T07:26:19.605677+00:00"
+    },
+    {
+      "title_ko": "Anthropic, AI 연구 자동화 위험 평가 어려워진다고 경고",
+      "title_en": "Anthropic warns that AI research automation risks are becoming harder to assess",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaGdWbXFoNjJNQ2pnak1EOXFpaFNwdDliMFJRcUxTUmIxaUlhNlhiZlBSQjZEZlFKa2JNZ1JDbFR0WTBQeEZfSGdQU0xFMXJQejEzcHJ2T3lZbUJKbjAwdHJCd3dkZGNYU09ac3RRUW9BLUIwbzJsWGVpMEVncUtOSFkwV0l3SFV2c0FOc2hBYlhVdDR3YkM4TW50QUlxcVRLalY3QmlkN1hNNWU1Q3lQRTRYUXJfR0c1SHhObXN5NNIBxAFBVV95cUxQVmdONnRTdTU4T081dllDenhIRDkybXVlTTVXNWhTYVlPRGd5UWlKSUZxRUs4aWt4NnIyd3I2UGtuWXZxVmZ2akxuLUIyaFpMY1duUkxSakl6dXh3TlRlSGpFYU1LaFJQaVFESk1LVlVBeEJEMWtqVDJLaUpwV2xXclhlS3FQQWFjdGhsUlNuSGF6M3k5UjZiQk5TOGNUMEU1bjNFVDR4aUZsQ202Y01yNUE5MmM5NDBiQk52UFBLTi1kb1Bq?oc=5",
+      "source": "Security Affairs",
+      "published_at": "2026-12-12T18:37:13+00:00",
       "category": "보안",
       "first_seen_at": "2026-12-12T23:46:48.109845+00:00"
     },
     {
-      "title_ko": "미 상원 민주당, AI 관련 합동 특별위원회 설립에 투표",
-      "title_en": "Senate Democrats vote to create a Joint Select Committee on Artificial Intelligence",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMFhNZFZScEhIVUh4QTJqaVBRcklUMzBqeWFHZ1RYdUtmelEzS2otQkdnZE83LUVUckRWYVkwdUJoWmFDYUtGVWxjRGc3aTRhLS04d2xVeFFzRU5JRVdselFQNVRhX3h4TXpUckx4dzEtNHYtWEQyLV9PZ3U1OGlEc09EWWFmUzNYZ0dZbXhmZ1NVTzhyM3d5MmVSd1BaQlJiVGNHdmdPZVUtVm50MDhHSm1B?oc=5",
-      "source": "The Mighty 790 KFGO",
-      "published_at": "2026-12-11T17:30:20+00:00",
-      "category": "정책·규제",
+      "title_ko": "OpenAI, 텔랑가나 AI·데이터센터 투자 로드맵 최종 확정",
+      "title_en": "OpenAI to finalise investment roadmap for AI, data centres in Telangana",
+      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPdFRhUzR4alRhYUhIdVhtdFVXREt4VVhyaVZ1TUNKSkRmQzF0RXNSOUw4SzdTMV91cmNrM3BzQjJNbkxqQ1FPaDZIN0Fxc1FrTU9oUnFfTGgwTVJwRS1MbDdHWkVyYlMwd3Rpam1KTC1YZGRsdkZJTHBnSW9NMWloZlN3aWVIVWZ1NjZ4UERNZmRKV3ozZFVwcTd2M2pFdlo5YU5ETk5HLVRrRlN3NElVS0JQSEpJbWMtUlFmSG1WWk1KTUNXampoemx4Q1JXNXBfQVBBeGtxOEVWNDRXRV9ya1BxaXlvM3lRZFI2VzhONHPSAfYBQVVfeXFMUDZUQTQ4UlVzZ3Y0aHA5X191OVFSNmM3UDlVbDV1azNsSnIwa25paEVzZk8tZGFwTzRJd0xFUG14LURRRGZUYkdqUzJzcGI0R1AxY1BHQjNmRnl0OVBjWmhjc29SODlhblo0bzhLdmdYSDRNd2tkb0ZlRkpQT0lrcnJNSUR3Qm93b0JycTFxcHFMSGppOU5Mb2F5WjBRRkI5ZjNhM3VyUnRPbjNibm9IMmd0WG1oYmlqVEhHWG1FeUdJZHJBSnZKNk85T0EyLU9tZVlNeVVwMVdQVi1sRm5ZeWVtM2dzdk9mSUFGV1ZBZGhtZVVaQmh3?oc=5",
+      "source": "Business Standard",
+      "published_at": "2026-12-12T12:26:20+00:00",
+      "category": "기업·투자",
       "first_seen_at": "2026-12-12T23:46:48.109845+00:00"
+    },
+    {
+      "title_ko": "Anthropic \"AI, 2028년 말까지 인류 능력 초월 가능\"",
+      "title_en": "AI could surpass humans by late 2028: Anthropic",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9WTzc1dGdtZk5JX1RCenIzdUJ4cnNaVGV4MHhlV1hna3RzZFhYNUhydWdKUFoxc3UyMGRvV0UxclBka1VoR0lMeWxHSVhEQXE5N0dMQUduT1BITFdlc2twa1BTdVJjeFFCN1hHZGYwRFM3bnpYNDFDdQ?oc=5",
+      "source": "Taipei Times",
+      "published_at": "2026-12-11T16:00:00+00:00",
+      "category": "연구·기술",
+      "first_seen_at": "2026-12-12T07:26:19.605677+00:00"
     }
   ]
 }
