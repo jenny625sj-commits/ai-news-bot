@@ -1,68 +1,68 @@
 {
-  "generated_at": "2026-12-14T04:11:20.496121+00:00",
+  "generated_at": "2026-12-14T22:03:23.460806+00:00",
   "method": "llm",
   "items": [
     {
-      "title_ko": "OpenAI 매출 목표 미달, 구형 모델에 대한 반응 부진",
+      "title_ko": "Perplexity, Nvidia 참여로 350억 달러 가치평가로 자금 조달",
+      "title_en": "Perplexity raises at $35 billion valuation with participation from Nvidia",
+      "link": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+      "source": "TechCrunch",
+      "published_at": "2026-12-14T20:41:52+00:00",
+      "category": "기업·투자",
+      "first_seen_at": "2026-12-14T22:02:30.645724+00:00"
+    },
+    {
+      "title_ko": "미국 의회, AI 규제를 위한 초당파 SAFE·TRACE 법안 추진",
+      "title_en": "Congress’s bipartisan SAFE and TRACE bills aim to offer long-awaited AI regulation — proposals enact strict liability and bank-style ID checks to download weights",
+      "link": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxNekJ0VWlzYkpFazZZS2ROU3dMVS1FQzBZdzQzUlQtcGxDZ2lOWFZzVS1OZ1ZZN3JhUDBwb1A2R1UtT0FtU2ZBN3NyLVRBcXlZbWtXQ3BxcEVBZEZBYTBKQ2pPUVJHNVNPLVBHUUtNUWtId3JjeVc1RXBFVXJFNWVEMGZLWWlMVDRCbGNtekhiZEFYX0ZfY1FWZzZEZEltR1B4X2NRUWEzTnNmdHdEamx5QlFpMWlsR2Vua21ZWFFIQXc1UElBOGJYRlU4LWtrMHRXaEFuRTFxM0UtV045d1RTZFB1a2JpNVc2VExFUVFpMHk1ZnE4OFZGY2tYU3Y0OGJNZm5PX2J3cDZ1eTJaT2pjaG5Kc0JoenY1dDYyZFZEWFhabHF3aTBkZ2ZpT2k5Z3FsSU1uOTh3S1VnVWpRWm4yQ2ZEMkYxOENQOFNkYkRKN1hBMWVaZ0FWdEJyNXNUdw?oc=5",
+      "source": "Tom's Hardware",
+      "published_at": "2026-12-14T18:23:09+00:00",
+      "category": "정책·규제",
+      "first_seen_at": "2026-12-14T22:02:30.645724+00:00"
+    },
+    {
+      "title_ko": "구글, 메타의 Muse에 맞서 Gemini Agent 출시",
+      "title_en": "Google Takes on Meta’s Muse With Gemini Agent",
+      "link": "https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/",
+      "source": "Wired",
+      "published_at": "2026-12-14T17:01:57+00:00",
+      "category": "제품·출시",
+      "first_seen_at": "2026-12-14T22:02:30.645724+00:00"
+    },
+    {
+      "title_ko": "Anthropic, 미출시 Model 7의 안전 위험성 상세 공개",
+      "title_en": "Anthropic details safety risks of unreleased Model 7 after CEO says no current models are too risky to release",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQTHdJeE5IbWVRZGpqNTk2cE9sRmRFZTN0V2p5VGM1UzE4a1hlZXFKNk9hNUFnS0RLRzRTMjBNUEgwc0xMQU9ZSDVKNlJBT1hJNTB5M3BBcGRDelp5R0IwSDVoMnNTSnJfX0lfUENrc2pHdVBxb3pGaUlNQW5TMENDLVEtSEtTUFVwQUFtRTJKNU9uM0VjN1hzSVpscm1Gb2YzRjE3TlNDdXpHVVIwOHYwNGwwQjlPV0VoWVN0TF8xRWdtaEdZelZVdTJWYWd2WS1WM2fSAdcBQVVfeXFMT2NTSC1OVVpGQlZidVVRRHdGdzBuV3Z4S2swUmswSjJIWm9TM3dRUFZVMWtmTzlDZDU4ZE5Odm9ndGU1NmtkeEZ6cHJ0YVlBbkIzeVZkM2pkRHJXSmZoODM4WmZCQ29xN3FRUE5NVXlPeEZzVWxwMDV3ODlKTFFsMUdzTmRrSnVQWm91dktXRXNaN2lOVWNMRkdZbXNtZ2FqLTVkMnlYWjBodTJuVTluOGJjLWstNkpWS01HQ1lOYWRfS3ZWeFVqM0x3TmlkNk10QzRKVi1IcFk?oc=5",
+      "source": "Fox Business",
+      "published_at": "2026-12-14T15:31:00+00:00",
+      "category": "연구·기술",
+      "first_seen_at": "2026-12-14T22:02:30.645724+00:00"
+    },
+    {
+      "title_ko": "OpenAI, AI가 생성한 12개 수학 논문 발표하며 주요 진전 주장",
+      "title_en": "OpenAI publishes 12 AI-generated manuscripts claiming major mathematics advances",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNUUx2WXpvTmU0U2dMR3FxcUFTcXE4TmpvalFZaHdKbER2Uk8wQ2pWQlFGRlVTdVBuQjZ6QlV2NHlTZjBheGRuNTV4c1p1aDJsUC1yU2E4VjluUEtKSXdrdU55ZVpTczB4OEhfbVhkN3VNSW0xUmtqcDBmNkdSM2J3a1Zjd3IxV2V4aHFUSjd4a1lrbkZEYzU0YkRmQ3k3YW1RMXFhMnZvY1JpNmVndG55Yi1kd25tNTl6WW9pN1puTmI5Q0puSUpTMVVtRjlvQQ?oc=5",
+      "source": "Anadolu Ajansı",
+      "published_at": "2026-12-14T12:47:34+00:00",
+      "category": "연구·기술",
+      "first_seen_at": "2026-12-14T22:02:30.645724+00:00"
+    },
+    {
+      "title_ko": "한국, 자체 개발 AI 무료 서비스 출시로 글로벌 기업 도전",
+      "title_en": "South Korea to launch free homegrown AI service taking on foreign rivals",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQM3RYVl9KbWVWc095ODNZdnNLYUNsSEFNb0Z2Y0FxQnNCektzSjNWUldpUVJzdnRqUURLOW9wZE9KMDh0N09mNkpPYU5yWU83NERYcHk4VEhaU19FRmRiaFZSSUxxTEdGWDYwR3dCNTZTY0ZVM3B2dG9mN1F6WEVSSDI3MzVPZjJ1NGtrQktYZjFSaHYweVp5SWpiOEptR2ZjWGlHcnVsWTFYbi1mQ1Y1Z0NqNFZhUlBQWTR6aG5YenVqOFItZUxN?oc=5",
+      "source": "Reuters",
+      "published_at": "2026-12-14T07:07:54+00:00",
+      "category": "기업·투자",
+      "first_seen_at": "2026-12-14T22:02:30.645724+00:00"
+    },
+    {
+      "title_ko": "OpenAI 매출 목표 달성 실패, 이전 모델에 대한 반응 부진",
       "title_en": "OpenAI Revenue Goals Lag After Cool Reaction to Older Model",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNDJZTDYyWHJ1a3hqMnFBVzB4VmpyUWtjdElTR3JDZlM3M043TGwyeEFPSmpfTUtXNzBmdzhlMzNyMmZzWUpFa3ctSnJzYU5BeWh2dzFCSXBaVmtTWGtpOEd1UkFvNTlsVlE4TExsbGJRY28wbjNEWi04OW8yM3R2bTVjWVd1LXdqZi1ieFJaci1EUmZtRzJsUVI2QnYxVzN2bml3cFhYck8xRTh6ZlhYWVVBRHk2SVVO?oc=5",
       "source": "PYMNTS.com",
       "published_at": "2026-12-14T01:02:08+00:00",
       "category": "기업·투자",
-      "first_seen_at": "2026-12-14T04:10:50.521054+00:00"
-    },
-    {
-      "title_ko": "OpenAI 수익 목표를 42% 하회한 것으로 보도",
-      "title_en": "OpenAI Reportedly Misses Revenue Target by 42%",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQVRGQ0tWR2ZSOUZXLW9sM3hIWW5HUnFKaXhYSzBKUGtMUTJxTDZxLXJ6cEl1UmhZMDFsTzd3YldtdlZDYlh4YkFaNE9yS1QyTENiRHVBYVY1Y1RZRVpwRUtDbEVVeEYyMUNBY2NEMFlKTHIzS3Q2SjUzOFhnVHlZQURGV2xGUXZxejQ4WUJEYzFKY0pO?oc=5",
-      "source": "Gizmodo",
-      "published_at": "2026-12-13T10:00:18+00:00",
-      "category": "기업·투자",
-      "first_seen_at": "2026-12-13T12:13:35.738278+00:00"
-    },
-    {
-      "title_ko": "Anthropic CEO \"어떤 모델도 출시하기에 너무 위험하지 않다\"",
-      "title_en": "Anthropic CEO Says None of Its Models Too Dangerous to Release",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVVpWd1RKZjRrNl9RMjVVbm1vMlJhSFJiTnZ4dGthVE5IM1JKWEE2QXQ5TWR2dHVHZ2NTcGVENklCTjJGWmNTVWZ1TGFfeWVPX0JCbzVJVXI5VGlaVUJfNW96MnNQZUtQUlQ3bUk3Wmh0M1BQbkh0YkJyS0M1b2dDbEhiSUNRN19xX1ByelJBWkxvM0psZ0I2bVlzS2t4SUZpZnR2S0dfUENLdHRkLUZsSWRsTQ?oc=5",
-      "source": "Bloomberg.com",
-      "published_at": "2026-12-14T01:24:00+00:00",
-      "category": "기업·투자",
-      "first_seen_at": "2026-12-14T04:10:50.521054+00:00"
-    },
-    {
-      "title_ko": "Anthropic CEO \"AI 기술은 예측 불가능하며 업계 리더들이 깊은 우려를 가져야 한다\"",
-      "title_en": "Anthropic CEO Amodei says AI technology is 'unpredictable' and industry leaders need to be deeply concerned",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1YNk1iM0VJb2dQTXN2MFhQRlp5QTdWNDEwUFVJRS1nRWJvcU5pV1BGVkZKVWxPc1BzMTQ2WXNkUDdpS1BRWE9JZzc2YTJGVGRRMDIyZzZvY1dzSnF4YjUtYU4wemZuZVRKaWtIdVVhTXpkRVhTUV9UVNIBfkFVX3lxTE9Ic01TRUJKcWNuVXFBNzZqVmRiTkxMMlgwQndNc0tQZGVRV1NCalJraWxlT0VuMGFSN24wQnQwbWNJSE41aTVKZEdGS0JvRk0zMmxrX0tHTzdwQ3ZET2FJOTFXUE5SWnZOUjZtdFgxVTFMbXAtVTJGek9HeWxFUQ?oc=5",
-      "source": "CNBC",
-      "published_at": "2026-12-13T15:46:31+00:00",
-      "category": "보안",
-      "first_seen_at": "2026-12-14T04:10:50.521054+00:00"
-    },
-    {
-      "title_ko": "Microsoft 회장, 의회에 AI 규제 논의 가속화 촉구",
-      "title_en": "Microsoft President Calls on Congress to Move Faster on AI Rules",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZ3UybWVjbnNkQ1o3WW9tRTV5X1FyZnRQZ3hPZkRaY3MtRWtLZ0VRdW9OM1pZZnJNNWtyVWVsVTNEd0NiRFVLdGtrMkFYZFF1MzhLclpVM1hHZ0pIbDNseUxuZ0ZlLWZ6OGV2aW9jQ0Y3VjhlaXhMX3FhVFJOMEZrd1VsTGtxM0gxYzhXYWM0dGdNdEJUS0FwZ1NGajVWYWpXZUlDNHlEbi1WMFBicEtPeHhnOVNuZw?oc=5",
-      "source": "Bloomberg.com",
-      "published_at": "2026-12-13T18:25:35+00:00",
-      "category": "정책·규제",
-      "first_seen_at": "2026-12-14T04:10:50.521054+00:00"
-    },
-    {
-      "title_ko": "영국, G20 정상회담 앞두고 AI 안전 표준안 공개",
-      "title_en": "UK unveils draft AI safety standards ahead of G20 Summit",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOemFMalpPQUJzcE1BdWxzRU1CMVNZT01qbDlxcDdSQ1VocnozNkJaNm5kZVZJV2g2WFJFejFVaDJXaGtQQ2tyV2EyUllFSUc3NS1RT2JIQzFMUnNPSFFoYUdxOHZUTEMwZEN3OUlRaC1lRVpLMS1TSVBMLUxOWjRmcmxYUXZsNU42R240RkU1NVpnM0w0X2o0eWRGLVpzTDljNC05ZU5YLWJMa29nVGxZNHNGMG5vVkRoOWVodk5ZQnl4cnBNQzFYVDRn0gHPAUFVX3lxTE92dXRYZFI1RzE5b2xFWHpxOWg5dWNFLUlTUXB0SzVpU29CU3BsN1lSaG9TQjh6eWUtaDloai1fNGZSUXAyQkt4SGRzeUNLU0ZSckIwZS0yUHY5dTdkcFF2VE9wZEF6LTNVWlpPUS1jdlNqRVA0aDV4Vmo3Z0pVZEdFLTk3Wm1aUjZTNkJpQWJKUzY2MkRMYUQwVzdvQURMMEZRRS1YbFFQSWhJMzhqbW9yQkJ6TW82eTJOdFpCTDFHSWgxVkNxYTZySUVpZFl6bw?oc=5",
-      "source": "ET Enterprise AI",
-      "published_at": "2026-12-13T06:36:02+00:00",
-      "category": "정책·규제",
-      "first_seen_at": "2026-12-13T12:13:35.738278+00:00"
-    },
-    {
-      "title_ko": "삭제된 깃허브 버그 리포트, Baidu가 금지된 엔비디아 B300 GPU 6,144개로 AI 모델 학습했음을 시사",
-      "title_en": "Deleted GitHub bug report posts suggest Baidu trained AI models on 6,144 banned Nvidia B300 GPUs — disguised 'B30Z' cluster packs 3x the chips DeepSeek used for V3",
-      "link": "https://news.google.com/rss/articles/CBMiygJBVV95cUxQS2xZMTZucVlpS0ZTTmEyYUFiUk5ka3dNbTNVX2VIQWVqY2lUZ2NVVnZ0WVdsbmZ1X3l4dWJxcEhzZjRSNjZiaWh4WDNUNkVWQWVtUU1oMU9jamVobENkTDgwa01xeWFnekNiVzVwTXJlSmg2b09oeGV0YzdWNzJycjUwZkNvbmh3VlJBa0M2U1Uyb1dlcUZOM2tncmZud3hxR0FSYS1BZFFWUzZPTVZGeEE5bERLRDNPaXdMY1BBNTRmaFljLTVaSmNGNGtBLWtMb2lSeWNOYTZqRDU4bXl1UzVkWHBOaklyV1BVbDR2MkRteW83X0MxUFdNYnBFUGpvRnJJMkNwZUV5R1lWTmxfdmg4RDZ5MHVSUm9VTnowTThqTlg5SE02NlBaMFZXUEYxYjRmRmFYS2t1VWFoNmFxLVFoTV9uRjYwVkE?oc=5",
-      "source": "Tom's Hardware",
-      "published_at": "2026-12-13T12:05:00+00:00",
-      "category": "보안",
       "first_seen_at": "2026-12-14T04:10:50.521054+00:00"
     }
   ]
