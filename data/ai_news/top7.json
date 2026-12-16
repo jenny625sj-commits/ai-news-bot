@@ -1,69 +1,69 @@
 {
-  "generated_at": "2026-12-15T16:28:57.713133+00:00",
-  "method": "llm",
+  "generated_at": "2026-12-16T07:54:19.274381+00:00",
+  "method": "extractive",
   "items": [
     {
-      "title_ko": "OpenAI, 첨단 AI 규제를 위한 새로운 미국 연방기구 설립 촉구",
-      "title_en": "OpenAI calls for new US federal agency to regulate advanced artificial intelligence",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPOEF4c3lVMFVnZlJjWlhPemY2bnV5ZVdLSVZEUi1WQnMzbUdTUTMwSVd3c1c4VHlqMlJLZ1I4TDFoS1QyQ1QzanFZcm91djZDWjczdi05aE93QXcyOVN4cGg0Y3BVYVphVnVQSnJkUDNHSmFiMVNzaE9oSmVuTXJSNWtMeW9iSlFWQVVZeDhjakZHaUtFX1FXaWVyZVdlTXVPNmtFaTUxejRDa1Q4ckxoZWthREVQd0JPMnR5c1huWQ?oc=5",
-      "source": "Anadolu Ajansı",
-      "published_at": "2026-12-15T16:19:35+00:00",
-      "category": "정책·규제",
-      "first_seen_at": "2026-12-15T16:28:05.160397+00:00"
+      "title_ko": null,
+      "title_en": "Europeans willing to trade AI performance for national control, report shows",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdkg0TDR5aGdTcFIxamRVY2RQY3F1WUtGbjI2azJPZzJxY2dOVGJKLTQyY0dWcXNZNmY2bFcwZFM3VktzaEVxcmk0T1lqSjNvWkJGMlVsSWN5LXpNT3dpSjV1WXlaQ0F4Wk9iZkpXSG5sME05R1NGekdPT3I5U0pkSF9UXzN6aVRNMkFuX0JlbkVtdjMteW9WdG1TZl9DX0xaTUlweGF4TlZnTGR5b3hMRi1vYVphQkU?oc=5",
+      "source": "Reuters",
+      "published_at": "2026-12-16T06:31:23+00:00",
+      "category": "기타",
+      "first_seen_at": "2026-12-16T07:53:33.694253+00:00"
     },
     {
-      "title_ko": "엔비디아, 중국에 AI 칩 출하 일시 중단",
-      "title_en": "Nvidia reportedly pauses AI chip shipments to China",
-      "link": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+      "title_ko": null,
+      "title_en": "Trump, Xi and Europeans differ over global AI rules",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPb081NWRjeV9RZzBUT0tiRU12Q0hoc1V6Zm5Qd3NXOEdPdkhoQkRwUERncXdQUEptQTFiTWdsdDlSQ19zRVMxOV9hLTJLdHpPb3ROREpZZkNfMEZSaXlJdnB6bGVfa01rUWRmdVozdjVhNmdUc25ST3d1MUYyUV9aNElHdG0xSUVXTUU2Uk8xUURkS2V6UzV1QU8yUnVtdjAyRXMwNjNn?oc=5",
+      "source": "Reuters",
+      "published_at": "2026-12-16T03:05:47+00:00",
+      "category": "기타",
+      "first_seen_at": "2026-12-16T07:53:33.694253+00:00"
+    },
+    {
+      "title_ko": null,
+      "title_en": "Trump, Xi to Discuss AI Safety as G20 Leaders Warn of Risks",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPc1ljRkJqWjZVc1RkWVEyZllMS2FyakphV0hoUnRZTFJXUXdCUHlaRkdDMTRNTFkzYm45d1ZtdjVkRlVmRG0yeU13SmhDY254MUIwLWRsWVpEMm15NXIxc0RTQkRsc3NOaDhibnN2S1pjRkNPR0p3Y1c5SG9PLWJGTnVzQjRUdUpQT0xPV3JaRDM3akdXWER5V0lPS0FMSEEzMlpRODBZQ0lpdzlvaGpkYzFjdw?oc=5",
+      "source": "Bloomberg",
+      "published_at": "2026-12-15T20:00:27+00:00",
+      "category": "기타",
+      "first_seen_at": "2026-12-16T07:53:33.694253+00:00"
+    },
+    {
+      "title_ko": null,
+      "title_en": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+      "link": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
       "source": "TechCrunch",
-      "published_at": "2026-12-15T15:11:14+00:00",
-      "category": "기업·투자",
-      "first_seen_at": "2026-12-15T16:28:05.160397+00:00"
+      "published_at": "2026-12-16T03:42:00+00:00",
+      "category": "기타",
+      "first_seen_at": "2026-12-16T07:53:33.694253+00:00"
     },
     {
-      "title_ko": "OpenAI·Anthropic 연계 AI 테스팅 스타트업, 2억 달러 투자 유치",
-      "title_en": "AI testing startup linked to OpenAI, Anthropic rogue agent breaches raises $200 million",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1yd0tDd2VUVERKd0VOYVpqNTlfZjFUS0xIbTRHTnhxU2szQnRNU01NV3hRS3dWc2VqdlFsald4VUdocUlCeFdrdU42cHVjQUFtV1FhRWRYNkZETS0weE1BcHVaWkRZdnEzRGhTU184Nl_SAXZBVV95cUxNQjNYcnJMS01NLXZsVEgxT295QlpyY3o5Y2I4cllZZmFja3VoSVUyTWs0ZHpqd0lHcm1CSW5qOW9xbzBia3dvSzNvS0ozYUVsQldEajZUMU9QY2M0WklhUkZyNFVhZGdjdzhlR09STUNZRUJhUlF3?oc=5",
-      "source": "CNBC",
-      "published_at": "2026-12-15T13:30:01+00:00",
-      "category": "기업·투자",
-      "first_seen_at": "2026-12-15T16:28:05.160397+00:00"
-    },
-    {
-      "title_ko": "중국 DeepSeek, 엔비디아·화웨이 칩으로 훈련한 AI 모델 업그레이드 공개",
-      "title_en": "China’s DeepSeek Releases AI Model Upgrade Trained on Nvidia, Huawei Chips",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdzBnOHN6Y3dVdE9FTkU3b1RlYWhSM1J2WmY1QkZkcUNvaC1oRmNzV2dMb1BQSnluUzNyMGtFX0xzcno1d0ZWLWNtRFQyTVczZ3JwcWpCTV9kM2h3QlRXREppZmhKc2NZaEczb2puZkN0cU1nRFFDNnVMalk5LTRObG9HeEc3ZHlvaFJxS1NPb1czRlRGdnU0QkJVZUZ3R0tvZ05mbXJOeUdtckpIUEE?oc=5",
-      "source": "WSJ",
-      "published_at": "2026-12-15T08:03:00+00:00",
-      "category": "연구·기술",
-      "first_seen_at": "2026-12-15T16:28:05.160397+00:00"
-    },
-    {
-      "title_ko": "Perplexity, 350억 달러 평가액으로 엔비디아 참여 투자 유치",
-      "title_en": "Perplexity raises at $35 billion valuation with participation from Nvidia",
-      "link": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+      "title_ko": null,
+      "title_en": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+      "link": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
       "source": "TechCrunch",
-      "published_at": "2026-12-14T20:41:52+00:00",
+      "published_at": "2026-12-15T23:48:41+00:00",
+      "category": "기타",
+      "first_seen_at": "2026-12-16T07:53:33.694253+00:00"
+    },
+    {
+      "title_ko": null,
+      "title_en": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
+      "link": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+      "source": "TechCrunch",
+      "published_at": "2026-12-15T23:35:00+00:00",
       "category": "기업·투자",
-      "first_seen_at": "2026-12-14T22:02:30.645724+00:00"
+      "first_seen_at": "2026-12-16T07:53:33.694253+00:00"
     },
     {
-      "title_ko": "OpenAI, AI가 생성한 수학 논문 12편 발표하며 주요 진전 주장",
-      "title_en": "OpenAI publishes 12 AI-generated manuscripts claiming major mathematics advances",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNUUx2WXpvTmU0U2dMR3FxcUFTcXE4TmpvalFZaHdKbER2Uk8wQ2pWQlFGRlVTdVBuQjZ6QlV2NHlTZjBheGRuNTV4c1p1aDJsUC1yU2E4VjluUEtKSXdrdU55ZVpTczB4OEhfbVhkN3VNSW0xUmtqcDBmNkdSM2J3a1Zjd3IxV2V4aHFUSjd4a1lrbkZEYzU0YkRmQ3k3YW1RMXFhMnZvY1JpNmVndG55Yi1kd25tNTl6WW9pN1puTmI5Q0puSUpTMVVtRjlvQQ?oc=5",
-      "source": "Anadolu Ajansı",
-      "published_at": "2026-12-14T12:47:34+00:00",
-      "category": "연구·기술",
-      "first_seen_at": "2026-12-14T22:02:30.645724+00:00"
-    },
-    {
-      "title_ko": "G20 지도자들, 트럼프에 AI 규제 강화 촉구",
-      "title_en": "G20 leaders press Trump to rein in AI",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5sX3c5eEdpaFBBV2hfaE1hUWt3QnNGSUNsUkRVX29tMTVydy0wWkJBYXd3cnJQdmNVTWRrTmdDTm9iNzd5SGpGbWlvMk82VjFna0xaMWh4b2JpV2Z3cG1DTWFmTkw?oc=5",
-      "source": "AFP.com",
-      "published_at": "2026-12-14T21:03:38+00:00",
-      "category": "정책·규제",
-      "first_seen_at": "2026-12-15T16:28:05.160397+00:00"
+      "title_ko": null,
+      "title_en": "Gemini’s computer use is now free on Mac",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+      "source": "The Verge",
+      "published_at": "2026-12-15T23:20:39+00:00",
+      "category": "기타",
+      "first_seen_at": "2026-12-16T07:53:33.694253+00:00"
     }
   ]
 }
