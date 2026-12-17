@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-17T06:56:23.944742+00:00",
+  "generated_at": "2026-12-17T14:03:39.598559+00:00",
   "method": "llm",
   "items": [
     {
-      "title_ko": "미국 4개 주, OpenAI·Anthropic·Google 등 AI 기업들을 상대로 안전 감시 소송 제기",
+      "title_ko": "미국 4개 주, OpenAI·Anthropic 등 AI 기업 상대로 소송 제기 - 안전 감시 요구",
       "title_en": "Four US states sue American, Chinese AI giants, demand independent safety oversight",
       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQkZnZHJZUnFxT1hHbVRoQ3NDQTEwUlRpakhackRZM3lOcXdCYkZrOXJHMEduX1JLM2Q1dlJkLUJfcC12cjFDNUZqRFFfVXFUWlJoM1FIcmxudXBQeXlhWENHb2NJRHFVZWhWRlVDdHYyRnZab0drMTJKRTBrXzRITzl3UGphRmU3ZnZjY19Hb1FZNGZfTmxVVGIzYnctaWgwQXZ1azY3ZnBGcXltTFpGajdvWWlLQll0ZHBfclFSWnd6dw?oc=5",
       "source": "Reuters",
@@ -12,7 +12,16 @@
       "first_seen_at": "2026-12-16T18:42:19.665645+00:00"
     },
     {
-      "title_ko": "구글, 학교 AI 도구 관련 10억 달러 규모 FTC 합의금 지불",
+      "title_ko": "마이크로소프트·아마존, 트럼프 AI 협약 참여 - 사이버 공격 위협 경고",
+      "title_en": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE03OTRNYnBzLV9Db0dZejR6YlhJRzB5b0hHb2dsUlNFZlFSVjBfdHhFdU1kRlJuU2RUampHUmNtdllLV1Y1ZzBWdmlnWHppc3Nad2pVWTZNOHdlUkk?oc=5",
+      "source": "BBC",
+      "published_at": "2026-12-17T03:28:01+00:00",
+      "category": "기업·투자",
+      "first_seen_at": "2026-12-17T14:03:19.276419+00:00"
+    },
+    {
+      "title_ko": "구글, 학교용 AI 기능 관련 10억 달러 FTC 합의금 지급",
       "title_en": "Google to Pay Record $1B Settlement Over AI in Schools",
       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOS0xxc3htbnRON28zTlMzSEotNG9WUkkzeGU3RzEyRUNZUENFeEVFLXZRSkpMeG5TaDdhN2w2azRaZW5NZGR4VE5pQmlrY1BLcjBITS1qTU1UZEstMU5XR1RHeWZjSDl4MXdRQ1dTekxLVnFqc0dDWDM3TmxVRkZsMUJCcFVKWTRmTkd3YzJxQXQtRlNxaVZn?oc=5",
       "source": "GovTech",
@@ -21,16 +30,16 @@
       "first_seen_at": "2026-12-17T06:56:11.015612+00:00"
     },
     {
-      "title_ko": "AI 핀테크 스타트업 Ramp, 6개월 만에 평가액 거의 2배 증가해 780억 달러 도달",
-      "title_en": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
-      "link": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
-      "source": "TechCrunch",
-      "published_at": "2026-12-16T15:54:58+00:00",
+      "title_ko": "Anthropic, 엔비디아 칩 파이낸싱으로 170억 달러 조달 추진",
+      "title_en": "Anthropic seeks US$17 billion in talks for Nvidia chip financing deal",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWmJ6SWQxQS1wVEhSUjZDeXdxc3MwTk04RnVHUm0zUEJQVW5WaDZzNEtNUG9QSkFNVURZSE9mR0QzSEZhU3RHZl93ay00SnRaVnFiRktKZjlGdU05WFpaVnV6eFpGTTFtQjc1VDVzNkNHMEZCa0d5X0FKTFkwa0x2UXB5aUstYl9tTWprcUNTdjlSWDdmZlR4NU1fUTZOV1JqcDUtT3NKa0Jfc3I3NFVCMWx2MA?oc=5",
+      "source": "China Labour Bulletin",
+      "published_at": "2026-12-17T03:09:18+00:00",
       "category": "기업·투자",
-      "first_seen_at": "2026-12-16T18:42:19.665645+00:00"
+      "first_seen_at": "2026-12-17T14:03:19.276419+00:00"
     },
     {
-      "title_ko": "AI 에이전트 안전 중심 사이버보안 스타트업 Cyera, 10억 달러 투자 유치",
+      "title_ko": "에이전트 보안 기업 Cyera, 10억 달러 규모 자금 조달",
       "title_en": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
       "link": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
       "source": "TechCrunch",
@@ -39,31 +48,22 @@
       "first_seen_at": "2026-12-17T00:46:28.481087+00:00"
     },
     {
-      "title_ko": "구글, 최고 성능의 사이버 AI 모델 'Titanium' 출시",
-      "title_en": "Google launches its most powerful cyber AI model as rival labs weigh hacking risks",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNbzFXM0RiSGFQZ21KUXBfSm9mZGVmTlZ4MGtrdGVSNl8wd2h1Y195dHJWZDF4RkxFbUFTdEtJNGI3WWQzZDZ1ek9TajBFNTljYXdwTWJXcV9KdklleUtydWEtZFlQdzFuT2p6WlpJQW85VmpNQUlsMWhDMDRBcndHYVEtNEtZQXfSAYwBQVVfeXFMT0FiVjlFYmx0V2pBdkRfU1NIN2RXcTF0VnFjWGdoU3otb2VLV1Y4dVVpVGFkTEZRR05WY1JrNUdVNXB2NHZIOXJ6Z3pEUHNoY2RmR0V2ejF4NDdFOWpwSWp0UEx0bDZyMEd2cGtFTnQ0dUlDX0FWd3paTTJJSlZHZjlqU3ZUSzlHY3N0cEw?oc=5",
-      "source": "CNBC",
-      "published_at": "2026-12-16T16:00:01+00:00",
-      "category": "제품·출시",
+      "title_ko": "봇이 인터넷을 점령했다 - 데이터로 확인된 웹 활동의 변화",
+      "title_en": "Bots have taken over the internet. The data confirms it",
+      "link": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+      "source": "MIT Technology Review",
+      "published_at": "2026-12-16T14:00:00+00:00",
+      "category": "연구·기술",
       "first_seen_at": "2026-12-16T18:42:19.665645+00:00"
     },
     {
-      "title_ko": "이탈리아 Seco, AI 붐으로 2027년 매출 39% 증가 예상",
-      "title_en": "Italy's Seco sees AI boom driving revenue up 39% in 2027",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcm5HRWhxeGY3bmNPNEhjc0hZOWxpNzcyX0h4TURHMVV1N3UxaWIzLVpUOTVUS2w2S1MyQllfdnNfUk5NQjdhTHV5d2xId3dQVkZLRU4wUGhoX3dvUjVtZ2VvLVhrNWc3Nm1yTUpBYWVzQlpiTTNmbmdQMDhLSmQwaXZrWmpjQ3ViMHNQVHV3Y0R2WElQazVhM3JZcXY3dmsyd0ZqMHFoVTN3dHNHOXNPbmU0MzA?oc=5",
-      "source": "Reuters",
-      "published_at": "2026-12-16T17:37:22+00:00",
-      "category": "기업·투자",
-      "first_seen_at": "2026-12-16T18:42:19.665645+00:00"
-    },
-    {
-      "title_ko": "미국 하원 민주당, AI 권리 선언 발표",
-      "title_en": "House Democrats unveil an ‘AI Bill of Rights’",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQelZ5cXNFbDlCRWFVbXBOY3hFSzdDMm5WTDRvUkswSGwxdUVRa2JpdFl0ZWh1ZkpBNVh6OEM2YlhSSk9HeTBVaC1IMnE1WXJKYXQ5ZWs2LWN0RlF1bWltc2xnUzN3MC1JVXFIT0lhSVZDZkxRVTBXTzJiT3hIRlVKOFZEV0wzMzNIOG1vME5PRDUtbEV3cDBB?oc=5",
-      "source": "The Washington Post",
-      "published_at": "2026-12-16T18:20:20+00:00",
-      "category": "정책·규제",
-      "first_seen_at": "2026-12-16T18:42:19.665645+00:00"
+      "title_ko": "OpenAI·Anthropic·Meta, 러시아 군 모병 AI 작전 적발 및 중단",
+      "title_en": "OpenAI, Anthropic and Meta Disrupt Russian AI-Powered Military Recruitment Operation Targeting 20 Countries",
+      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNa2Q3bjVKOW5UYlJYdTFEMlBTT0V3azdYMFRQM1NCYUh4UEVyc1N2c0l2VExMcjRsa2xudjcyMWlicTdLTDhtX3VhZ2FrV2tNdDVRSnpGNlJzMW5QMjlhc1hGeC1ONFJGM1l4Q2hpVGFra1dVTkNXWlhPX09DVUYtYTc2cFY3cUlXOTVWMndEQmZab1NuSGJPWHZ5TDUxTC1RSTkzbjMzS0k0cGZteHZmT1NUX2YwUHk5T0hvbGJhNjNVVkx3OExFRENvZ1FERHFTLW9TYzBUemJjeGtGRzJhWXBEcEQzWGhJSlBycDJrVEZkNlNORU9ENGZ1Rkh4WjNoc0E?oc=5",
+      "source": "Homeland Security Today",
+      "published_at": "2026-12-17T09:31:30+00:00",
+      "category": "보안",
+      "first_seen_at": "2026-12-17T14:03:19.276419+00:00"
     }
   ]
 }
