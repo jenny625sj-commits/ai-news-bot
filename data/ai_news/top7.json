@@ -1,68 +1,68 @@
 {
-  "generated_at": "2026-12-16T18:43:08.395858+00:00",
+  "generated_at": "2026-12-17T00:46:57.196488+00:00",
   "method": "llm",
   "items": [
     {
-      "title_ko": "구글, AI 검색 학교 강제 정책 폐기로 10억 달러 FTC 합의금 지불",
-      "title_en": "Google’s hard stance on AI search in schools just cost it $1 billion",
-      "link": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
-      "source": "Ars Technica",
-      "published_at": "2026-12-16T17:49:10+00:00",
+      "title_ko": "미국 4개 주, OpenAI·Anthropic·Google 등 AI 기업 상대로 안전 조치 부재 이유로 소송 제기",
+      "title_en": "States sue OpenAI, other AI firms alleging they launched dangerous technology",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUXpfdTRqMEJaR1pSYXg1SG5QYkZ3Zy1xblBMRlRQa1JYTXIybktGRmhTa09KNFpaSW5VYWNfOVBMOFA2bHFLTWpjNkJGUzJXOGVwZVRsSWpWMEt0c2FhNXMtNHk5dTdXbE5vNDREVm5XV1hHVFlLU0RvT1BnOTVkVThPTTJvOWE2MmwxdFlRRHJTNEpWdDB5M2E1V016eWM0VHY4TGJWeW1YNGUxbXZCakwxNkc?oc=5",
+      "source": "The Washington Post",
+      "published_at": "2026-12-16T17:32:38+00:00",
       "category": "정책·규제",
       "first_seen_at": "2026-12-16T18:42:19.665645+00:00"
     },
     {
-      "title_ko": "4개 주, OpenAI·메타·앤스로픽 등 AI 기업들을 '치명적 위험' 이유로 제소",
-      "title_en": "States sue OpenAI, Meta, Anthropic and Chinese AI giants over 'catastrophic' risks",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQV2xWaFpqWlE4cVFIYVlmX2dhVlJJbFB1dmJNWW8xR2FtcFNkVEh2alZ1VVhTXzRRckJkaktUZzd1MzJVRUdUUHpibEIyRUxCZXB2QURpcFg3NFlVSk1IZzlfdGdtS1VvRnVMZ0ZqOFl0ajFMVEs1TVZJR3JkNlJId2YxVGNvX0c0N2k0NW5wTQ?oc=5",
-      "source": "NPR",
-      "published_at": "2026-12-16T13:00:03+00:00",
-      "category": "정책·규제",
-      "first_seen_at": "2026-12-16T18:42:19.665645+00:00"
-    },
-    {
-      "title_ko": "올스테이트, 대규모 기술 장애가 AI 주도 사이버 공격으로 인한 것 인정",
-      "title_en": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
-      "link": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+      "title_ko": "전직 AI 연구자들, OpenAI와 Anthropic이 경쟁 유지를 위해 안전 기준 완화했다고 주장",
+      "title_en": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+      "link": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
       "source": "TechCrunch",
-      "published_at": "2026-12-15T23:48:41+00:00",
+      "published_at": "2026-12-17T00:21:58+00:00",
       "category": "보안",
-      "first_seen_at": "2026-12-16T07:53:33.694253+00:00"
+      "first_seen_at": "2026-12-17T00:46:28.481087+00:00"
     },
     {
-      "title_ko": "OpenAI 안전 감시 업체 굿파이어, 21억 달러 규모로 2억 달러 추가 자금 조달",
-      "title_en": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
-      "link": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+      "title_ko": "핀테크 스타트업 Ramp, 6개월 만에 기업가치 2배 증가...AI 투자 열풍 반영",
+      "title_en": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
+      "link": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
       "source": "TechCrunch",
-      "published_at": "2026-12-15T23:35:00+00:00",
+      "published_at": "2026-12-16T15:54:58+00:00",
       "category": "기업·투자",
-      "first_seen_at": "2026-12-16T07:53:33.694253+00:00"
+      "first_seen_at": "2026-12-16T18:42:19.665645+00:00"
     },
     {
-      "title_ko": "뉴욕타임즈, 저작권 분쟁 중인 OpenAI와 달리 구글과 AI 라이선싱 계약 체결",
-      "title_en": "New York Times Strikes AI Licensing Deal With Google as Copyright Battle With OpenAI Continues",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMEhaYWN5eWtpRlEwOV9ORGUtekczLVVhYkdhTjluTUIwSWsyNjFDT3BfWVR0OGk1ZHhleW1wYk9PZFhiNGZCWEl1U05XYWI3eDh1T0NjUUd1eVliM254Q0VPT0dDaXRrVWwtOGp5Vm8yYkhYdUpoQmFlZUg0RXdvM0gxb3FyZnNrdmJjaUozazZac3BtRHRuWGdCWEQ3b0dmSDhIU0dR?oc=5",
-      "source": "Law Commentary",
-      "published_at": "2026-12-15T23:15:00+00:00",
-      "category": "기업·투자",
-      "first_seen_at": "2026-12-16T07:53:33.694253+00:00"
+      "title_ko": "Google, 학교 AI 기능 비활성화 허용...10억 달러 FTC 합의금 지급",
+      "title_en": "Google will let schools switch off AI in Search after $1B FTC settlement",
+      "link": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+      "source": "TechCrunch",
+      "published_at": "2026-12-16T17:39:53+00:00",
+      "category": "정책·규제",
+      "first_seen_at": "2026-12-16T18:42:19.665645+00:00"
     },
     {
-      "title_ko": "앤스로픽, Claude 에이전트가 직원 대비 8대 1 비율로 급증",
+      "title_ko": "에이전트 안전성 중심 사이버보안 스타트업 Cyera, 10억 달러 투자 유치",
+      "title_en": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+      "link": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+      "source": "TechCrunch",
+      "published_at": "2026-12-16T19:13:34+00:00",
+      "category": "기업·투자",
+      "first_seen_at": "2026-12-17T00:46:28.481087+00:00"
+    },
+    {
+      "title_ko": "Google, 가장 강력한 사이버 AI 모델 'Titanium' 출시...해킹 위험성 논쟁 가중",
+      "title_en": "Google launches its most powerful cyber AI model as rival labs weigh hacking risks",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNbzFXM0RiSGFQZ21KUXBfSm9mZGVmTlZ4MGtrdGVSNl8wd2h1Y195dHJWZDF4RkxFbUFTdEtJNGI3WWQzZDZ1ek9TajBFNTljYXdwTWJXcV9KdklleUtydWEtZFlQdzFuT2p6WlpJQW85VmpNQUlsMWhDMDRBcndHYVEtNEtZQXfSAYwBQVVfeXFMT0FiVjlFYmx0V2pBdkRfU1NIN2RXcTF0VnFjWGdoU3otb2VLV1Y4dVVpVGFkTEZRR05WY1JrNUdVNXB2NHZIOXJ6Z3pEUHNoY2RmR0V2ejF4NDdFOWpwSWp0UEx0bDZyMEd2cGtFTnQ0dUlDX0FWd3paTTJJSlZHZjlqU3ZUSzlHY3N0cEw?oc=5",
+      "source": "CNBC",
+      "published_at": "2026-12-16T16:00:01+00:00",
+      "category": "제품·출시",
+      "first_seen_at": "2026-12-16T18:42:19.665645+00:00"
+    },
+    {
+      "title_ko": "Anthropic, Claude 에이전트 수가 직원 수의 8배 달한다고 발표",
       "title_en": "Anthropic says Claude agents outnumbered staff 8 to 1",
       "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBtMEVsWHpraWw4NEtmZ3d1bVNLdU9COXVmUG43SzF0UzlhRlRvQTZJblpQUEVuR1cxbjgzNmJFM044cEs2OXRGVExLb3hyV0tiY3B4Vmh2eEhfc0tvclFHUk9tWHVCbFBUUGNZekdxYUlIYjdNbjlvdW5n?oc=5",
       "source": "The Rundown AI",
       "published_at": "2026-12-16T15:07:44+00:00",
-      "category": "기타",
-      "first_seen_at": "2026-12-16T18:42:19.665645+00:00"
-    },
-    {
-      "title_ko": "트럼프의 AI 용어, G20 선언에 반영되며 국제 규제 논의의 중심으로",
-      "title_en": "Trump’s AI terminology makes it into the G20 declaration, which omits the Ukraine war and climate change",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPM3UzNURBQVhORFpuV2VpNlpRMmMzb3dNNmhHQTREMW9YOWZWRGFwZllqZzJSbVYtZnZ1WTBRSVZiYV9SclpyRHloVFBXeVFob0xOdkpMaFJzZ0ZBeE54QTZXTWZ5aTVmSzFpbjd1NHBMbVpOdmtqbWFLZzRCU1R5b0N4M0w2bEHSAYwBQVVfeXFMT05zZUUtaFZwak93al9HczJhZmlTYkhjTlZsc0RfdlZnZkM1TTVpZ2RNcVhvZXpNdEhZRGlSUVhFRnhDd1BOQkdDSEFwX2YxNlM1T1JMWENlU29IcVN6OE1MaG1uejBCdldpOE5SN3Zldk9YQlJEa0U3bnhyZXJxZEhqbnh6d2pXUkc5UjI?oc=5",
-      "source": "CNBC",
-      "published_at": "2026-12-16T10:08:15+00:00",
-      "category": "정책·규제",
+      "category": "기업·투자",
       "first_seen_at": "2026-12-16T18:42:19.665645+00:00"
     }
   ]
