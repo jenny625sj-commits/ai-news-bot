@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-18T16:41:52.549350+00:00",
+  "generated_at": "2026-12-18T20:57:51.779364+00:00",
   "method": "llm",
   "items": [
     {
-      "title_ko": "앤스로픽, AI 생물학 연구 증명에 1억 달러 규모 그랜트 프로그램 발표",
+      "title_ko": "앤쓰로픽, 생물학 가설 검증에 1억 달러 규모 그랜트 프로그램 발표",
       "title_en": "Anthropic offers $100 million in grants to help prove hundreds of biological 'conjectures'",
       "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQaHlrZks0Q3NzSHo2VENPTDhqc1J1cDQxV1Fjbkp2d0VVOERxXzZMZUlUeDBSNko3d1hrWTY5bXZaOGFQeWhyMlpqUDQtNFR4aXdxaHJNQ2RMcGdJdnh1Vk51YXhHSzVLdWJBTmZvYWZLSklpa0UwTFBjdXZuc2VGTFU5LXZUWW1MMDBiTFRIRjlBZmd6N1NpaTFmYjdIM0ZSZ3VfYjJNU29oUDlUSGRuLXdHOUNwc0ZyU3l3eU1lN2RxSldBS1RPbTN0WmRCdG1HQUZjQ2x0enEySnpKVlU3WWcxZlJqQjE0c1hJ?oc=5",
       "source": "Le Monde.fr",
@@ -12,34 +12,25 @@
       "first_seen_at": "2026-12-18T10:58:11.305319+00:00"
     },
     {
-      "title_ko": "구글, 경량 AI 모델 '제미니 헬륨' 출시로 코딩 비용 절감",
-      "title_en": "Google launches Gemini Helium AI model that can cut coding costs",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA3WklGRE1VQUFuRFMxLS12WW93MUFVTGZjaFlkOENiRVlQZFNqQW9NbjV6Tm9QTlNWc3RwcU1idnI4Vkt5eDZKSmtic0hmcHUzWElvRkRvcmhUN0VXWjZRSXE4NDlHekhrVW9QRUp3WTlMRFN20gF6QVVfeXFMTjlUUjFKb1h5dkFsLXZxZC15X1hlYjR1SGVldFJEeHZrTDk4aVgwa1JEZmZzMkhyUG1ISTNicDVKX1c5MmxIdjhxWnZGNDN1RTdURFA2azkzRWZ5RW5pUkpIWm1rMXJ2VW5YTjN2S25XTEF3R0h5cDU0MVE?oc=5",
-      "source": "CNBC",
-      "published_at": "2026-12-18T16:00:01+00:00",
-      "category": "제품·출시",
-      "first_seen_at": "2026-12-18T16:41:32.723534+00:00"
+      "title_ko": "앤쓰로픽의 AI 개발 속도 조절 의도와 월스트리트의 가속화 베팅 대충돌",
+      "title_en": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+      "link": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+      "source": "TechCrunch",
+      "published_at": "2026-12-18T20:48:26+00:00",
+      "category": "정책·규제",
+      "first_seen_at": "2026-12-18T20:57:31.683563+00:00"
     },
     {
-      "title_ko": "앤스로픽 CEO 아모다이, 미국 최고 부자 자수성가 여성 등극",
-      "title_en": "Anthropic's Daniela Amodei becomes the richest self-made woman in America",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVFVTT1BBeWdaMVF5NW5fM041dE0tSGVCSC1pRVN1eUtuZTNUX25nQ1R1d0ZiMmE3NTBzeThHLUJQNEtRV18zM0VXQ0hjaUstaklOYXlSdzNKVmM4eXY1azNjTldfeGNlVjkwbFNuREhuWnN3a1lfdG90NnloRWVsTXlxNjc1cFNrSllXajhxMzJocnk4b1JSX3ZkUTU4bHJTU3J6RzVQYnHSAa4BQVVfeXFMTW15blRCQ1lYWVJSalRDaEF2TzMxaER0ZTJ1T0RranpBVDZ5YkczTEl1MkZSMHF2RlZZR2pzLXZOOVF6bndCVEt0OWFRcl9rQnp0aGV1NmM5dndqUGNidlVfcWFFRnFxMmdYNk45dThsZGNSNU56dDlmTXNvRVRPMkx1RC1qZjZ2QkJPVDFtcjhWdVdfd2FmWWJadzdkSWNkNU91d2ttNDEwQzY1OHp3?oc=5",
-      "source": "CNBC",
-      "published_at": "2026-12-17T15:08:21+00:00",
-      "category": "기업·투자",
-      "first_seen_at": "2026-12-17T19:34:28.077317+00:00"
+      "title_ko": "구글 AI 연구진 사임, '인공지능 체르노빌' 경고하며 개발 속도 조절 촉구",
+      "title_en": "Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUDlLeE5pcXFvZ0NlbzB6NFBVVXhLRGlhTWs4Nl9VS0xKSHktdzgyS0pNRkNCb01ZVjJnT3Y3NTBDejdZemF2MERicy0tRXlUb1RwV1c1MmE2a1RsdXRNNGxBdXppenUwbjlhUWNVLXVpMS1ZaWpkMDJPaVFBekk3ZWF2UGZGNlBZazFhQVJYVlItZw?oc=5",
+      "source": "The Guardian",
+      "published_at": "2026-12-18T19:47:00+00:00",
+      "category": "기타",
+      "first_seen_at": "2026-12-18T20:57:31.683563+00:00"
     },
     {
-      "title_ko": "미스트랄, 중국 AI 주도권 도전할 저비용 오픈웨이트 모델 2종 공개",
-      "title_en": "Mistral Thinks Its New Open-Weight AI Models Are Cheap Enough to Leapfrog China’s",
-      "link": "https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/",
-      "source": "Wired",
-      "published_at": "2026-12-17T18:42:51+00:00",
-      "category": "제품·출시",
-      "first_seen_at": "2026-12-17T19:34:28.077317+00:00"
-    },
-    {
-      "title_ko": "구글·앤스로픽·OpenAI, 공화·민주당 법무장관 연합 소송 제기",
+      "title_ko": "구글·앤쓰로픽·OpenAI, 공화·민주당 소속주(AG)로부터 집단 소송 제기",
       "title_en": "Google, Anthropic, OpenAI sued by Republican, Democrat AGs",
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQdkZubWNnZzhyaHlHUkxaM1dzZnVqNzdyNUQtOVB5ZTJwOTVMSDYzazdxMVFYRXE3aGs1amQxZ0x1S3YyYmRQYURTWVhtXzBodjU0eW42OVo1VUtyRlVuRlJwQlg1OThXOWY1WFdQby1WMFQ2WE03dW92QTdQbjI5Y1d5d1BzTmhlU0dRM0NWMA?oc=5",
       "source": "The Hill",
@@ -48,13 +39,22 @@
       "first_seen_at": "2026-12-17T19:34:28.077317+00:00"
     },
     {
-      "title_ko": "미국 전역 주(State) 시스템 AI 사이버공격으로 보험·실업수당·급여 시스템 중단",
-      "title_en": "Artificial intelligence cyberattacks targeting state systems have disrupted a slew of core services nationwide, ranging from health insurance marketplaces to unemployment portals to payroll and budgeting systems.\n\nRead More at https://radiofreehubcity.com/2026/12/16/cyberattacks-hit-more-states-disrupting-key-services/",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQU2dBOVFtUkhtcVc5WExoOG5MZHJWNkNtZ3Vsbk05OUFRXzBtcUJYN2t5elFrQ3NWRm1Hdm4wTno4QUhUTDNfdU5mOUM3dkxfZzY0a0l4dGozM1RpQVliaXB5SXBtZHNMaUZZRjRsWUNRcUlnaTJ1TXp1cFdNWUpUbUFudUE4cWlpTUNEcTlHenhKQkZIWEp3RlVFSlI1bWFpRlNjWDVSODVwM3dEVF9ocEZjMHQ5N002NUNPZFJjN1ZZRkh5RGtLdE1WTTNFWllFR0hVTDVobGRJRHNyTVJCZA?oc=5",
-      "source": "Facebook",
-      "published_at": "2026-12-17T23:00:05+00:00",
-      "category": "보안",
+      "title_ko": "뉴즈위크, OpenAI를 모델 학습 데이터 저작권 침해 혐의로 고소",
+      "title_en": "Newsweek sues OpenAI, alleging copyright violations in training its models",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOck9yVUFDOWVhekJ5enlqZlhXTmRHS3hta2NGMWdMWVU2QTR4Zl9QVzVXMXUwb0hBVVZGaDJ2ZXYwLUEyLWZ3YWQxVFdiOWN4SWszcmcwZU1HOWRNZU4tZUs1UE5rU0k4Mkx0aGFDQnhITkI0VzhoUGx3dFVBMndSWlJOSWJWUENWbzUyTFNOWDA3UjJPazRXdDRDRENJV0hjZGZUY1FZanpIUUQ5UGpuUkFYUkR0Z3AxalHSAb8BQVVfeXFMT0plamZWMldkQ3lNOEIxX3dmNWRmSWZnbHY4X1FicU4ya2hVLWQ5aVVZZ0xtd3NUNlF0SllUS183MkJMeF9FaGtCNzh4ZldYOWhaQUo0aEpxOEhZM3g3eVgyZ0VqWWNIU01Oc3dlZUJWNWprNVp3cF96eDlFT1ByVVdPVTd6RnhiTFFVNlcyanFCYUdYOUJvcHY1LXNtd2dFbDQ4SXRUTWpwRDdnNEU2SERMQ0U5N3NCakdEZVlDTk0?oc=5",
+      "source": "Al Jazeera",
+      "published_at": "2026-12-17T21:48:19+00:00",
+      "category": "정책·규제",
       "first_seen_at": "2026-12-17T23:24:30.790504+00:00"
+    },
+    {
+      "title_ko": "구글, 경량형 AI 모델 '제미니 헬륨' 출시해 코딩 비용 절감 솔루션 제공",
+      "title_en": "Google launches Gemini Helium AI model that can cut coding costs",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA3WklGRE1VQUFuRFMxLS12WW93MUFVTGZjaFlkOENiRVlQZFNqQW9NbjV6Tm9QTlNWc3RwcU1idnI4Vkt5eDZKSmtic0hmcHUzWElvRkRvcmhUN0VXWjZRSXE4NDlHekhrVW9QRUp3WTlMRFN20gF6QVVfeXFMTjlUUjFKb1h5dkFsLXZxZC15X1hlYjR1SGVldFJEeHZrTDk4aVgwa1JEZmZzMkhyUG1ISTNicDVKX1c5MmxIdjhxWnZGNDN1RTdURFA2azkzRWZ5RW5pUkpIWm1rMXJ2VW5YTjN2S25XTEF3R0h5cDU0MVE?oc=5",
+      "source": "CNBC",
+      "published_at": "2026-12-18T16:00:01+00:00",
+      "category": "제품·출시",
+      "first_seen_at": "2026-12-18T16:41:32.723534+00:00"
     },
     {
       "title_ko": "OpenAI, ChatGPT에 실시간 영상 채팅 기능 추가",
