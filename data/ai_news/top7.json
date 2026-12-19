@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T11:50:41.261973+00:00",
+  "generated_at": "2026-12-19T16:40:37.041775+00:00",
   "method": "llm",
   "items": [
     {
@@ -12,25 +12,16 @@
       "first_seen_at": "2026-12-19T11:50:30.188977+00:00"
     },
     {
-      "title_ko": "구글 AI 연구자 사임, '인공지능 체르노빌' 경고하며 개발 속도 조절 촉구",
-      "title_en": "Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUDlLeE5pcXFvZ0NlbzB6NFBVVXhLRGlhTWs4Nl9VS0xKSHktdzgyS0pNRkNCb01ZVjJnT3Y3NTBDejdZemF2MERicy0tRXlUb1RwV1c1MmE2a1RsdXRNNGxBdXppenUwbjlhUWNVLXVpMS1ZaWpkMDJPaVFBekk3ZWF2UGZGNlBZazFhQVJYVlItZw?oc=5",
+      "title_ko": "구글 딥마인드 연구원 닐 난다 사직, 'AI 체르노빌' 경고하며 개발 속도 조절 촉구",
+      "title_en": "I’m resigning from Google DeepMind. We must slow AI development – now | Neel Nanda",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPMS03eEV3YUpQYnRGNDJ2cGh2bWVrNllpamdod19tWUZSZUNjUUtmc2YyWi1RX3BMSlpWVF9jOUEtSzZuZUlCV09OY3cwN3poRC1CNjdqYTV4ZTF4RWhfbTNUNTNnWGVIVXc3MFBYWmxRQ3FwOUh1bWxCbFVVNC1UcjdOR2NrRmE0VEl5bw?oc=5",
       "source": "The Guardian",
-      "published_at": "2026-12-18T19:47:00+00:00",
-      "category": "기업·투자",
-      "first_seen_at": "2026-12-18T20:57:31.683563+00:00"
+      "published_at": "2026-12-18T22:22:00+00:00",
+      "category": "기타",
+      "first_seen_at": "2026-12-19T16:40:22.651060+00:00"
     },
     {
-      "title_ko": "앤스로픽은 AI 개발 속도 조절 주장, 월스트리트는 가속화에 베팅",
-      "title_en": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
-      "link": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
-      "source": "TechCrunch",
-      "published_at": "2026-12-18T20:48:26+00:00",
-      "category": "기업·투자",
-      "first_seen_at": "2026-12-18T20:57:31.683563+00:00"
-    },
-    {
-      "title_ko": "구글, 경량 AI 모델 '제미니 헬륨' 출시해 코딩 비용 절감",
+      "title_ko": "구글, 경량형 AI 모델 제미니 헬륨 출시로 코딩 비용 감축",
       "title_en": "Google launches Gemini Helium AI model that can cut coding costs",
       "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA3WklGRE1VQUFuRFMxLS12WW93MUFVTGZjaFlkOENiRVlQZFNqQW9NbjV6Tm9QTlNWc3RwcU1idnI4Vkt5eDZKSmtic0hmcHUzWElvRkRvcmhUN0VXWjZRSXE4NDlHekhrVW9QRUp3WTlMRFN20gF6QVVfeXFMTjlUUjFKb1h5dkFsLXZxZC15X1hlYjR1SGVldFJEeHZrTDk4aVgwa1JEZmZzMkhyUG1ISTNicDVKX1c5MmxIdjhxWnZGNDN1RTdURFA2azkzRWZ5RW5pUkpIWm1rMXJ2VW5YTjN2S25XTEF3R0h5cDU0MVE?oc=5",
       "source": "CNBC",
@@ -39,16 +30,25 @@
       "first_seen_at": "2026-12-18T16:41:32.723534+00:00"
     },
     {
-      "title_ko": "앤스로픽, 생물학 '추측' 검증을 위해 1억 달러 규모 그랜트 프로그램 출범",
-      "title_en": "Anthropic offers $100 million in grants to help prove hundreds of biological 'conjectures'",
-      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQaHlrZks0Q3NzSHo2VENPTDhqc1J1cDQxV1Fjbkp2d0VVOERxXzZMZUlUeDBSNko3d1hrWTY5bXZaOGFQeWhyMlpqUDQtNFR4aXdxaHJNQ2RMcGdJdnh1Vk51YXhHSzVLdWJBTmZvYWZLSklpa0UwTFBjdXZuc2VGTFU5LXZUWW1MMDBiTFRIRjlBZmd6N1NpaTFmYjdIM0ZSZ3VfYjJNU29oUDlUSGRuLXdHOUNwc0ZyU3l3eU1lN2RxSldBS1RPbTN0WmRCdG1HQUZjQ2x0enEySnpKVlU3WWcxZlJqQjE0c1hJ?oc=5",
-      "source": "Le Monde.fr",
-      "published_at": "2026-12-18T06:33:12+00:00",
+      "title_ko": "앤스로픽, 클로드가 발견한 수천 개 생물학 '발견' 검증 위해 과학자들에 호소",
+      "title_en": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+      "source": "The Verge",
+      "published_at": "2026-12-18T13:00:03+00:00",
       "category": "연구·기술",
-      "first_seen_at": "2026-12-18T10:58:11.305319+00:00"
+      "first_seen_at": "2026-12-18T16:41:32.723534+00:00"
     },
     {
-      "title_ko": "백악관, 인공지능 국가 정책 프레임워크 수립하는 행정명령 발표",
+      "title_ko": "앤스로픽, AI 생성 생물학 연구 검증 위해 1억 달러 규모 그랜트 프로그램 출범",
+      "title_en": "Anthropic offers $100m in grants to test AI-generated biology",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB1M01pbWVpYWM4YnlPZUstbjQ3WHpkSFRqcTU0UUlveS1NbUg3aEx4VXVLUlJFMXJGSjEtWjk4OW00SXliRlRybEtpZHdvOFYxajZqY3I0RnBweTg?oc=5",
+      "source": "BBC",
+      "published_at": "2026-12-18T03:17:44+00:00",
+      "category": "기업·투자",
+      "first_seen_at": "2026-12-18T04:27:44.254651+00:00"
+    },
+    {
+      "title_ko": "백악관, 인공지능 국가 정책 프레임워크 수립 행정명령 발표",
       "title_en": "White House Issues Executive Order Establishing A National Policy Framework For Artificial Intelligence And Signaling A Strategy To Preempt Conflicting State Laws",
       "link": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxPRGVtLTBISmVYeUdNTkdpZUE0NmZaRE8xWVpkUXdYc3Boc09wUDNqSE8xTmxpX1kzSnpQekZ5SDhxelVLeDQ4X3hVa3dRS3hxZjdseTBaNUduLWduaWJmY3FWMVppRWxWZi1TcTBaTmcydkZRT3l3WDFNcmR6dDZmeVV1ajdUdjB3QmI2a1dtM1J2ejVsNjNyZUs5M0VDVzRrYll2enFpaXlpaW9BSk1ObVFhSTc0TDByNVBfdjFVTjZ2LVZnSTRIdW16Z3hWWGlGRTZHYTJBYng1UUNtcWxqUVNvd0ZncGJjNllEMmxpbS13cFlGakNkUmJ2UHIwN0wyR3JkbUdFUjNHT0JmRVVxY184R3BoME5rVWRHT3d0QU5KdVZxWUJyWFh4cVBoRldwaXBmLTBwYzJjbUg3MEVPa2hBNV95dFBI?oc=5",
       "source": "Legal 500",
@@ -57,13 +57,13 @@
       "first_seen_at": "2026-12-18T16:41:32.723534+00:00"
     },
     {
-      "title_ko": "뉴즈위크, OpenAI를 모델 학습 저작권 침해로 고소",
-      "title_en": "Newsweek sues OpenAI, alleging copyright violations in training its models",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOck9yVUFDOWVhekJ5enlqZlhXTmRHS3hta2NGMWdMWVU2QTR4Zl9QVzVXMXUwb0hBVVZGaDJ2ZXYwLUEyLWZ3YWQxVFdiOWN4SWszcmcwZU1HOWRNZU4tZUs1UE5rU0k4Mkx0aGFDQnhITkI0VzhoUGx3dFVBMndSWlJOSWJWUENWbzUyTFNOWDA3UjJPazRXdDRDRENJV0hjZGZUY1FZanpIUUQ5UGpuUkFYUkR0Z3AxalHSAb8BQVVfeXFMT0plamZWMldkQ3lNOEIxX3dmNWRmSWZnbHY4X1FicU4ya2hVLWQ5aVVZZ0xtd3NUNlF0SllUS183MkJMeF9FaGtCNzh4ZldYOWhaQUo0aEpxOEhZM3g3eVgyZ0VqWWNIU01Oc3dlZUJWNWprNVp3cF96eDlFT1ByVVdPVTd6RnhiTFFVNlcyanFCYUdYOUJvcHY1LXNtd2dFbDQ4SXRUTWpwRDdnNEU2SERMQ0U5N3NCakdEZVlDTk0?oc=5",
-      "source": "Al Jazeera",
-      "published_at": "2026-12-17T21:48:19+00:00",
-      "category": "보안",
-      "first_seen_at": "2026-12-17T23:24:30.790504+00:00"
+      "title_ko": "일리노이주의 국가 최고 수준 AI 규제안 1월 1일부터 시행",
+      "title_en": "Illinois’ nation-leading AI regulations take effect Jan. 1",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPdG91OE9xLUNmOHNvb09DZ3I2RUJfY1pyS1JCNGM3a2dBc1dYb1hTTUNBQU1pelZNTXNWMEFsYVF4TDdjekpsX2ZnUVRHRUpUM0tJWlppcWNUcnY4SFRsUk8wM3dKWFJNanhaal9NX0NVY0J4RVpDNWFkMGJuNEdMSk83NGp5T010clJiUWREYUlwenVjc0HSAaoBQVVfeXFMUDNwd0FiNWIwbHVPbDRZUE5tTG5tYk1CUGVuRjhrZ3FWeE9IQWtDYTlRQngwbmdpZS1oOEpkSWxVU3JlX1lqcjhFdEpTQkk1bEVoZFZiSnF1OUQ5YTF2YnJGazBoQUVId3BqN3JkeklSN0h3NjFyYjNHY1J6Zk9peXI1QjVPWGdlUFlTOTFhTVZuM3hEeU5LOUJJQmw0RXg5TVl4bmU4NER2Wnc?oc=5",
+      "source": "WAND",
+      "published_at": "2026-12-18T00:25:00+00:00",
+      "category": "정책·규제",
+      "first_seen_at": "2026-12-18T04:27:44.254651+00:00"
     }
   ]
 }
