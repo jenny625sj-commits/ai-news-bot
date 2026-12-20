@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T04:02:12.342106+00:00",
+  "generated_at": "2026-12-20T10:38:01.884162+00:00",
   "method": "llm",
   "items": [
     {
@@ -12,7 +12,7 @@
       "first_seen_at": "2026-12-19T11:50:30.188977+00:00"
     },
     {
-      "title_ko": "구글 딥마인드 연구원 닐 난다, AI 개발 속도 조절 촉구하며 사직",
+      "title_ko": "구글 딥마인드 연구원 사직, \"AI 개발 속도 늦춰야\"며 경고",
       "title_en": "I’m resigning from Google DeepMind. We must slow AI development – now | Neel Nanda",
       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPMS03eEV3YUpQYnRGNDJ2cGh2bWVrNllpamdod19tWUZSZUNjUUtmc2YyWi1RX3BMSlpWVF9jOUEtSzZuZUlCV09OY3cwN3poRC1CNjdqYTV4ZTF4RWhfbTNUNTNnWGVIVXc3MFBYWmxRQ3FwOUh1bWxCbFVVNC1UcjdOR2NrRmE0VEl5bw?oc=5",
       "source": "The Guardian",
@@ -21,25 +21,16 @@
       "first_seen_at": "2026-12-19T16:40:22.651060+00:00"
     },
     {
-      "title_ko": "구글, 경량형 AI 모델 제미니 헬륨 출시로 코딩 비용 절감",
-      "title_en": "Google launches Gemini Helium AI model that can cut coding costs",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA3WklGRE1VQUFuRFMxLS12WW93MUFVTGZjaFlkOENiRVlQZFNqQW9NbjV6Tm9QTlNWc3RwcU1idnI4Vkt5eDZKSmtic0hmcHUzWElvRkRvcmhUN0VXWjZRSXE4NDlHekhrVW9QRUp3WTlMRFN20gF6QVVfeXFMTjlUUjFKb1h5dkFsLXZxZC15X1hlYjR1SGVldFJEeHZrTDk4aVgwa1JEZmZzMkhyUG1ISTNicDVKX1c5MmxIdjhxWnZGNDN1RTdURFA2azkzRWZ5RW5pUkpIWm1rMXJ2VW5YTjN2S25XTEF3R0h5cDU0MVE?oc=5",
-      "source": "CNBC",
-      "published_at": "2026-12-18T16:00:01+00:00",
-      "category": "제품·출시",
-      "first_seen_at": "2026-12-18T16:41:32.723534+00:00"
+      "title_ko": "4.5조 달러 규모의 시장 논쟁: AI 산업 기로에 선다",
+      "title_en": "AI Breather or Bust? A $4.5 Trillion Debate Looms Over Market",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZUpmRS1SSkcyQ3lZcVd5T3NULTZ3ZkVYM0FlTV9vSGxVWjdEeWF5N2k1OHRCRHhwekJjOG1vb0dIckRSQUpjbEIzQ0RXY0pzTnNxemF5Nl9tRDl6SnprcW5qLWNQLUdHNXJ6Nmtyek9kZzRGdHBVVnFkanNza0gzT3p5VGs5Q2tRYk83Mi1XZHFVRGliMWM4a25JbVZTRy13VkJqalZaT3VIRGd1dUtF?oc=5",
+      "source": "Bloomberg",
+      "published_at": "2026-12-19T14:00:00+00:00",
+      "category": "기업·투자",
+      "first_seen_at": "2026-12-19T16:40:22.651060+00:00"
     },
     {
-      "title_ko": "전직 직원들, 오픈AI·앤스로픽이 안전보다 승리 우선했다고 증언",
-      "title_en": "Former employees say OpenAI and Anthropic prioritized winning over safety",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObVRwNFJPTzZWeU1KTnp0MXJuZm5ibWJHQnloQlR2S0Z1d19pQ1pzelY5WHRlLXR1elRpblU3THdzM1d0bXJxSWlnVmdIREkzeGlXU1Jsb2ZKVk02bEJnWmRhc2tFSElaT1Y1amRmN01oSHVUY2twR1JwckcwVHRwXzlNcUhwNnNoUWRvZVBkWC1Td01hRGJCZg?oc=5",
-      "source": "NPR",
-      "published_at": "2026-12-19T10:00:00+00:00",
-      "category": "보안",
-      "first_seen_at": "2026-12-19T11:50:30.188977+00:00"
-    },
-    {
-      "title_ko": "뉴저지 주지사, 긴급 차단 기능과 책임성 중시한 AI 안전 프레임워크 발표",
+      "title_ko": "뉴저지 주지사, 긴급 셧다운 기능 포함한 AI 안전 프레임워크 공개",
       "title_en": "New Jersey governor unveils AI safety framework with focus on emergency shutdowns, accountability",
       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVXNKNy1RRWtReldZczdXRHJUZkxSU2dCdmwyN3dtSWtkOEhFWXBaRlhWa1VMN3kwa2pzdkQwc3VuSk4zNTdTTlFWUERQTUlhUU9hcHYtcnREWS03YmUzMzBFQmNNY1E3Z28zT3VoSlVMOWNvM3E2eVlsSGttZThDU0tSN1RJaGZ5QnlETFVGM1FFd3JfeEZIcFYwdGFjb21ZMkhmUjQtaGEzWDRGT1QwdjJTYjloTnJCbU9fVg?oc=5",
       "source": "StateScoop",
@@ -48,7 +39,7 @@
       "first_seen_at": "2026-12-18T20:57:31.683563+00:00"
     },
     {
-      "title_ko": "앤스로픽, 과학자들에게 클로드가 발견한 수천 개 생물학 '가설' 검증 요청",
+      "title_ko": "앤스로픽, 클로드가 발견한 수천 개 생물학 '발견'을 과학자들에게 검증 요청",
       "title_en": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
       "source": "The Verge",
@@ -57,13 +48,22 @@
       "first_seen_at": "2026-12-18T16:41:32.723534+00:00"
     },
     {
-      "title_ko": "2026년 AI의 격변: 무단 작동 에이전트, 미중 기술 경쟁 심화, 엔비디아 스캔들",
-      "title_en": "AI’s Turbulent 2026: Rogue Agents, an Intensifying US-China Tech Race and Nvidia’s Scandal",
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNUjVRMEI0aTdVS01NdnpUM2NVMXdXbjdlc0c0Y2NCTjhZWkFjTXVtOU53MmFZYlZyUG9WeVY4OGRodHVuVzV5M0x5SFBXempwT1ZnYkRkX1RJUXdid090ZTFjdlN2b0FsSUdEZFpscS16NHBfQVNuTFM2U3VwT181cmNrOFhVZWNFWTkwOFV0Q0dzNVRmRzAzdlo5R09YZ19yOEVHMDB6ay0walhlWmF0LS1nbjhOZFl3bzJ2ZnhLaE5ZWWN1MEJoX2ExUGlySXRieGZ3YTIybGZHNzg?oc=5",
-      "source": "U.S. News & World Report",
-      "published_at": "2026-12-18T15:59:51+00:00",
+      "title_ko": "엔비디아, AI GPU 임차인 추적 의무화...중국 우회 접속 차단 나서",
+      "title_en": "Nvidia’s new rules force AI clouds to track who really rents their AI GPUs — move targets Chinese remote access, risks shipment delays",
+      "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQcEZLN2hYdFYwLXFpZkRwdGtoV3VhUVhrT2VaXzlvSXVySFNYV2dkZFVsRUI3SmR5ek5Kd0NnVzdzd1FyUUJWZndfYzEyV1djSU1NR296cjdYSWgwWS0wenZ2dUJyZkl4MU16Tk1uakhzc2RiVGJTWUllZTRZMktPUFNmR2I2dXJBd1l0UXYyRWthdXZiTkxBRlhOamJteHp5U1VGWmplQ2h1bm4yOWNLQy16eDgxT0ZlNVlhMWNTTC0tUUM4UkFUX2RfekxuX3BYRVMwbHZaLUFzU19USzhlaXh5WGxxSWRwYlQ3Z01YeDBKOE1BR2pVRnIwZ0k5OTVFOTRJdEx4ZHNkMExzcmFKNDR0ZGp4UTU2a0I1aERtX2hBTDA?oc=5",
+      "source": "Tom's Hardware",
+      "published_at": "2026-12-19T15:50:00+00:00",
+      "category": "정책·규제",
+      "first_seen_at": "2026-12-19T20:04:28.651360+00:00"
+    },
+    {
+      "title_ko": "전직 직원들 증언: 오픈AI와 앤스로픽, 안전성보다 경쟁 승리 우선",
+      "title_en": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObVRwNFJPTzZWeU1KTnp0MXJuZm5ibWJHQnloQlR2S0Z1d19pQ1pzelY5WHRlLXR1elRpblU3THdzM1d0bXJxSWlnVmdIREkzeGlXU1Jsb2ZKVk02bEJnWmRhc2tFSElaT1Y1amRmN01oSHVUY2twR1JwckcwVHRwXzlNcUhwNnNoUWRvZVBkWC1Td01hRGJCZg?oc=5",
+      "source": "NPR",
+      "published_at": "2026-12-19T10:00:00+00:00",
       "category": "기타",
-      "first_seen_at": "2026-12-18T16:41:32.723534+00:00"
+      "first_seen_at": "2026-12-19T11:50:30.188977+00:00"
     }
   ]
 }
