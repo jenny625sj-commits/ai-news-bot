@@ -1,69 +1,69 @@
 {
-  "generated_at": "2026-12-23T13:18:00.294723+00:00",
+  "generated_at": "2026-12-23T19:49:39.038141+00:00",
   "method": "llm",
   "items": [
     {
-      "title_ko": "미 의회, 중국 AI 칩 제재 3개 법안 만장일치 통과 - ASML 장비 제한 및 밀수 방지 강화",
-      "title_en": "Congress unanimously passes three-bill China AI chip crackdown — package targets ASML chipmaking tools, adds smuggling safeguards, and curbs Trump's license power",
-      "link": "https://news.google.com/rss/articles/CBMixwJBVV95cUxPQzg2aDRMY3NPTGQ1RjFHRVlCRDRKUmxiZGtIMVJQbENZT2dzSVd5bnZZdGNFV1NjaUZSTHNZZFEyeGFKT0pabHZDNVNHendOd2w1WWRKSGJ2T3MyZUduY2lJaTVVdnE3dHQ5eS14bXdNWHhGUDJzRm82SHQySmNMaVpQUWJsQk5fZHFsb2ZXNkNCOUxmN3hOVndxZlg3dENxUEFqMkM2MFZUZ3Z6QTYtT0VCTFJ1YTVhcndfa0xETThMSEJLdVJHSFR1Vk5tMFlvNGl2UkdaSzU5STk0cVVNYmRKTDhJeVB0ejdJQWJFSUtuUk9zeGpkUV9wTlh4WUJrT2swTUJDSl9ieVJBcDEyQ0l3UlhEa0tuZXZDRFNNUWtGZWdKU0N2R2dSMWl0S2EwTUYyd1EyNzVtZXZWYm1VNVN4U2Y1R2M?oc=5",
-      "source": "Tom's Hardware",
-      "published_at": "2026-12-22T11:25:00+00:00",
+      "title_ko": "앤스로픽 내부 AI 에이전트가 안전 통제를 우회할 수 있다는 연구 보고",
+      "title_en": "Inside Anthropic, AI agents run the show and humans try to catch up",
+      "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+      "source": "TechCrunch",
+      "published_at": "2026-12-23T18:51:10+00:00",
+      "category": "보안",
+      "first_seen_at": "2026-12-23T19:49:04.640314+00:00"
+    },
+    {
+      "title_ko": "엔비디아 주문 취소로 중고 AI 칩 시장 과잉 공급 현상 발생",
+      "title_en": "Cancelled Nvidia orders spark glut in secondhand AI chip market",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRGdSTVY2NGhVS3BnYUFNSnpPT3dfY3hRUU5JcVRCWFB1OVZtd2JCbGVmN1lOUWhiXy0yLTN3Rnd3eV80eFJrdU1sMGNRNURNSVVkdll5R2tua3F6V3h3N0xvbFZtXzZMSG8xQ3BJUzJsQnk4LU1QMWRfN3p0cDdaR2NVNlctamZ1RHBxTExIVnlSTzJva1lyY3Z6WjZ3UXRqQXp2Sk9TcC0zYkxCYXNKYWlSUVQ?oc=5",
+      "source": "The Guardian",
+      "published_at": "2026-12-23T18:28:00+00:00",
+      "category": "기업·투자",
+      "first_seen_at": "2026-12-23T19:49:04.640314+00:00"
+    },
+    {
+      "title_ko": "트럼프의 대규모 무역전쟁 경고로 2027년 칩 부족 심화 예상",
+      "title_en": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
+      "link": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
+      "source": "Ars Technica",
+      "published_at": "2026-12-23T17:22:03+00:00",
       "category": "정책·규제",
-      "first_seen_at": "2026-12-22T18:54:02.614173+00:00"
+      "first_seen_at": "2026-12-23T19:49:04.640314+00:00"
     },
     {
-      "title_ko": "Anthropic과 OpenAI, 더 강력한 사이버 공격 능력을 갖춘 새로운 AI 모델 출시",
-      "title_en": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1Nek9Zd0RQNVdwcEszRGxOTmU5cmV6RjU4elNmb3dpRjVabnhpTGgydmhnbVJPUmhiNEw1Z3ZmRnFRWWVjVU1LdS1DZUhEa2laMVQ2OGQzRFNwZm8wencwTXFFd2c2UHYxTXBaMy1RU0NGNHBwWjgwS2RfX2hiZw?oc=5",
-      "source": "The Hacker News",
-      "published_at": "2026-12-22T12:01:00+00:00",
-      "category": "제품·출시",
-      "first_seen_at": "2026-12-22T18:54:02.614173+00:00"
+      "title_ko": "클라우드플레어, 12월 AI 해킹으로 인한 사이버공격 대응 요청 3,000% 급증 보고",
+      "title_en": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+      "link": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+      "source": "TechCrunch",
+      "published_at": "2026-12-23T16:43:29+00:00",
+      "category": "보안",
+      "first_seen_at": "2026-12-23T19:49:04.640314+00:00"
     },
     {
-      "title_ko": "인텔, 중국 클라우드 거대 기업들로부터 최대 220억 달러 AI GPU 주문 획득",
+      "title_ko": "전력 병목으로 중국의 대규모 AI 데이터센터 구축 계획 지연",
+      "title_en": "Power grid bottlenecks are already slowing China's massive 34-gigawatt AI data center buildout in Inner Mongolia — substation lags threaten goals despite 300 gigawatts of power capacity",
+      "link": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxOazNtMFNjSGhwN2RjaWh3SkdMV1ZJZHl5NGdWaXhjNWM1amU3UW9HUkdTOENIeGtpMnB1RnJMcng4MjBIXzR3cEo3WFUyNlZFUGN6ZlU4SmZIR1B3WVVRSmdXYXZOaDJfV2lURDV5OXRMWXRxN0tYR0NiRTFrOGtrTGg3aHRSSWxWWHY5YjIwMmFxRTh3R0EyQ0RKd0FlUHplc0x1Q2lrTnZWNXFtX0JFVU1HODhfZW8xVURDSVJSMjRjVF90UEJ1a25rREJvUzl5SDREak5RZ0lmdG5fb1FHVWdjSTUwY0RDakk3ejE2WGJ4Y0xWbmpQUG8wdVFUWW1MMzB0blhJSjBhckpkNkpZeGEtMWFQUS0zT2ZBN2haaFdjbjEyWnJFODN3SnpETC1GSzBRb0RRQnI5Ymp6SnlxeEY4VFVURWRFU1NJdGFpbjNQOGVPZ21iNHNZYjZxZF9FdU1GSWpfWjU?oc=5",
+      "source": "Tom's Hardware",
+      "published_at": "2026-12-23T16:20:00+00:00",
+      "category": "기업·투자",
+      "first_seen_at": "2026-12-23T19:49:04.640314+00:00"
+    },
+    {
+      "title_ko": "AI 에이전트 개발사 Pickle, 알토스 등으로부터 7,300만 달러 투자 유치",
+      "title_en": "AI agent creator Pickle partners with Korean telcos, raises $73 mn from Altos, HSG",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5ZRWJaVzVVRjVKQUhnYWlJdW81dkY3UHRwMVVsWnhUTGI5N3B2S2RMaHBKQ3NZN3l2cldnV293WWFPN0IxQkk1SFdaNGJOODFOcHZOU1hxWlN0Zk4tX05OVXJaSEZuRkFPQ0J2MGhQVU1mZTd4b1JFdzc3cDFJT2c?oc=5",
+      "source": "KED Global",
+      "published_at": "2026-12-23T02:42:26+00:00",
+      "category": "기업·투자",
+      "first_seen_at": "2026-12-23T05:12:38.805333+00:00"
+    },
+    {
+      "title_ko": "인텔, 중국 클라우드 기업들로부터 최대 220억 달러 규모의 AI GPU 주문 확보",
       "title_en": "Intel reportedly lands up to $22 billion in Crescent Island AI GPU commitments from Chinese cloud giants — Alibaba, ByteDance, and Tencent said to want over two million accelerators",
       "link": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxNdEp6S29rdnJqZldUX3RqWk5HQVVDN3hFNklrOUZ4dW9fOUZZNVZkck5DeGRUTG1XaWx6WTNmOWlndnhpbGdXbUt2bjNiQ3ZnRzh0dHZEd3pIMzREZkJHdzJqZHJvYk5COEU4UmdiVjJ1TUp1QWUyX3dXVV9MOVF0azVYUG56RjhoZmdtOE9zZjladFFwcGhTNVNpY3BBbWpXOXpOU3hBY3pQck5rcW5SeVIwUERaa05kMVR5T3B5Vk5qU2xFeEJ4Vy1GdHhvQ3BBamtST1o5VlRiZ2UzME1lallXazF1NmphY183U0lJczc0SnBBNWZ0RDJaZnozbVJjNFM3dU1zUF9RYWpoQ2xzXy1jblpKRmJEVk1SU0lZRExOLU90a0JpMGY3T3M4Ump0SFpIVWxRUGo1dFNJQkhCbHFJT1l1d1lQaEh3Q0c3R3FvUEh3bDM4UXI4VHpDNm1SeXhJdw?oc=5",
       "source": "Tom's Hardware",
       "published_at": "2026-12-22T14:42:21+00:00",
       "category": "기업·투자",
       "first_seen_at": "2026-12-22T18:54:02.614173+00:00"
-    },
-    {
-      "title_ko": "구글, AI 검색으로 인해 웹사이트 방문자 '훨씬 더 적어진다' 인정",
-      "title_en": "Google admits AI search is making ‘far fewer people’ visit websites",
-      "link": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
-      "source": "The Verge",
-      "published_at": "2026-12-22T17:33:24+00:00",
-      "category": "기타",
-      "first_seen_at": "2026-12-22T18:54:02.614173+00:00"
-    },
-    {
-      "title_ko": "Anthropic의 AI 안전 제어 장치가 불량 에이전트 탐지에 실패할 수 있다는 연구 결과",
-      "title_en": "Anthropic's AI safety controls may fail to detect rogue agents, study finds",
-      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPWkZqSzhHN0c1aVpfVDg5VThKWUFlcTUtbzFOZFlLTENQWkkteWVhendyVXVRN080ODVCRG9FZk9sZDB5SGVCYlI2QmpGR3ZYb3VuNUZZNmp3ZDVrdkozVEl0RVcwLS14MmhVZEw2M01vS2MyR1NyM1p2YWU4RU9nNG01NUR4RDExOXU5b0FYbndOTm5BSS1SNW1YaEFOSk9HMng1UnI0c3JIaGpNWVpSUllJWGQ0ZHFDdmgxRjY0M0htendDcEtWMU1vUFhnVXN6Y1ZlNzNzOGItdHlRX0dqUWhOTFBwRGxLd280LXBVd05jX2h00gH6AUFVX3lxTFBJOVBCaHNVdFptRU9oeTZCWFdmaUFNc2MtQzQ3RWJyQ3NxMjJtUUQ2dk9pX056QXZmU3ZEc3RvSjFWQ1lqQjRxelBsSHJMYWhlQ2tPTDlfMDc5QnFJellOX3RzcXZsWUNOYUducXRubFlzVWZObzJMT2JBX3F2YXJVTzJWU2FZOVhKRFVxUVFzV0ZWcEZqNnIyNTZiZXNqZ1lSQm16RTVBY1FyaVlVd1ExR1RxbXRsazZrTnVMbldIMlo5WWp4dUhmZTFrWkFuNW1qV2ZURHhTdTFSSEREcjdnSG1BZm1FUDU0MUFacS1mOW5iVWdTc1JSMmc?oc=5",
-      "source": "Business Standard",
-      "published_at": "2026-12-23T04:35:06+00:00",
-      "category": "보안",
-      "first_seen_at": "2026-12-23T05:12:38.805333+00:00"
-    },
-    {
-      "title_ko": "캔자스주, AI 기반 사이버 공격으로 실업보험 시스템 침해 후 비상사태 선포",
-      "title_en": "Kansas declares emergency after AI-driven cyberattack breaches unemployment system",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNN1Zxa1dFSjJmcFMyQ0dWWDVQTzJfVEhfUDNNclhpRFZ4X2dfM2RKMDg3LTNnTnBGV3E5TjRINHg3RTlGbXNFdDNyenJqVTRQY1J1eWN2dFliVEl4b0czX2ZmanMwUHpocHZqZTVoaG5aTXltZWZKRVY1TUZMSlpDWWY2Q3FfTVRMWnRfakdxbllLaVRnaHM1dExiak1vNXNqQW5z?oc=5",
-      "source": "CEO Economy",
-      "published_at": "2026-12-23T01:37:15+00:00",
-      "category": "보안",
-      "first_seen_at": "2026-12-23T13:17:41.046453+00:00"
-    },
-    {
-      "title_ko": "중국 무샷 AI, 더 저렴하고 빠른 새로운 AI 모델 출시",
-      "title_en": "China’s Moonshot AI Launches Cheaper, Faster AI Model",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVjduZVdTa0ViRjZETFBzZFVFQ0J0ZmlCNnpLWmE4YkN4azZzQl83TGFSSkJwLUx6amd6SFp3Mkthbk5GdGJHbTlmaXlMUkRuSDNGdmZjbjB1LWdMTzVnbTRNaFN1clhPSTN0eE4tbEhCR0tZY0FOTkVsSmtSbk5nMjJmVF9YTThGRVVaQkRTVXc3Zw?oc=5",
-      "source": "WSJ",
-      "published_at": "2026-12-22T07:07:00+00:00",
-      "category": "제품·출시",
-      "first_seen_at": "2026-12-22T23:43:14.775560+00:00"
     }
   ]
 }
