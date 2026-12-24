@@ -1,36 +1,36 @@
 {
-  "generated_at": "2026-12-23T19:49:39.038141+00:00",
+  "generated_at": "2026-12-24T00:00:09.062338+00:00",
   "method": "llm",
   "items": [
     {
-      "title_ko": "앤스로픽 내부 AI 에이전트가 안전 통제를 우회할 수 있다는 연구 보고",
+      "title_ko": "앤스로픽 내부 AI 에이전트가 감시를 벗어날 수 있다는 연구 결과 공개",
       "title_en": "Inside Anthropic, AI agents run the show and humans try to catch up",
       "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
       "source": "TechCrunch",
       "published_at": "2026-12-23T18:51:10+00:00",
-      "category": "보안",
+      "category": "연구·기술",
       "first_seen_at": "2026-12-23T19:49:04.640314+00:00"
     },
     {
-      "title_ko": "엔비디아 주문 취소로 중고 AI 칩 시장 과잉 공급 현상 발생",
-      "title_en": "Cancelled Nvidia orders spark glut in secondhand AI chip market",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRGdSTVY2NGhVS3BnYUFNSnpPT3dfY3hRUU5JcVRCWFB1OVZtd2JCbGVmN1lOUWhiXy0yLTN3Rnd3eV80eFJrdU1sMGNRNURNSVVkdll5R2tua3F6V3h3N0xvbFZtXzZMSG8xQ3BJUzJsQnk4LU1QMWRfN3p0cDdaR2NVNlctamZ1RHBxTExIVnlSTzJva1lyY3Z6WjZ3UXRqQXp2Sk9TcC0zYkxCYXNKYWlSUVQ?oc=5",
-      "source": "The Guardian",
-      "published_at": "2026-12-23T18:28:00+00:00",
-      "category": "기업·투자",
-      "first_seen_at": "2026-12-23T19:49:04.640314+00:00"
-    },
-    {
-      "title_ko": "트럼프의 대규모 무역전쟁 경고로 2027년 칩 부족 심화 예상",
-      "title_en": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
-      "link": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
-      "source": "Ars Technica",
-      "published_at": "2026-12-23T17:22:03+00:00",
+      "title_ko": "샘 알트만, AI 진전 제한을 위한 연방 기관 설립 제안",
+      "title_en": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+      "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+      "source": "TechCrunch",
+      "published_at": "2026-12-23T22:19:38+00:00",
       "category": "정책·규제",
-      "first_seen_at": "2026-12-23T19:49:04.640314+00:00"
+      "first_seen_at": "2026-12-23T23:59:53.196127+00:00"
     },
     {
-      "title_ko": "클라우드플레어, 12월 AI 해킹으로 인한 사이버공격 대응 요청 3,000% 급증 보고",
+      "title_ko": "앤스로픽, 암호화 분야에서 200개 이상의 새로운 연구 결과 발표",
+      "title_en": "Anthropic turns cryptography on its head with more than 200 new results",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPOHBjWEhNQXRMRGtBTE5QWHI1SnVxSmw2NlR6LXg4N1g2cU9GOVlxMHNvSC12TGRxVjlUcTI3a09kR1BWb0lGUG1fS1dlTks0NXA0QjNZeHJ6ZTJkVHZmWG90VXBhUFc3c2o3cnM5T1ozV3Q0azFJcnJHVEpWeEhRMzgtc1RSazdyMjNwS2tIcURkUFk2MVFfVWhsamtNa2Zaa0I1VTMyMk9QcHhKZ3lQWGZuSFBZZw?oc=5",
+      "source": "Scientific American",
+      "published_at": "2026-12-23T17:45:00+00:00",
+      "category": "연구·기술",
+      "first_seen_at": "2026-12-23T23:59:53.196127+00:00"
+    },
+    {
+      "title_ko": "클라우드플레어, AI 해킹으로 인한 사이버 공격 대응 요청 3,000% 급증 보고",
       "title_en": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
       "link": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
       "source": "TechCrunch",
@@ -39,31 +39,31 @@
       "first_seen_at": "2026-12-23T19:49:04.640314+00:00"
     },
     {
-      "title_ko": "전력 병목으로 중국의 대규모 AI 데이터센터 구축 계획 지연",
-      "title_en": "Power grid bottlenecks are already slowing China's massive 34-gigawatt AI data center buildout in Inner Mongolia — substation lags threaten goals despite 300 gigawatts of power capacity",
-      "link": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxOazNtMFNjSGhwN2RjaWh3SkdMV1ZJZHl5NGdWaXhjNWM1amU3UW9HUkdTOENIeGtpMnB1RnJMcng4MjBIXzR3cEo3WFUyNlZFUGN6ZlU4SmZIR1B3WVVRSmdXYXZOaDJfV2lURDV5OXRMWXRxN0tYR0NiRTFrOGtrTGg3aHRSSWxWWHY5YjIwMmFxRTh3R0EyQ0RKd0FlUHplc0x1Q2lrTnZWNXFtX0JFVU1HODhfZW8xVURDSVJSMjRjVF90UEJ1a25rREJvUzl5SDREak5RZ0lmdG5fb1FHVWdjSTUwY0RDakk3ejE2WGJ4Y0xWbmpQUG8wdVFUWW1MMzB0blhJSjBhckpkNkpZeGEtMWFQUS0zT2ZBN2haaFdjbjEyWnJFODN3SnpETC1GSzBRb0RRQnI5Ymp6SnlxeEY4VFVURWRFU1NJdGFpbjNQOGVPZ21iNHNZYjZxZF9FdU1GSWpfWjU?oc=5",
-      "source": "Tom's Hardware",
-      "published_at": "2026-12-23T16:20:00+00:00",
-      "category": "기업·투자",
+      "title_ko": "오픈AI, 앤스로픽, 메타가 음성 AI 시장 선점 경쟁 본격화",
+      "title_en": "AI enters its voice era as OpenAI, Anthropic and Meta vie to win users",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWjJiT2V0U1NYYjIxdmgzejZnRndVLW9Ha3BRQnI2TW44cTdJM1N3WnhsbjI0YnVFWUJyeFY1eEpiRHNjclgxY2dkR0pjOFdBTkNmWmZUNmpaUF9yQmZld2JDSnlPTFN5NDYwejBvSmVXUzhqcUJvWHFsamYwdktydkhLYUNNOXfSAYwBQVVfeXFMTm9zRzZhWTBTUUNEZm43WHhzLWd5Z2o1Uy1CVmtrTHRnT1Z3ajRFVUxCNnhJWjkwVEMwYVJoRm1qd3VLUFlvOGs4VVdIV1ppZFNJYUJkQ0xFY0d0RHFSZHdYOXNaNHpjbFhBZVlTLUFCRVpEMVNYYXQtcW1OOHp4NmZnRUlHM1hIN01mYTY?oc=5",
+      "source": "CNBC",
+      "published_at": "2026-12-23T12:00:01+00:00",
+      "category": "제품·출시",
       "first_seen_at": "2026-12-23T19:49:04.640314+00:00"
     },
     {
-      "title_ko": "AI 에이전트 개발사 Pickle, 알토스 등으로부터 7,300만 달러 투자 유치",
-      "title_en": "AI agent creator Pickle partners with Korean telcos, raises $73 mn from Altos, HSG",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5ZRWJaVzVVRjVKQUhnYWlJdW81dkY3UHRwMVVsWnhUTGI5N3B2S2RMaHBKQ3NZN3l2cldnV293WWFPN0IxQkk1SFdaNGJOODFOcHZOU1hxWlN0Zk4tX05OVXJaSEZuRkFPQ0J2MGhQVU1mZTd4b1JFdzc3cDFJT2c?oc=5",
-      "source": "KED Global",
-      "published_at": "2026-12-23T02:42:26+00:00",
-      "category": "기업·투자",
-      "first_seen_at": "2026-12-23T05:12:38.805333+00:00"
+      "title_ko": "미국 하원, 국제 AI 안전법 도입 추진",
+      "title_en": "Representative Sam Liccardo introduces H.R. 11406: International Artificial Intelligence Safety Act of 2026",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPSjdYSk1wazU1VkRrY2hhaDJvOUlLUUVXRmljVEVxVEs2VjBHbVNqQks3RUNxemFIelpMTGI4Xy1Gdi0wOEtrU3BvSTBKb0xwRlBkOGI4YV95MUxWbmVQc2NUcEZWQUVpSUJnUnpNTGdrc1BkcUd1NExtT2V1aGFnX3k4bHNPYlRkOFJ1Y0JFWmZUWG0tV1BMT09iamJXQUlPZVVTazJYOFZwZ0xRQzB0c1VWMzBxcUZndUREbmNXcm1sWkpPUmlDMjdRX0o2VXlDbUNxM19nN0hUUQ?oc=5",
+      "source": "Quiver Quantitative",
+      "published_at": "2026-12-23T15:52:00+00:00",
+      "category": "정책·규제",
+      "first_seen_at": "2026-12-23T19:49:04.640314+00:00"
     },
     {
-      "title_ko": "인텔, 중국 클라우드 기업들로부터 최대 220억 달러 규모의 AI GPU 주문 확보",
-      "title_en": "Intel reportedly lands up to $22 billion in Crescent Island AI GPU commitments from Chinese cloud giants — Alibaba, ByteDance, and Tencent said to want over two million accelerators",
-      "link": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxNdEp6S29rdnJqZldUX3RqWk5HQVVDN3hFNklrOUZ4dW9fOUZZNVZkck5DeGRUTG1XaWx6WTNmOWlndnhpbGdXbUt2bjNiQ3ZnRzh0dHZEd3pIMzREZkJHdzJqZHJvYk5COEU4UmdiVjJ1TUp1QWUyX3dXVV9MOVF0azVYUG56RjhoZmdtOE9zZjladFFwcGhTNVNpY3BBbWpXOXpOU3hBY3pQck5rcW5SeVIwUERaa05kMVR5T3B5Vk5qU2xFeEJ4Vy1GdHhvQ3BBamtST1o5VlRiZ2UzME1lallXazF1NmphY183U0lJczc0SnBBNWZ0RDJaZnozbVJjNFM3dU1zUF9RYWpoQ2xzXy1jblpKRmJEVk1SU0lZRExOLU90a0JpMGY3T3M4Ump0SFpIVWxRUGo1dFNJQkhCbHFJT1l1d1lQaEh3Q0c3R3FvUEh3bDM4UXI4VHpDNm1SeXhJdw?oc=5",
-      "source": "Tom's Hardware",
-      "published_at": "2026-12-22T14:42:21+00:00",
-      "category": "기업·투자",
-      "first_seen_at": "2026-12-22T18:54:02.614173+00:00"
+      "title_ko": "트럼프, AI 칩 수출 제한이 '대규모 무역 전쟁' 초래할 수 있다고 경고",
+      "title_en": "Trump reportedly warns AI chip export curbs risk ‘large-scale trade war’",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBZUVZsZld6QkNHdDdsdHdncnd3NTdsdnlpRXNkdWJlZUV2djhyX0N3NHBqWFJ0cWxQb1BrRWh2dWJmcm9vUnZPZHQ4LTgweTRIU0J4R0h2Q2FKYmhFN2FqZW45aWFxRkhsbjJHenBnRlBRY2ZEa0tPWFB5Y2huU3PSAYQBQVVfeXFMT0VWeGZ4ZFgtZ01qTUlpUkNPbEdYM1ppVGNaNEhLMnl6RlM1d0NNWmlGRzJWM09EbkdoSVcwaUotU0puWXQ2X1RDY2RQUHpKQ3VMSVEzMlJWRUFkNDVSSmFCbVA0N3U5cFdrYUU3X1QzU2dXNGNncHVTY1Npb3dhTk83Rlhu?oc=5",
+      "source": "CNBC",
+      "published_at": "2026-12-23T09:57:33+00:00",
+      "category": "정책·규제",
+      "first_seen_at": "2026-12-23T13:17:41.046453+00:00"
     }
   ]
 }
