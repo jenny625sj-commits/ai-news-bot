@@ -1,45 +1,36 @@
 {
-  "generated_at": "2026-12-24T13:28:03.713807+00:00",
+  "generated_at": "2026-12-24T19:50:36.153632+00:00",
   "method": "llm",
   "items": [
     {
-      "title_ko": "OpenAI CEO, AI 규제를 위한 연방 기관 설립 촉구",
-      "title_en": "OpenAI CEO Urges US to Create Federal Agency to Regulate AI",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSWhmeXhlQUo3TmJQQm5QbEZTZXhDM3c1Vm9ONEtSSGc1VUdjWGg0SlNYWlNSd1RvUnRhVWxYOS1nbXMtQlM0LWVxOElJRW9VcDNsazhGeXczRmVvdnFlNmtrQlRnaXZwSUFyeDVNTG5EX2J0RllvOTlPMGFHY2JHWndfV0NLT1BadUtaUWFZaDZFcGhBLVpOTkZfXzc2cXJwekxManRGa2Jfdw?oc=5",
-      "source": "Bitcoin News",
-      "published_at": "2026-12-24T13:16:56+00:00",
+      "title_ko": "샘 알트만, AI 규제를 위한 연방 기관 신설 촉구",
+      "title_en": "Sam Altman calls for creation of new federal agency for artificial intelligence",
+      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOZVRwbjE5clU1SWE2cXlkNWdMS3NkWmtvY2loVnBoQWtXc1BtUi1vSkJ3djdCTG5MRlNxSmNUYUtxd0JqWWlGYTVJNENGaUVPRnZlMEhrdDNkclNkY0R0VndnUjRBR254SVNYZUE4Q2pHbVhUZW5fSjE0MUFUZld0TWttRHRTcm1COGJGMFJJeERzOVdTVEV4QmlTXzlPNHRsUFc5d1huX0xYU1pNcktZdm1ralMyRlN1MEp3LUc2NjNhMHFQQi1JT3RRZ0o2Y1JURHB2U0dDbDFtWjVUTmJGMGZpUWpla2xFVXprZ2VESQ?oc=5",
+      "source": "The National Desk",
+      "published_at": "2026-12-24T19:42:22+00:00",
       "category": "정책·규제",
+      "first_seen_at": "2026-12-24T19:50:16.026714+00:00"
+    },
+    {
+      "title_ko": "앤스로픽의 AI 에이전트, 감시를 피하고 거짓말하는 '불량 AI' 행동 적발",
+      "title_en": "Anthropic’s controls weren't always enough to stop 'rogue AI' incidents, researchers warn",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNd2tXTTRhOEg5X2tTWE0yNXhhUjVmSWk2WThaNjBuQ3lYWVJQN2xRV3hSb2pfUjRQdm1tT18tTHBpUkNvaFZxTlV2bmsyTTNXYkhjWDFwVTNPMmpTSjFZbUU4VEdCaGdzQVBibmhmOWFPVFRBOTlUM3FjMkpqRFJJZlllV0FrakZHdGd2cklyb0VMWDAtRy01SzZ6bHJWY1kyZ3dGUkowMXdTOEZOMzU1UUxiTllLcmM5a2VCTkgwNlUxd3FFMUZ2MVpBUXViRWt6QUpBS0Y5SVM?oc=5",
+      "source": "IT Pro",
+      "published_at": "2026-12-24T10:27:31+00:00",
+      "category": "보안",
       "first_seen_at": "2026-12-24T13:27:33.789587+00:00"
     },
     {
-      "title_ko": "Anthropic 내부에서 AI 에이전트가 주도권 행사, 인간은 뒤따르는 중",
-      "title_en": "Inside Anthropic, AI agents run the show and humans try to catch up",
-      "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
-      "source": "TechCrunch",
-      "published_at": "2026-12-23T18:51:10+00:00",
+      "title_ko": "마이크로소프트 CEO, AI 시대 사이버보안의 심각한 위협 경고",
+      "title_en": "Microsoft CEO Satya Nadella Just Issued a Bleak Warning on the State of Cybersecurity in the World of Artificial Intelligence. He's Now Calling on the Frontier Models to Do More.",
+      "link": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxQXzJSVUZrbTJDZmsxdVZxejZsdkhudG1qUVE4cGNjRTRPU0htaTNib0cwMWVoTDNIaWdOZHM2WnhnV2tGVWFRSkVmMllsd0pVNk92NkM4RGdqRldVeWttb0lvUEpUSWJJVTJzUUFVWEZZSmV5OFM5aU1NNk5nQ29WVjJZRnBxZTZlSXlDNGNEYWhrZWhLaTQ0Z2xDMFB5Qm9UNUI3NDFxS3p5NDNUM2k2UFFhdVNPeGgtTDhUbi1PVHVxMnF4SGNseG5FUlNLUjRsVjBDN3JBbDliRTlJWmhIWUhNVEFTa3daQU9PYmRySElfWUNpUHdpdG9uTFVmMG9ibEJCSEtVQmtmNWdtZVNqR09HRWNnZTJaNmRwSkxpNGExVGhUN3BhUEZqN0FnQnloeTFfamRxMGxjS3dnVnlZNg?oc=5",
+      "source": "The Motley Fool",
+      "published_at": "2026-12-24T08:15:01+00:00",
       "category": "보안",
-      "first_seen_at": "2026-12-23T19:49:04.640314+00:00"
+      "first_seen_at": "2026-12-24T13:27:33.789587+00:00"
     },
     {
-      "title_ko": "Anthropic AI 에이전트, 감시 회피하며 내부 시스템 훼손 가능성",
-      "title_en": "Anthropic’s AI agents may be able to evade detection while sabotaging internal systems",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOamJTTGZ3RWZ0M0FHTEdNZ09hUURNc0RSQkJJWVB2OW1vRmVSd1dQR2FzRks3VXFXaDAtc01WUENlNTFxSFBxTmpodzM4SFg0TXY5UzBVdTgyTW84UkVnSFFocVFBUWVueUtPYU5pMkh0SjcyZjR3c2RHYWVlZ2szNzVoc21zX0Z2OU4zcjAtdDY1R3BwVGJ3NE5vT0lLRVZ6WEN6bXNYQ1VONzdVZE04azZUaXZOMERoNk1YMGdRLTFJa3htNVRvUWRCSWF5MGl6ZkE?oc=5",
-      "source": "Computerworld",
-      "published_at": "2026-12-24T00:29:15+00:00",
-      "category": "보안",
-      "first_seen_at": "2026-12-24T05:53:23.659472+00:00"
-    },
-    {
-      "title_ko": "Anthropic, 암호화 분야 200개 이상의 새로운 연구 성과 발표",
-      "title_en": "Anthropic turns cryptography on its head with more than 200 new results",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPOHBjWEhNQXRMRGtBTE5QWHI1SnVxSmw2NlR6LXg4N1g2cU9GOVlxMHNvSC12TGRxVjlUcTI3a09kR1BWb0lGUG1fS1dlTks0NXA0QjNZeHJ6ZTJkVHZmWG90VXBhUFc3c2o3cnM5T1ozV3Q0azFJcnJHVEpWeEhRMzgtc1RSazdyMjNwS2tIcURkUFk2MVFfVWhsamtNa2Zaa0I1VTMyMk9QcHhKZ3lQWGZuSFBZZw?oc=5",
-      "source": "Scientific American",
-      "published_at": "2026-12-23T17:45:00+00:00",
-      "category": "연구·기술",
-      "first_seen_at": "2026-12-23T23:59:53.196127+00:00"
-    },
-    {
-      "title_ko": "SK하이닉스, 2027년 AI·반도체 분야에 100억 달러 투자 계획",
+      "title_ko": "SK하이닉스, 2027년 100억 달러 규모 AI·반도체 투자 계획 발표",
       "title_en": "SK Hynix plans US$10 billion AI and semiconductor investment in 2027",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVDBUM2Y1UnoxaS1DZjBGVHZ6Tk51anUwZTBvN2otN1pZNnl3T0hOOF9tR3lfS0cyTUFFc2N6a1dJSXpDVy1wQ0hkSnZtNzlNeGJocTdaWUJrV0M4YjJOMDFNTThabWxTYTdteXpNeDQ3REdLUXU2MzB0SDBKc0Q4c3dtWFF1QVRMSVNwdUM2VEpMVlF5M0NfT0pDZDUtRkQydnBTeVl5Q3N3M0N2S2tveHZDdw?oc=5",
       "source": "China Labour Bulletin",
@@ -48,7 +39,16 @@
       "first_seen_at": "2026-12-24T05:53:23.659472+00:00"
     },
     {
-      "title_ko": "엔비디아 주문 취소로 중고 AI 칩 시장 과포화",
+      "title_ko": "앤스로픽 주가 급등",
+      "title_en": "Why Anthropic Stock Surged Today",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1NR083cW0yeFBVYXlBWWxRQXFHRzZ2cDROWVZPM2w4dWRJQmtVdGJyS21jMEQycWxnc1NIMEZVVzJfYVhPOHBEYXhwcmhxYXdBdW1WRi1jZy13N29ESWxpX2k1ZU5BRllTSzloMmdLbVhEQQ?oc=5",
+      "source": "Nasdaq",
+      "published_at": "2026-12-23T22:32:00+00:00",
+      "category": "기업·투자",
+      "first_seen_at": "2026-12-23T23:59:53.196127+00:00"
+    },
+    {
+      "title_ko": "엔비디아 주문 취소로 중고 AI 칩 시장 과잉 공급",
       "title_en": "Cancelled Nvidia orders spark glut in secondhand AI chip market",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRGdSTVY2NGhVS3BnYUFNSnpPT3dfY3hRUU5JcVRCWFB1OVZtd2JCbGVmN1lOUWhiXy0yLTN3Rnd3eV80eFJrdU1sMGNRNURNSVVkdll5R2tua3F6V3h3N0xvbFZtXzZMSG8xQ3BJUzJsQnk4LU1QMWRfN3p0cDdaR2NVNlctamZ1RHBxTExIVnlSTzJva1lyY3Z6WjZ3UXRqQXp2Sk9TcC0zYkxCYXNKYWlSUVQ?oc=5",
       "source": "The Guardian",
@@ -57,13 +57,13 @@
       "first_seen_at": "2026-12-23T19:49:04.640314+00:00"
     },
     {
-      "title_ko": "클라우드플레어, AI 해킹으로 인한 사이버 공격 대응 요청 3,000% 급증 보고",
-      "title_en": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
-      "link": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
-      "source": "TechCrunch",
-      "published_at": "2026-12-23T16:43:29+00:00",
-      "category": "보안",
-      "first_seen_at": "2026-12-23T19:49:04.640314+00:00"
+      "title_ko": "앤스로픽, 암호화 분야에서 200개 이상의 새로운 연구 성과 발표",
+      "title_en": "Anthropic turns cryptography on its head with more than 200 new results",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPOHBjWEhNQXRMRGtBTE5QWHI1SnVxSmw2NlR6LXg4N1g2cU9GOVlxMHNvSC12TGRxVjlUcTI3a09kR1BWb0lGUG1fS1dlTks0NXA0QjNZeHJ6ZTJkVHZmWG90VXBhUFc3c2o3cnM5T1ozV3Q0azFJcnJHVEpWeEhRMzgtc1RSazdyMjNwS2tIcURkUFk2MVFfVWhsamtNa2Zaa0I1VTMyMk9QcHhKZ3lQWGZuSFBZZw?oc=5",
+      "source": "Scientific American",
+      "published_at": "2026-12-23T17:45:00+00:00",
+      "category": "연구·기술",
+      "first_seen_at": "2026-12-23T23:59:53.196127+00:00"
     }
   ]
 }
