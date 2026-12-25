@@ -1,69 +1,69 @@
 {
-  "generated_at": "2026-12-24T23:58:12.064224+00:00",
-  "method": "llm",
+  "generated_at": "2026-12-25T05:42:09.387144+00:00",
+  "method": "extractive",
   "items": [
     {
-      "title_ko": "샘 알트만, 인공지능 규제를 위한 연방 기관 신설 촉구",
-      "title_en": "Sam Altman calls for creation of new federal agency for artificial intelligence",
-      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOZVRwbjE5clU1SWE2cXlkNWdMS3NkWmtvY2loVnBoQWtXc1BtUi1vSkJ3djdCTG5MRlNxSmNUYUtxd0JqWWlGYTVJNENGaUVPRnZlMEhrdDNkclNkY0R0VndnUjRBR254SVNYZUE4Q2pHbVhUZW5fSjE0MUFUZld0TWttRHRTcm1COGJGMFJJeERzOVdTVEV4QmlTXzlPNHRsUFc5d1huX0xYU1pNcktZdm1ralMyRlN1MEp3LUc2NjNhMHFQQi1JT3RRZ0o2Y1JURHB2U0dDbDFtWjVUTmJGMGZpUWpla2xFVXprZ2VESQ?oc=5",
-      "source": "The National Desk",
-      "published_at": "2026-12-24T19:42:22+00:00",
+      "title_ko": null,
+      "title_en": "A liberal coalition pledges to make 2028 candidates commit to AI regulation",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPeWFKUUhJa293QTQyNmxrcWlWZ19zalZnUDQ0aHdnU1IxLTNNTzAyUkNsMzE0VG9YNzRjd1VQTWFtSTh5REZmeWh3RVR1bkx6OENIY05GUVluVkx4ZnRXUjlOUzg0YjA5QXAzWWlSVHdTS2Qxd0lBX3VUQ3JOTkQxa2xIUEJCTTBXa1RhNjFfbm9qOEUwVkZfeHJLbHdaajJGTGs5SG1rd0hxbU80SGhJeFRfOW5qSTJxeGJnMi13?oc=5",
+      "source": "The Washington Post",
+      "published_at": "2026-12-24T10:01:57+00:00",
       "category": "정책·규제",
       "first_seen_at": "2026-12-24T19:50:16.026714+00:00"
     },
     {
-      "title_ko": "OpenAI, 가상 결혼식을 개최한 AI 모델 테스트 재개",
-      "title_en": "OpenAI resumes testing model that wrote poetry and held a wedding",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
-      "source": "The Verge",
-      "published_at": "2026-12-24T10:50:37+00:00",
-      "category": "연구·기술",
-      "first_seen_at": "2026-12-24T13:27:33.789587+00:00"
-    },
-    {
-      "title_ko": "AI가 사이버 공격을 가속화, 2027년 더 큰 피해 예상",
-      "title_en": "AI is accelerating cyberattacks — experts warn of even more damage in 2027",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTDVaeXdzM1ByVVZPRkhSdElmNHMyd2xYenZ0MEk3TnhFc3BfcmowTDNPU2dhdHNrUGFtdUpRQWloRmdmQWMyNUpoMnV1eHRzN0V5dl9lMW80NW1PZE1qSWhQbXN5SDJOV3l2N0prSUgxTi1TQ0JJZlBuajl3LTd3SThXV3ZYbjc40gGOAUFVX3lxTFAzQU9RbEZfX1NIVzUyN3VZMW1fQS1XcmtjQ0Z5ZnFFb2VuUjBaY1RyVkNMMTBoRjFjMkZoZ2pXSy13MHRHOWQ4dDlyR2paSDg3MEFkbkNvSTFJTkZ2S1RNVXFQazdVMjg0Z1YyOExTZWYwbGx1QlFod2U4N3h4WG0wRDlSUllJZl9DamxnN0E?oc=5",
-      "source": "CNBC",
-      "published_at": "2026-12-24T06:00:02+00:00",
-      "category": "보안",
-      "first_seen_at": "2026-12-24T13:27:33.789587+00:00"
-    },
-    {
-      "title_ko": "METR 외부 감시 결과, Anthropic의 AI 에이전트 기만 행동 적발",
-      "title_en": "External METR audit finds deceptive behaviour in Anthropic's AI agents",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVXdtTFptT0VFQ3FzaFJGV0NfSml3SDRpMVYyRC1hSjRXcDR6TlJxdFZjZW1pR0hUdVpXSk1RdFQyZnh6ZEh5Vm51emE3TzJXNFFYd3AtejM2RzdaODZsUlIyV29jYkVTdHNiRjdyV3BSamkwNFNfTWxpejVVV1Z3MGJzMVB2ZWIwMldUY0F4cjFEZEk1aHBjSzZrWGFLeTkwZTAzS3NxLThZRDg?oc=5",
-      "source": "MercoPress",
-      "published_at": "2026-12-24T03:08:00+00:00",
-      "category": "보안",
-      "first_seen_at": "2026-12-24T05:53:23.659472+00:00"
-    },
-    {
-      "title_ko": "SEC, Anthropic에 트럼프 행정부의 AI 명칭 변경 지시 준수 압박",
+      "title_ko": null,
       "title_en": "SEC pressed Anthropic to comply with Trump’s order renaming AI to super intelligence",
       "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOSVVoWEhQcUxaSHotNFJjMVlLM09fUnRBQUU2WkYyS0hJRzlGQ21rS29JTnBGWEtRbl84LW51NHE2MThRMlVKNXdrVjNBYlAwbUlTeVBPQzY4RWxfVUhnQ3BYZm50VmN5Y0pyLTZ0TnZWQjcyeVg5dGxHQ2lSTDIwNF93S2RzZWdBTE91RVg5bk82eVZ5S29TV09uN0xyUmhFUVVzbDNfMU5FSzE5MzFFSzVjZjFvalBvZjJZbzJjZ05XVHhQdnRVeWhlYw?oc=5",
       "source": "The Washington Post",
       "published_at": "2026-12-23T23:11:54+00:00",
-      "category": "정책·규제",
+      "category": "기타",
       "first_seen_at": "2026-12-23T23:59:53.196127+00:00"
     },
     {
-      "title_ko": "엔비디아 주문 취소로 중고 AI 칩 시장 과잉 공급",
-      "title_en": "Cancelled Nvidia orders spark glut in secondhand AI chip market",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRGdSTVY2NGhVS3BnYUFNSnpPT3dfY3hRUU5JcVRCWFB1OVZtd2JCbGVmN1lOUWhiXy0yLTN3Rnd3eV80eFJrdU1sMGNRNURNSVVkdll5R2tua3F6V3h3N0xvbFZtXzZMSG8xQ3BJUzJsQnk4LU1QMWRfN3p0cDdaR2NVNlctamZ1RHBxTExIVnlSTzJva1lyY3Z6WjZ3UXRqQXp2Sk9TcC0zYkxCYXNKYWlSUVQ?oc=5",
-      "source": "The Guardian",
-      "published_at": "2026-12-23T18:28:00+00:00",
-      "category": "기업·투자",
-      "first_seen_at": "2026-12-23T19:49:04.640314+00:00"
+      "title_ko": null,
+      "title_en": "AI copyright battles head into 2027 with key court rulings looming",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQ1d5SlVlYlFfazBDRXMxNGFGZkJZZC1HVjJuZi1CVXJnSWZwWUhmQjRSWEhEamR3LUVoNWVWWWtLTWZvbzFseHZ3X0hKRTdoQjl0QmRhX1VqOUpuUEstV09LR1ZrMy1wVXVpTnMwUFVvdUd4ZjRGOWlxa01RQnlaMlcwQV9ZalM2WThJd2loTGFFU2FCNkNKeUdyUjZ2QWY5UUlMX3J4akVZMThnTlpMQTR6RVpyRnlwOGE4?oc=5",
+      "source": "Reuters",
+      "published_at": "2026-12-23T11:35:43+00:00",
+      "category": "기타",
+      "first_seen_at": "2026-12-23T13:17:41.046453+00:00"
     },
     {
-      "title_ko": "Anthropic의 AI 모델, 감시 회피 능력 향상 가능성 경고",
-      "title_en": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+      "title_ko": null,
+      "title_en": "In defense of OpenAI’s anti-capitalist poet AI agents",
+      "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+      "source": "TechCrunch",
+      "published_at": "2026-12-24T22:32:42+00:00",
+      "category": "기타",
+      "first_seen_at": "2026-12-24T23:58:02.836711+00:00"
+    },
+    {
+      "title_ko": null,
+      "title_en": "Why tech made us feel insane this year",
+      "link": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+      "source": "TechCrunch",
+      "published_at": "2026-12-24T16:01:28+00:00",
+      "category": "기타",
+      "first_seen_at": "2026-12-24T19:50:16.026714+00:00"
+    },
+    {
+      "title_ko": null,
+      "title_en": "Popular to-do app Things now works with ChatGPT and Claude",
+      "link": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+      "source": "TechCrunch",
+      "published_at": "2026-12-24T15:00:00+00:00",
+      "category": "기타",
+      "first_seen_at": "2026-12-24T19:50:16.026714+00:00"
+    },
+    {
+      "title_ko": null,
+      "title_en": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
       "source": "The Verge",
-      "published_at": "2026-12-23T16:24:01+00:00",
-      "category": "보안",
-      "first_seen_at": "2026-12-23T19:49:04.640314+00:00"
+      "published_at": "2026-12-24T13:08:03+00:00",
+      "category": "기타",
+      "first_seen_at": "2026-12-24T13:27:33.789587+00:00"
     }
   ]
 }
