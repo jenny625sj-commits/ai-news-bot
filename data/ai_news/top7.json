@@ -1,69 +1,69 @@
 {
-  "generated_at": "2026-12-26T11:35:39.642390+00:00",
-  "method": "llm",
+  "generated_at": "2026-12-26T17:28:07.772660+00:00",
+  "method": "extractive",
   "items": [
     {
-      "title_ko": "OpenAI CEO 샘 알트만, AI 산업에 대한 연방 감시 촉구 - '긴급한 순간'이라 강조",
-      "title_en": "OpenAI CEO Sam Altman is urging federal oversight of the AI industry, highlighting that models outperform humans in some areas. \"This is an urgent moment,\" he said.",
-      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNbXlqeWZ2Qi1aUHhUNmFMelpPdmNJSnFDeFVYOGh6ZTVOUDNJQ242RGtGSEE2TUlBWjVtaXVJbDJVaVRtTGJ4cnRrNlVrM1dwekI3RGcwSGhBbkdoWFBleG9yT01BUWxudWhNWFRtVDljUHpuOXdQMzN5eEhOakc4bmFjN0dXT1VCZ0VnbWtaR1BlR0pxazF6b042ZGVRQjlzRXM1QllsdjVpcmdHdXQzVkhEdDBpRmc5LUxPd3pTdVIwcElzTGpDZWhCSjVyQXNldUJsMndvcktNX25EUjY0?oc=5",
-      "source": "Facebook",
-      "published_at": "2026-12-25T16:56:06+00:00",
-      "category": "정책·규제",
+      "title_ko": null,
+      "title_en": "Pope Leo issues Christmas 'wake-up' call over AI and global wars",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNU2RRZlBoVWt1VllULW5TN1BPNDZXX3RTRjd6eVJyVDRzMl9GMmtwS01XRFlxWi1ESTN1cERFWlFKSFZVdlkyREdKbGlCYVdLV3VIVUcyNTNTLW5Ub2NVZXQ1VWt5VEdyRGVQZWJnbmVKOVVfYmw5VGlDVHVfTXNIWTA4WW1SSTJ1NjZCeThnRVF5V2Z3X0tDejZQMEk?oc=5",
+      "source": "Reuters",
+      "published_at": "2026-12-25T14:13:51+00:00",
+      "category": "기타",
       "first_seen_at": "2026-12-25T19:37:06.651979+00:00"
     },
     {
-      "title_ko": "세레브라스의 세계 최대 AI 칩이 투자자 공시보다 훨씬 빠르게 고장 난다는 소송 제기",
-      "title_en": "World’s largest AI chip is wearing out far faster than Cerebras told investors, lawsuit alleges — short-seller pegs real lifespan at 1.5 to 2.5 years, wafer-scale system measured idling at 80% of its rated power, versus 20% for Nvidia GPUs",
-      "link": "https://news.google.com/rss/articles/CBMiuwNBVV95cUxNSlM4ODdORWhrWjN0X3lBcFNLVkJNQl9DNHpySDM2UEFRS1NKRHZsSGpDOWt4Q1dWUzNfTnViMmJ6VnlyclFDcXdWYVV5UGhJX1RTdWJzVVdhdUo4ODJkMmtkUUJJQ2M2bjdwblNsa1JVYTJyakNMa3FzclhENUtWeGNCODFWdGFtcnE2RDBzQ0l1NF8xQnVwRjBjeENidlpfaUpiNTJ5RmhHRXpwNGRiamkxcTF0UkZ6d0R4VzR6RktxR2ZqYjFrdUZ3bDBfbmRGUkZWR19uWDVxQnMwTC1rcjBnWEMxdDZid2t2RE42T3llZEk4U1lkSnJ5bGFReXB1cUdRVG9SMFV1OGhaTVA1bW10ampIajVORGZvTk1rUzB3UUZHRHNGYUluSHdTekptUVJrSkNmUUJNb3hkbDhmWUxnOEU5UUdyUGg4YlpoWVdaMUVfVnJlelFoaVVWdy1KaXhrMEFfRERmVWtzLTBDN0lDXy1WbDZ3eHdYSVUyMkhqQ1Y0ZHVhd2cyQUktWVlDcEE1eFMyQWdZWGs3d3haODVxSVNEYlB5NGlPNVR2c1Yyb3ppUzZqQlR2QQ?oc=5",
-      "source": "Tom's Hardware",
-      "published_at": "2026-12-25T12:30:00+00:00",
-      "category": "보안",
+      "title_ko": null,
+      "title_en": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
+      "link": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
+      "source": "Wired",
+      "published_at": "2026-12-26T10:30:00+00:00",
+      "category": "기타",
+      "first_seen_at": "2026-12-26T11:35:25.585932+00:00"
+    },
+    {
+      "title_ko": null,
+      "title_en": "You’ll Need to Update Your Phone More Often Now",
+      "link": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
+      "source": "Wired",
+      "published_at": "2026-12-26T10:00:00+00:00",
+      "category": "제품·출시",
+      "first_seen_at": "2026-12-26T11:35:25.585932+00:00"
+    },
+    {
+      "title_ko": null,
+      "title_en": "2026 was the year AI pace-quitting became a thing",
+      "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "source": "TechCrunch",
+      "published_at": "2026-12-25T23:25:29+00:00",
+      "category": "기타",
       "first_seen_at": "2026-12-25T23:45:25.037419+00:00"
     },
     {
-      "title_ko": "앤스로픽의 오픈소스 보안 스캐너, 2개월 만에 21,337건의 보안 결함 해결 주도",
-      "title_en": "Anthropic's OSS Scanner led to 21,337 open-source fixes in 2 months",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPU2o4b3lIZ3hoSVlvTVlGZThBOFJBb1Zqa0E1c2RfOEk0Y2o0Q3lEUno2WFhmUW1mUDhHcVBySDlRM0ZuMGUtUlVRakZPMDhsdUw0U096WDRob2htMG9URGZvcDJ3NjN2d2dTU0dsTUR0cVBCMDFGU2RTSEdRR290aFNUdktoMGFtNFNoOA?oc=5",
-      "source": "The Next Web",
-      "published_at": "2026-12-25T17:12:51+00:00",
-      "category": "연구·기술",
-      "first_seen_at": "2026-12-25T19:37:06.651979+00:00"
+      "title_ko": null,
+      "title_en": "In defense of OpenAI’s anti-capitalist poet AI agents",
+      "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+      "source": "TechCrunch",
+      "published_at": "2026-12-24T22:32:42+00:00",
+      "category": "기타",
+      "first_seen_at": "2026-12-24T23:58:02.836711+00:00"
     },
     {
-      "title_ko": "중국, 엔비디아 AI 칩 접근 제한 미국 법안에 보복 위협",
-      "title_en": "China threatens retaliation over US bill restricting access to Nvidia AI chips",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9RMzNzcHhTaWVlMVVQZi1xTXpzbXRKS3ZRVHdEcXZNaVZiX2lzMUlxbFdxY1llakk2M3FzTkJldlJjWHJTU1ZjMkhsWHZqWENlSEtCQW42NnBjS3Q3M1dJcGNNaWJ2ZkttdEVibQ?oc=5",
-      "source": "The Jerusalem Post",
-      "published_at": "2026-12-25T14:38:31+00:00",
-      "category": "정책·규제",
-      "first_seen_at": "2026-12-25T19:37:06.651979+00:00"
+      "title_ko": null,
+      "title_en": "Artificial intelligence is catching hidden lung cancers in South Florida",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQcDlZcTZOMjNsd3hZWTRyMXMxRWNxWWQtWlNYVUhERktPY0drMUpnSzFMZlFrcjVRNDAybElRcEkxVGx4T01CX2M0ZTk4aW51UXJsREVvRjdSN2NoUW15VVZqdzdKVXk2dXhHX0hBZWlEMDJCZFNKT19TbnJjeFpQTjlqSUt0R185T0IzMTRGVWhFZFZhMHM2dGtsN2ZCeXpvNXc?oc=5",
+      "source": "Tampa Bay Times",
+      "published_at": "2026-12-26T16:04:24+00:00",
+      "category": "기타",
+      "first_seen_at": "2026-12-26T17:27:59.725995+00:00"
     },
     {
-      "title_ko": "스페이스X, 엔비디아로부터 2,500억 달러 규모 AI 칩 구매 추진 중",
-      "title_en": "SpaceX Is Reportedly Buying $250 Billion Worth of Artificial Intelligence (AI) Chips From Nvidia. Here's Why I Don't Like The Deal.",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNRTNwSWU5Mi1Gb2h2Y1EwMjBrQ3MxWDRjdGxUME5tbGlCd3Zrc0dqZzNvQW5ZRGE2STNHaHRQd3JnRFVwcTVwaFZPR3dwSFRGZ0pWUE1Fc0RmX2xWMmJvSUprY0FCMDBfOHV2UnlhM2RlWkNtTDlxcGVQWEZPZ1RRRGV0UldqU1RYSFJ3Mk1NSWN4Yy1qUk56TWUzcXVnSnB4RDBnSHF3LXNtQmJTRm40c3JmSXVuai1LUjhFVg?oc=5",
-      "source": "Nasdaq",
-      "published_at": "2026-12-25T14:20:00+00:00",
-      "category": "기업·투자",
-      "first_seen_at": "2026-12-25T19:37:06.651979+00:00"
-    },
-    {
-      "title_ko": "2026년 OpenAI vs 앤스로픽: AI 경쟁의 변화와 승자는 누구인가",
-      "title_en": "OpenAI vs Anthropic in 2026: how the AI race changed and who gained the edge",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPNm5mMjRjdE0tRG5reXJ5Mk5YTjRScHJ1RWhlSmhlNFNRS2RLYVcxYkY0RHVZcThqV2w1djM3V3YwSS1oajh3QWVRN25icjEyNTUxbVI4cDBJcTI5bHl1UlZlTGp0akNqVl94aUZIdXYzYVhMY3NnYzJCcnVYYlRGNzNiVDVsOXJfNWUzcy1uMlF4QVphb3dwQ2plQVl1TzRUOEh1TE1OczAxQnFybEU3b2dHdno?oc=5",
-      "source": "Invezz",
-      "published_at": "2026-12-25T10:22:32+00:00",
-      "category": "기업·투자",
-      "first_seen_at": "2026-12-25T13:16:21.051121+00:00"
-    },
-    {
-      "title_ko": "AI가 사이버 공격을 가속화하고 있다 - CNBC가 분석한 공격 플레이북",
-      "title_en": "AI is accelerating cyberattacks. The playbook looks familiar",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNDlOdnVzTHVaeFhSZ0hwWnF2UGtjTUtUSUs1VXlYYWgway0zQk1ka3pGU2JURnNsc280N0xqakt2U2RUMWcwS0R4VTRNU0E5X1RvTFFuUG5nOTF0ZF85WHYzU0dGZW84ZGJCLUdFQnBFZEUyMWFFSW1VQmVrX2QycS13LUpuV1HSAYwBQVVfeXFMT2RJaVJucXBKVlFRc2xrTGhTMVlUcTFweTBEaEpleENKR3NxaE45VEl3aXNoZlJ5TEpYOEdsWEtIcFhBNEFjVWlyajFVWTVvb1Yzd0VzVnAyandYTTc5bGlLa0RUZHd0Q3B2VWplYlZiQm85LXBWb2JTcHRCLWhLVGUzaUZnYklQclRBSEs?oc=5",
-      "source": "CNBC",
-      "published_at": "2026-12-25T12:00:01+00:00",
-      "category": "보안",
-      "first_seen_at": "2026-12-26T04:59:37.359621+00:00"
+      "title_ko": null,
+      "title_en": "Even the pope is warning about AI",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBSQktab2NiVmFhS1ZJOWQ2NlMxTExTX0hOM2ZzN3g4aTFkRVl4Z3VURUpCa1FCS1JjeDc0X2RfeWpDU2VvT2VvUk0xQ0E3Znd5TFY0V3hyXzhZQQ?oc=5",
+      "source": "Israel National News",
+      "published_at": "2026-12-26T16:02:14+00:00",
+      "category": "기타",
+      "first_seen_at": "2026-12-26T17:27:59.725995+00:00"
     }
   ]
 }
