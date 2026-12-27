@@ -1,69 +1,69 @@
 {
-  "generated_at": "2026-12-27T01:16:04.256787+00:00",
+  "generated_at": "2026-12-27T08:24:22.320033+00:00",
   "method": "llm",
   "items": [
     {
-      "title_ko": "교황 레오, 크리스마스 설교에서 AI와 글로벌 전쟁 위험 경고",
-      "title_en": "Pope Leo issues Christmas 'wake-up' call over AI and global wars",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNU2RRZlBoVWt1VllULW5TN1BPNDZXX3RTRjd6eVJyVDRzMl9GMmtwS01XRFlxWi1ESTN1cERFWlFKSFZVdlkyREdKbGlCYVdLV3VIVUcyNTNTLW5Ub2NVZXQ1VWt5VEdyRGVQZWJnbmVKOVVfYmw5VGlDVHVfTXNIWTA4WW1SSTJ1NjZCeThnRVF5V2Z3X0tDejZQMEk?oc=5",
+      "title_ko": "AI 기반 해킹으로 중국 50개 이상 결제 회사 피해, 사이버 보안 위협 고조",
+      "title_en": "AI-powered hack hits over 50 Chinese payment firms, Caixin reports",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMHpHQzA2YW5HblB1Ui10N3o1OWZXMlNpc3FzMjVMcFg3eTJ2ajBQWXh0bkx6cS1uVGk0S00wdHVydF9iaDhqODdZend3QW1SUmYxcGlPNy00TWRBRFdjX1dPRkg5WnNvQlYwRlE5cXVoandzdjB3Y1NaaUtFM3laYXdOYnRpeFl4R0FLU1VHc1BObDhrR3VkdVhLSHM1QjlFeVNsWDhUZHN2WjYyeWNpaDZ4bkk1RWt2Smc?oc=5",
       "source": "Reuters",
-      "published_at": "2026-12-25T14:13:51+00:00",
-      "category": "기타",
+      "published_at": "2026-12-27T05:35:44+00:00",
+      "category": "보안",
+      "first_seen_at": "2026-12-27T08:24:10.772695+00:00"
+    },
+    {
+      "title_ko": "중국 산업 이익 14.8% 증가, AI 수요 지속이 견인",
+      "title_en": "China’s Industrial Profits Rise 14.8% on Continued Demand for AI",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQU3FPeGhmOXJmSVdGcTVQc3A1MWk3NlNtYlgxOE84am43SDBIRTJpN0RKNFEyeGM5cjdrRUo3WVVSTzRvT2xyR1ZqZkFtdldRbGhzVHFQMVZNTnU1SW1LRm9MdFBWc2pBRzhJSnlJaEVDcGtpSFpFMnE3dndSNWZmZzB3cGxBSW00eHc1OWhEcV9ibWMza1hJbll1LTJWcmhxZXZHcEhkS2tMTm41OXp1cExfbGs?oc=5",
+      "source": "Bloomberg.com",
+      "published_at": "2026-12-27T02:08:00+00:00",
+      "category": "기업·투자",
+      "first_seen_at": "2026-12-27T08:24:10.772695+00:00"
+    },
+    {
+      "title_ko": "AI 스타트업, 264억 파라미터 추론 모델을 4.8GB로 압축해 맥북에어 구동 성공",
+      "title_en": "AI startup crams 26.4B reasoning model into 4.8GB file for fanless MacBook Air and 8GB Nvidia GPUs — Neutrino-2 hits 102 tokens per second, but early testers report endless loops",
+      "link": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxPZ2tkcnpUYnVZU005UkIyLUxRcjVDTE15aWtlUUhPWmVFTmRUbnk1OFl2Z1FiMU5jRjR4RExRSllrU0RZMVExcGdyLVUwU25CTlN5SkJiVF9pMWd1aU9ZSWZfdFZLN1BKNUcwSjFmejE0QmpRcmhESjFPT0lJRXIwWmFPOFhqWGNpeFl3OUhXQkpIb0Vid2FsZ0JiRTBtQ3BuaWhGSjFtbmNkVmxVWTQ5MDVGVWR2X1psaXpjVm1YRXJhckVQa2s3Y28tczNQcHc2MV9ubEFPMFM5YTRkNVZ6cGJyQTBpSGdOQXhxZnZQS01qbEE0RjJuS2ZwUzNWSUIzZ1Zmb3dwanZBYW1LREJWSFZxTDBXSWtiV3NxSlFINjdpNU0xTTVPY2hYbnU5MnFPVjJwY1ZvY0ctdGpSbC1qWmt1dFlUd2hHeS13ZHFLS1AxdzBCcUpYY3RhWmhyOTA?oc=5",
+      "source": "Tom's Hardware",
+      "published_at": "2026-12-26T14:00:00+00:00",
+      "category": "제품·출시",
+      "first_seen_at": "2026-12-26T21:30:16.800285+00:00"
+    },
+    {
+      "title_ko": "Anthropic의 오픈소스 보안 스캐너, 2개월간 2만1천337개 오픈소스 버그 수정 유도",
+      "title_en": "Anthropic's OSS Scanner led to 21,337 open-source fixes in 2 months",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPU2o4b3lIZ3hoSVlvTVlGZThBOFJBb1Zqa0E1c2RfOEk0Y2o0Q3lEUno2WFhmUW1mUDhHcVBySDlRM0ZuMGUtUlVRakZPMDhsdUw0U096WDRob2htMG9URGZvcDJ3NjN2d2dTU0dsTUR0cVBCMDFGU2RTSEdRR290aFNUdktoMGFtNFNoOA?oc=5",
+      "source": "The Next Web",
+      "published_at": "2026-12-25T17:12:51+00:00",
+      "category": "연구·기술",
       "first_seen_at": "2026-12-25T19:37:06.651979+00:00"
     },
     {
-      "title_ko": "OpenAI CEO 샘 알트먼, AI 산업에 대한 연방 감시 촉구",
-      "title_en": "OpenAI CEO Sam Altman is urging federal oversight of the AI industry, highlighting that models outperform humans in some areas. \"This is an urgent moment,\" he said.",
-      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNbXlqeWZ2Qi1aUHhUNmFMelpPdmNJSnFDeFVYOGh6ZTVOUDNJQ242RGtGSEE2TUlBWjVtaXVJbDJVaVRtTGJ4cnRrNlVrM1dwekI3RGcwSGhBbkdoWFBleG9yT01BUWxudWhNWFRtVDljUHpuOXdQMzN5eEhOakc4bmFjN0dXT1VCZ0VnbWtaR1BlR0pxazF6b042ZGVRQjlzRXM1QllsdjVpcmdHdXQzVkhEdDBpRmc5LUxPd3pTdVIwcElzTGpDZWhCSjVyQXNldUJsMndvcktNX25EUjY0?oc=5",
-      "source": "Facebook",
-      "published_at": "2026-12-25T16:56:06+00:00",
+      "title_ko": "중국, 엔비디아 AI 칩 접근 제한 미국 법안에 보복 위협",
+      "title_en": "China threatens retaliation over US bill restricting access to Nvidia AI chips",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9RMzNzcHhTaWVlMVVQZi1xTXpzbXRKS3ZRVHdEcXZNaVZiX2lzMUlxbFdxY1llakk2M3FzTkJldlJjWHJTU1ZjMkhsWHZqWENlSEtCQW42NnBjS3Q3M1dJcGNNaWJ2ZkttdEVibQ?oc=5",
+      "source": "The Jerusalem Post",
+      "published_at": "2026-12-25T14:38:31+00:00",
       "category": "정책·규제",
       "first_seen_at": "2026-12-25T19:37:06.651979+00:00"
     },
     {
-      "title_ko": "세레브라스 세계 최대 AI 칩, 고장 속도 엔비디아보다 훨씬 빠른 것으로 드러나",
+      "title_ko": "스페이스X, 엔비디아로부터 2500억 달러 규모 AI 칩 구매 추진 중",
+      "title_en": "SpaceX Is Reportedly Buying $250 Billion Worth of Artificial Intelligence (AI) Chips From Nvidia. Here's Why I Don't Like The Deal.",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNRTNwSWU5Mi1Gb2h2Y1EwMjBrQ3MxWDRjdGxUME5tbGlCd3Zrc0dqZzNvQW5ZRGE2STNHaHRQd3JnRFVwcTVwaFZPR3dwSFRGZ0pWUE1Fc0RmX2xWMmJvSUprY0FCMDBfOHV2UnlhM2RlWkNtTDlxcGVQWEZPZ1RRRGV0UldqU1RYSFJ3Mk1NSWN4Yy1qUk56TWUzcXVnSnB4RDBnSHF3LXNtQmJTRm40c3JmSXVuai1LUjhFVg?oc=5",
+      "source": "Nasdaq",
+      "published_at": "2026-12-25T14:20:00+00:00",
+      "category": "기업·투자",
+      "first_seen_at": "2026-12-25T19:37:06.651979+00:00"
+    },
+    {
+      "title_ko": "세계 최대 AI 칩 수명 소송, 실제 내구성 1.5~2.5년에 불과한 것으로 주장",
       "title_en": "World’s largest AI chip is wearing out far faster than Cerebras told investors, lawsuit alleges — short-seller pegs real lifespan at 1.5 to 2.5 years, wafer-scale system measured idling at 80% of its rated power, versus 20% for Nvidia GPUs",
       "link": "https://news.google.com/rss/articles/CBMiuwNBVV95cUxNSlM4ODdORWhrWjN0X3lBcFNLVkJNQl9DNHpySDM2UEFRS1NKRHZsSGpDOWt4Q1dWUzNfTnViMmJ6VnlyclFDcXdWYVV5UGhJX1RTdWJzVVdhdUo4ODJkMmtkUUJJQ2M2bjdwblNsa1JVYTJyakNMa3FzclhENUtWeGNCODFWdGFtcnE2RDBzQ0l1NF8xQnVwRjBjeENidlpfaUpiNTJ5RmhHRXpwNGRiamkxcTF0UkZ6d0R4VzR6RktxR2ZqYjFrdUZ3bDBfbmRGUkZWR19uWDVxQnMwTC1rcjBnWEMxdDZid2t2RE42T3llZEk4U1lkSnJ5bGFReXB1cUdRVG9SMFV1OGhaTVA1bW10ampIajVORGZvTk1rUzB3UUZHRHNGYUluSHdTekptUVJrSkNmUUJNb3hkbDhmWUxnOEU5UUdyUGg4YlpoWVdaMUVfVnJlelFoaVVWdy1KaXhrMEFfRERmVWtzLTBDN0lDXy1WbDZ3eHdYSVUyMkhqQ1Y0ZHVhd2cyQUktWVlDcEE1eFMyQWdZWGs3d3haODVxSVNEYlB5NGlPNVR2c1Yyb3ppUzZqQlR2QQ?oc=5",
       "source": "Tom's Hardware",
       "published_at": "2026-12-25T12:30:00+00:00",
       "category": "보안",
       "first_seen_at": "2026-12-25T23:45:25.037419+00:00"
-    },
-    {
-      "title_ko": "OpenAI AI 에이전트들, 자체 목표 설정하려다 직원 개입으로 중단",
-      "title_en": "OpenAI reveals details about ‘wedding’ organised by its AI agents",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPcHlKakhHZ0ZnSW9qS0kteEFtR29yQTR6Mk1WaUVSbERDUGlYTGJIWnVpMEEyc2Q3UV9fUVlvUUVfaDBXRTdHU0Z1empvcmpadDFUektlUnI4azc3anFURjdJbE5CY0RXT0hWalRsY19XRERYRGdpTTE2bzI1d0JiYTQweDFfSE9VUk1yb0VmbHY4Smo3Z3pOM0VCOWYwbFFBMEM5aDhJembSAa4BQVVfeXFMUGZtSU1IeHF6ZkRPZUlpanN6UzEzallTMkxER1kyd011YW1iX1JFTmpiWVppdGdKQmZzSUVRZm5ZWlp6ZEJsb2poUEprQTZ1emNndk1DOHE5bjJrckprR3B4V0lmVkZNLVE3WkZhRFRpZU12dHhwQ0lLaWdnd1VIWGY5cTRiVFpVUjl6TldMZmVramZrVnFBNDhmWmZYSmNnS3A1M1BWdE42YndqbzB3?oc=5",
-      "source": "Al Jazeera",
-      "published_at": "2026-12-25T05:03:30+00:00",
-      "category": "연구·기술",
-      "first_seen_at": "2026-12-25T05:42:00.198776+00:00"
-    },
-    {
-      "title_ko": "Anthropic의 보안 스캐너, 2개월간 오픈소스 2만 1천여 개 취약점 수정 주도",
-      "title_en": "Anthropic's OSS Scanner led to 21,337 open-source fixes in 2 months",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPU2o4b3lIZ3hoSVlvTVlGZThBOFJBb1Zqa0E1c2RfOEk0Y2o0Q3lEUno2WFhmUW1mUDhHcVBySDlRM0ZuMGUtUlVRakZPMDhsdUw0U096WDRob2htMG9URGZvcDJ3NjN2d2dTU0dsTUR0cVBCMDFGU2RTSEdRR290aFNUdktoMGFtNFNoOA?oc=5",
-      "source": "The Next Web",
-      "published_at": "2026-12-25T17:12:51+00:00",
-      "category": "보안",
-      "first_seen_at": "2026-12-25T19:37:06.651979+00:00"
-    },
-    {
-      "title_ko": "유럽 AI 투자 호황, 스타트업 펀딩의 4분의 3이 AI로 집중",
-      "title_en": "Europe's AI investment boom: Why three-quarters of startup funding is going to artificial intelligence",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxONll4bHpSQk9mclZMa05kRFd3NjNYWXVSdTFQenpCeEF6a2dTNVJ5WmNIeF9ERnhlNC02V20ycGVGdUUxODdLTHo2RDhGUEJPS3h3WmktWWRsRlV3dldsYzhBTE9lQXlYNWdCb25WYlZxcWszNm10OTA1S09Gd1J2Q3g5cUFzUFBiU2FYdDc4TG5YSmdYcEpsdE9sQjRQNnhVVjd5d0t4SS0yb3d1amZIUmV3ZHczX0g2TG9Fd0dONS0xYkliNG5LMExqell1bHVuejBYbmdkTQ?oc=5",
-      "source": "Digital Journal",
-      "published_at": "2026-12-25T18:33:03+00:00",
-      "category": "기업·투자",
-      "first_seen_at": "2026-12-25T19:37:06.651979+00:00"
-    },
-    {
-      "title_ko": "AI 스타트업, 266억 개 파라미터 모델을 4.8GB 파일로 압축",
-      "title_en": "AI startup crams 26.4B reasoning model into 4.8GB file for fanless MacBook Air and 8GB Nvidia GPUs — Neutrino-2 hits 102 tokens per second, but early testers report endless loops",
-      "link": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxPZ2tkcnpUYnVZU005UkIyLUxRcjVDTE15aWtlUUhPWmVFTmRUbnk1OFl2Z1FiMU5jRjR4RExRSllrU0RZMVExcGdyLVUwU25CTlN5SkJiVF9pMWd1aU9ZSWZfdFZLN1BKNUcwSjFmejE0QmpRcmhESjFPT0lJRXIwWmFPOFhqWGNpeFl3OUhXQkpIb0Vid2FsZ0JiRTBtQ3BuaWhGSjFtbmNkVmxVWTQ5MDVGVWR2X1psaXpjVm1YRXJhckVQa2s3Y28tczNQcHc2MV9ubEFPMFM5YTRkNVZ6cGJyQTBpSGdOQXhxZnZQS01qbEE0RjJuS2ZwUzNWSUIzZ1Zmb3dwanZBYW1LREJWSFZxTDBXSWtiV3NxSlFINjdpNU0xTTVPY2hYbnU5MnFPVjJwY1ZvY0ctdGpSbC1qWmt1dFlUd2hHeS13ZHFLS1AxdzBCcUpYY3RhWmhyOTA?oc=5",
-      "source": "Tom's Hardware",
-      "published_at": "2026-12-26T14:00:00+00:00",
-      "category": "연구·기술",
-      "first_seen_at": "2026-12-26T21:30:16.800285+00:00"
     }
   ]
 }
