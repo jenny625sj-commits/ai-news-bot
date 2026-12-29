@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-29T02:14:34.297331+00:00",
+  "generated_at": "2026-12-29T10:33:23.680522+00:00",
   "method": "llm",
   "items": [
     {
-      "title_ko": "중국, 첫 종합 인공지능 규제법안 공개",
+      "title_ko": "중국, 첫 종합 AI 규제법안 공개",
       "title_en": "China Unveils Its First Comprehensive Bill to Regulate Artificial Intelligence",
       "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1IeVRSaXhIeUNEcUhSWGl2LW5UNW44UEZhazJ3cS00VTU1Y3dnUzhwWC14ZzloZlRrb2w4dE5ab0N1VVZOSl9xZG1pdnFRYmY4NnZ3T0Ewc2U5R19UZUNwZjhEbUVSZVVCS3NDWUtraUpCUQ?oc=5",
       "source": "GreekReporter.com",
@@ -12,34 +12,16 @@
       "first_seen_at": "2026-12-29T02:14:10.528854+00:00"
     },
     {
-      "title_ko": "법원 문서 공개: OpenAI와 Anthropic 내부 안전 기준 완화 논쟁",
-      "title_en": "Former OpenAI, Anthropic researchers detail effort to lower safety standards, court documents show",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPdGEtejJNeHlDd2I2clJMakdCaHlLWFFtdW95UnNzR1pEelU0cUYwbWZqUHJLZ3pGWUpnNWRBTTlIS1ZRZ1UzVVlZeENWWFhzM1E1TVU3dlE3Y05mdUN6ZHgzeXRSXzVaOVdHc2tUNEw0bW9sXzJXYkppOHU1TjF5R0UyVWZ2RkQ1OWtwQno0dDd4ZXRiVmE5Rjk0NlB0UnNJRTU5VlI3a1JOMEpCdUw4OTE4bzJyR09YbWpLd0VDT01jLXYwM1E1UjBkaw?oc=5",
-      "source": "Reuters",
-      "published_at": "2026-12-28T20:49:47+00:00",
-      "category": "보안",
-      "first_seen_at": "2026-12-29T02:14:10.528854+00:00"
-    },
-    {
-      "title_ko": "트럼프, AI 칩 수출 제한 법안에 거부권 행사하지 않기로 결정 - 2027년 초압도적 다수로 통과 예정",
-      "title_en": "Donald Trump says he won’t sign or veto new AI chip restrictions on China, but it’s set to become law anyway — bundled AI legislation will pass in 2027 with veto-proof majority",
-      "link": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxPU1NZVGxfQk9uM250SG9BSnMzOEtYRU9EbmpGVXlXVWlQQVZMX0FWWGljRko4TUx0U0Etc29pdm1MdjFCYnRNSmZQU05mUDBBWngzaUNUODAtZTRWMDlnLWxpZGxpSDE5LVpwdVJ6SkNNTXBEYzVhNkd6QUlwMzBiSlZxdUFnSHFyalBuYWVzMUk5Q0NHUUl2MDk0cHdHb09nOWo0YVZGTmdEZTRUaEtCSV9sT1NTZm54UFhCbm5MdE82RVo2UWYyN0ZaMzJleW1wWkk0NlJkTFlpODFSelMwVDN6dFRwWEFMc0VFMEFjcWppV21rZWppNFc2bVU5akNVWWZOdDgtOG83TFBnM0NhWGYwMUd0Y2xnckxlWktvZU1fNmRWcWRyQXBBS1Z3QWZaSkFXMVBma1JzZ1VhejByYnh5RnhXQWxORDR4OXQ0UVlrZEkxcFhobFNR?oc=5",
+      "title_ko": "앤쓰로픽, '스파이웨어' 논란 후 클로드 데스크톱 숨겨진 기기 검사 기능 비활성화",
+      "title_en": "Anthropic disables hidden Claude Desktop device-inspection test following 'spyware' accusations — 'Umber Finch' component could tally keypresses, check open ports, and scan hardware to detect misuse",
+      "link": "https://news.google.com/rss/articles/CBMi8wJBVV95cUxQQkF0V1ZxTFJFZjVTVUx4LTJhRmItWVdrZ3BmRERvajViV1JCeHBRR1hNZGhlQjQ5VUpheE8zZjVlNVh0VW82OGh4aXBaQmRZT2tDaFJRRTVoVUYxb0w0TjVZVExBaUItUUEwbXVGdFYzc2tRWm9hMkI2eW9PZVQ2cGhldU5JMlM1VWxJWUUwdDN4SE1OOFN3T3JCZEJ0ZzhDemx0YkVraWZkSzdwcjlOR1FVNjJxeS1ndVhYS2RtVUVxRlpWejZZSElUVXh6anpvV1lpU0c3QW5IN212OS1ZNzNOU3VxMnZtRXRnMmtBWDRDMl9meFNuZE0xeDJMQ0dyMzkzSnZ3N0xlb1F2WEcxekwyTXBEOVc5cWxneWRxYnJJUGFRZk95dDYyUGdyenVSSGN1RVB3T0MteDNlVDBNYUxrYUN6MlRLN1FPZ3I3SjdBRXY0amZ4dUpObC1WZl9PZWdjREhTNV9IalUzS1BCYXZPdw?oc=5",
       "source": "Tom's Hardware",
-      "published_at": "2026-12-28T18:38:36+00:00",
-      "category": "정책·규제",
-      "first_seen_at": "2026-12-29T02:14:10.528854+00:00"
-    },
-    {
-      "title_ko": "Amazon, OpenAI 통합 Bedrock 관리형 에이전트 출시",
-      "title_en": "Introducing Amazon Bedrock Managed Agents for OpenAI (preview)",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONjFZRzJiSGFOaTJERjRER2p0STV1Qm1Mbm5TTnlIa0g4eHp2aUxTekhiZmFteWl6aDhHM2UzWnlzM0p5M3NwMjVpV3p3b0hXdE1nOVJ2UUtFemU4UTRSU2FIY2pFWmtJWjFBRHcyRHlPOVhlZlRQUzFiTnJSUHNkNE1CWHRISDJZMlI0SVR6dmxhS21JQ0pvX1g5ZFZBN3Z6UElTUkhfLVJaQ2M?oc=5",
-      "source": "Amazon Web Services",
-      "published_at": "2026-12-28T17:08:11+00:00",
-      "category": "제품·출시",
+      "published_at": "2026-12-28T15:05:00+00:00",
+      "category": "보안",
       "first_seen_at": "2026-12-28T18:42:55.994052+00:00"
     },
     {
-      "title_ko": "Google, 암호화 해독 시도 제한으로 Gemini 보안 강화 - OpenAI·Anthropic에 이어",
+      "title_ko": "구글, 제미니의 암호화 해독 기능 금지 조치 실시",
       "title_en": "Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic",
       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5NdkIzOTZtZVNKNDNGZHlUN0tUVUFtRHRwaWRrOWU2eHEzeGY4NmNYSUkxMHZocHVsMWxJZEsyWS1ZNEVHN0JaMklwSFg5WUVYYXNYV3gzSVdxcHBZSkVfVTNtVEVudEs1MS02UmpUb3djdUlRdE9iX2pDcE01QQ?oc=5",
       "source": "The Hacker News",
@@ -48,7 +30,25 @@
       "first_seen_at": "2026-12-29T02:14:10.528854+00:00"
     },
     {
-      "title_ko": "Anthropic, 올해 판매·안전 관련 강화된 감시 직면",
+      "title_ko": "법원 문서 공개: 오픈AI·앤쓰로픽 연구진, 안전 기준 완화 노력 드러나",
+      "title_en": "Former OpenAI, Anthropic researchers detail effort to lower safety standards, court documents show",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPdGEtejJNeHlDd2I2clJMakdCaHlLWFFtdW95UnNzR1pEelU0cUYwbWZqUHJLZ3pGWUpnNWRBTTlIS1ZRZ1UzVVlZeENWWFhzM1E1TVU3dlE3Y05mdUN6ZHgzeXRSXzVaOVdHc2tUNEw0bW9sXzJXYkppOHU1TjF5R0UyVWZ2RkQ1OWtwQno0dDd4ZXRiVmE5Rjk0NlB0UnNJRTU5VlI3a1JOMEpCdUw4OTE4bzJyR09YbWpLd0VDT01jLXYwM1E1UjBkaw?oc=5",
+      "source": "Reuters",
+      "published_at": "2026-12-28T20:49:47+00:00",
+      "category": "기업·투자",
+      "first_seen_at": "2026-12-29T02:14:10.528854+00:00"
+    },
+    {
+      "title_ko": "상하이, 2028년까지 AI 산업 규모 1,270억 달러 목표 추진",
+      "title_en": "Shanghai targets $127bn AI industry by 2028 in new action plan",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQV0IwbjRNQkZXNHZ4TmlwYl9RbkMwdHRzeHhWdmFPYV8teFE2amZBbU52dVNUUTFFNjlMLTZHSnI2ZDZKVF83UENtdXlVOUpWcWZPdzJEbDMxdkN3SGRFa0FLVmtxdGphSkRFbXNpZEZJVlRYaU9RanRKMGhyNjFta2dwaHNycTBhV21GeV82VEgxb28zcXlqX0E0NzBiTmF0eElYekhKdGZuVnRJWkNraHlGZmItR1VlWklFWXhuWURhTzI2VjZR0gFaQVVfeXFMTzkwVE1BMEhlUTFTRjlZODh0dm5lZzkyNEliQ2NyOTBrZWc1RENITVFCcEFhWlZBMzA2TUREcXBzYmxzZnBMa0hEVEFWd2NQQUFmc2xJVmQxaVB3?oc=5",
+      "source": "MLex",
+      "published_at": "2026-12-29T08:59:13+00:00",
+      "category": "정책·규제",
+      "first_seen_at": "2026-12-29T10:33:03.044010+00:00"
+    },
+    {
+      "title_ko": "앤쓰로픽, 판매 및 안전 문제로 올해 더 큰 감시 직면",
       "title_en": "Anthropic Faces Greater Scrutiny in Year Ahead on Sales, Safety",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOU20yTl9yUm5ERy00SU5ULXB0QktVaDliaTZjRU1ORmhGeV9qTXM4TWFBV21HeF95R0RhQ0FMa3JFV181NmRhVU9DNWJUZkxTd1JPN3lIc01vbFlLSmFrMHpWNWVVSTFWLWpsYVhMRjlIcTNxWnRjaEJXYTJGOUctRzQ2TG5mcm1RRlRTcGJ5Y0M5Rmw4WFVxSGVUdnFYb2JnSzBSU1JudThGOHZWbmN4a1QxUnZVclRp?oc=5",
       "source": "Bloomberg",
@@ -57,13 +57,13 @@
       "first_seen_at": "2026-12-29T02:14:10.528854+00:00"
     },
     {
-      "title_ko": "중국의 DeepSeek·Moonshot AI, NVIDIA 의존도 낮추기 위해 화웨이 칩 채택",
-      "title_en": "China's DeepSeek, Moonshot AI adopt Huawei chips to cut Nvidia reliance",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPa2lhanE4QkpCbm1vc3BnQ09yY1I5RGxtOHBHNXk1QTJpampZcWJDSHZnS204a0l5YjRTa3FUc2p4cl8zbmVvUkx2WnltWFZRcGYwRzgtTEw1clNKaWZiMmJkNURNejh0eUdiZmZHWFBDQmhVcnhkcGZtVmIzQ2E1RzItNi1JVzE3Z2dFSU1veGVhemRhRnZkb2trM0EzRmlsLUY3UTgxaVgtY094a2ZuZGR3eFhKV3Boc1pFcmVndWV4cGNERXAwdURFQnV5b0ZLRllpXw?oc=5",
-      "source": "Nikkei Asia",
-      "published_at": "2026-12-27T16:17:00+00:00",
-      "category": "기업·투자",
-      "first_seen_at": "2026-12-27T20:28:22.526462+00:00"
+      "title_ko": "트럼프, AI 칩 수출 규제법안 거부 않겠다는 입장... 다수당 가결로 법화 예정",
+      "title_en": "Donald Trump says he won’t sign or veto new AI chip restrictions on China, but it’s set to become law anyway — bundled AI legislation will pass in 2027 with veto-proof majority",
+      "link": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxPU1NZVGxfQk9uM250SG9BSnMzOEtYRU9EbmpGVXlXVWlQQVZMX0FWWGljRko4TUx0U0Etc29pdm1MdjFCYnRNSmZQU05mUDBBWngzaUNUODAtZTRWMDlnLWxpZGxpSDE5LVpwdVJ6SkNNTXBEYzVhNkd6QUlwMzBiSlZxdUFnSHFyalBuYWVzMUk5Q0NHUUl2MDk0cHdHb09nOWo0YVZGTmdEZTRUaEtCSV9sT1NTZm54UFhCbm5MdE82RVo2UWYyN0ZaMzJleW1wWkk0NlJkTFlpODFSelMwVDN6dFRwWEFMc0VFMEFjcWppV21rZWppNFc2bVU5akNVWWZOdDgtOG83TFBnM0NhWGYwMUd0Y2xnckxlWktvZU1fNmRWcWRyQXBBS1Z3QWZaSkFXMVBma1JzZ1VhejByYnh5RnhXQWxORDR4OXQ0UVlrZEkxcFhobFNR?oc=5",
+      "source": "Tom's Hardware",
+      "published_at": "2026-12-28T18:38:36+00:00",
+      "category": "정책·규제",
+      "first_seen_at": "2026-12-29T02:14:10.528854+00:00"
     }
   ]
 }
