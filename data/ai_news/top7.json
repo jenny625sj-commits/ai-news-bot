@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-30T00:14:04.423596+00:00",
+  "generated_at": "2026-12-30T07:42:24.215001+00:00",
   "method": "llm",
   "items": [
     {
-      "title_ko": "머스크·알트먼·주커버그·아모데이 CEO들, 2월 AI 안전 관련 의회 청문회 소환",
+      "title_ko": "머스크·알트먼·주커버그 등 AI 기업 최고경영진, 2월 의회 증언 소집",
       "title_en": "Musk, Zuckerberg, Altman, Amodei to face US congressional hearing on AI",
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONVQyeERYUWs4d1pqWExia01fb0V0VGsxV2Z5a2VHeHBwYzRGcGpPNDlFd0t4T3pZUmU4bGpKN3RrMXlVczlITnRKVXJ4OXg3VExBN3hOa3l6Nl9LUVQ1VmNIZ0ZubFJsU3RjSkpOTGVfQ2hhQkx0S2RfdTZoclZYVkYzaTZCd1BpZzF6elE4ZENnV3pZQUlHRU9lZHg4Q2R4LWFDXw?oc=5",
       "source": "The Guardian",
@@ -12,7 +12,7 @@
       "first_seen_at": "2026-12-30T00:13:44.371123+00:00"
     },
     {
-      "title_ko": "구글 시스템 해킹, 제미나이 AI 모델 코드 탈취",
+      "title_ko": "구글 해킹으로 제미나이 AI 모델 코드 탈취...보안 대사건",
       "title_en": "Google System Breached by Hacker Who Stole Gemini AI Model Code",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZE5maU0ySG1yaDJUTlM5YWpINlM2Nk5JYzlxaEQwWnQ0bUY0RGcyeEJxbGZGZkNhdXQtTEROei1XUVpnaWxxYXRHdmVRU3RoaXBVQy1DT21zVjVmMElrc3NhTWVPYlBRQVlEazVzN3huQUFyOGotTDFuVXIzMnlwOVpxcWtUbGEzQmFUQW9JU183SU5iQ1lKRXdYcGI0ODlyYURjcS1RQ3FMVGw1M0ZRWWhEeHE?oc=5",
       "source": "Bloomberg.com",
@@ -21,25 +21,34 @@
       "first_seen_at": "2026-12-29T18:36:44.738597+00:00"
     },
     {
-      "title_ko": "메타, 공개적으로는 긍정적 AI 스토리 판매하지만 내부적으로는 다른 그림 그리고 있어",
-      "title_en": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
-      "link": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
-      "source": "TechCrunch",
-      "published_at": "2026-12-30T00:02:26+00:00",
-      "category": "기업·투자",
+      "title_ko": "앤스로픽, 클로드 개인정보 수집 논란으로 PR 위기",
+      "title_en": "Anthropic Closes Out the Year In a PR Hellscape",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNY24xcy16NEo3SWJxZWd2R3U3ZWJEV2VrbzlUMFJjNk9SZ0podUh4dkhpM2JmcUNobThWWGNpM2cxbkNHbUgxN1ZYMS1jcE1rOEYtdUxpWTBvaDhUSVR3UVRkT2hGcUV5b2dZUHJlSno1UUpyRVg0R0tzZVJDTndNekhmdEE?oc=5",
+      "source": "Gizmodo",
+      "published_at": "2026-12-29T19:45:48+00:00",
+      "category": "보안",
       "first_seen_at": "2026-12-30T00:13:44.371123+00:00"
     },
     {
-      "title_ko": "앤스로픽, 클로드 데스크톱 앱의 몰래 기기 스캔 기능 제거",
-      "title_en": "Anthropic removes Claude feature that silently scanned your devices",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
-      "source": "The Verge",
-      "published_at": "2026-12-29T11:11:29+00:00",
-      "category": "보안",
-      "first_seen_at": "2026-12-29T18:36:44.738597+00:00"
+      "title_ko": "한국, 세계 수준의 프론티어 AI 모델 개발 프로젝트 승인",
+      "title_en": "South Korea approves project to develop world-class frontier AI models",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNelN2cWpiOFNJU0lpQkZ6d2VNS29MWUZIazhFZ1BURE53V25oaVgyR0dCcmhnQVpreEFoaTc2U3JIT00yX3NnbWg4TTNZbEdqRk9YVWVtcGxEUjZ1OVdJaEc1MXVUR0tDdGpQSTBLV1VJS21meEtjcTNUQnpWNmdWT3VhbndZMjc4V1duWjVqTk5ZNmJaQmtFclYxQldWbGZIMVpBeHJQR0Q1X1JyZzRHbDNjejZtM3BfNC0xS21kYUpGZWVGZ1RjV0JSWDFDYTNFUG5N0gFaQVVfeXFMUGJBeEhhdzllYUpnZVZQelAzOG9yaVRsaGJVUXlZLWphVWpDRmJVYmJOMXhJSVVLNGc3YW9MRGtmX2N4VXVFNHJxdk9sU3lBTngwMl9uN3NndVZB?oc=5",
+      "source": "MLex",
+      "published_at": "2026-12-30T07:00:10+00:00",
+      "category": "정책·규제",
+      "first_seen_at": "2026-12-30T07:42:08.065089+00:00"
     },
     {
-      "title_ko": "샤오펑 CEO, 휴머노이드 로봇이 자동차보다 수익성 높을 수 있다고 주장",
+      "title_ko": "상하이, 2028년까지 AI 산업 규모 1,270억 달러 목표 추진",
+      "title_en": "Shanghai targets $127bn AI industry by 2028 in new action plan",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQV0IwbjRNQkZXNHZ4TmlwYl9RbkMwdHRzeHhWdmFPYV8teFE2amZBbU52dVNUUTFFNjlMLTZHSnI2ZDZKVF83UENtdXlVOUpWcWZPdzJEbDMxdkN3SGRFa0FLVmtxdGphSkRFbXNpZEZJVlRYaU9RanRKMGhyNjFta2dwaHNycTBhV21GeV82VEgxb28zcXlqX0E0NzBiTmF0eElYekhKdGZuVnRJWkNraHlGZmItR1VlWklFWXhuWURhTzI2VjZR0gFaQVVfeXFMTzkwVE1BMEhlUTFTRjlZODh0dm5lZzkyNEliQ2NyOTBrZWc1RENITVFCcEFhWlZBMzA2TUREcXBzYmxzZnBMa0hEVEFWd2NQQUFmc2xJVmQxaVB3?oc=5",
+      "source": "MLex",
+      "published_at": "2026-12-29T08:59:13+00:00",
+      "category": "정책·규제",
+      "first_seen_at": "2026-12-29T10:33:03.044010+00:00"
+    },
+    {
+      "title_ko": "샤오펑 CEO \"휴머노이드 로봇, 자동차보다 수익성 더 높아질 것\"",
       "title_en": "XPeng CEO says humanoid robots could become more profitable than its cars",
       "link": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
       "source": "TechCrunch",
@@ -48,22 +57,13 @@
       "first_seen_at": "2026-12-30T00:13:44.371123+00:00"
     },
     {
-      "title_ko": "중국, 첫 종합 AI 규제법 공개",
-      "title_en": "China Unveils Its First Comprehensive Bill to Regulate Artificial Intelligence",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1IeVRSaXhIeUNEcUhSWGl2LW5UNW44UEZhazJ3cS00VTU1Y3dnUzhwWC14ZzloZlRrb2w4dE5ab0N1VVZOSl9xZG1pdnFRYmY4NnZ3T0Ewc2U5R19UZUNwZjhEbUVSZVVCS3NDWUtraUpCUQ?oc=5",
-      "source": "GreekReporter.com",
-      "published_at": "2026-12-29T01:01:20+00:00",
-      "category": "정책·규제",
-      "first_seen_at": "2026-12-29T02:14:10.528854+00:00"
-    },
-    {
-      "title_ko": "수학의 '대통일 이론', AI 덕분에 부분적으로 해결될 수 있어",
-      "title_en": "Math’s ‘grand unified theory’ may be partly solved thanks to AI",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOanZPZnRSdzdZWGNXVk9oMlJJLXpWeUlWVlFkQ2tGdlVuSldUajlEa3ZMeEVpdmhFV0V0bVhuLTAyNGEyV1pyUG93OXFLSWd1THdXQmxKV0RIN2NJYzRTd3l6OElxREpwcVJMTTFFSi1Lc0Fha0lkNENRVnlnMnpVQjc1T1FKbXRiMUYxdG5yNm5YNlNJako4?oc=5",
-      "source": "Scientific American",
-      "published_at": "2026-12-29T15:15:00+00:00",
-      "category": "연구·기술",
-      "first_seen_at": "2026-12-29T18:36:44.738597+00:00"
+      "title_ko": "메타 AI 최고책임자 \"인간은 멍청하다\" 발언 논란, 포스-AI 사회 예측도 공개",
+      "title_en": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+      "source": "The Verge",
+      "published_at": "2026-12-29T23:02:50+00:00",
+      "category": "기타",
+      "first_seen_at": "2026-12-30T00:13:44.371123+00:00"
     }
   ]
 }
