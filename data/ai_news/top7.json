@@ -1,69 +1,69 @@
 {
-  "generated_at": "2026-12-30T07:42:24.215001+00:00",
-  "method": "llm",
+  "generated_at": "2026-12-30T16:11:24.550095+00:00",
+  "method": "extractive",
   "items": [
     {
-      "title_ko": "머스크·알트먼·주커버그 등 AI 기업 최고경영진, 2월 의회 증언 소집",
-      "title_en": "Musk, Zuckerberg, Altman, Amodei to face US congressional hearing on AI",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONVQyeERYUWs4d1pqWExia01fb0V0VGsxV2Z5a2VHeHBwYzRGcGpPNDlFd0t4T3pZUmU4bGpKN3RrMXlVczlITnRKVXJ4OXg3VExBN3hOa3l6Nl9LUVQ1VmNIZ0ZubFJsU3RjSkpOTGVfQ2hhQkx0S2RfdTZoclZYVkYzaTZCd1BpZzF6elE4ZENnV3pZQUlHRU9lZHg4Q2R4LWFDXw?oc=5",
-      "source": "The Guardian",
-      "published_at": "2026-12-29T18:11:00+00:00",
-      "category": "정책·규제",
-      "first_seen_at": "2026-12-30T00:13:44.371123+00:00"
-    },
-    {
-      "title_ko": "구글 해킹으로 제미나이 AI 모델 코드 탈취...보안 대사건",
-      "title_en": "Google System Breached by Hacker Who Stole Gemini AI Model Code",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZE5maU0ySG1yaDJUTlM5YWpINlM2Nk5JYzlxaEQwWnQ0bUY0RGcyeEJxbGZGZkNhdXQtTEROei1XUVpnaWxxYXRHdmVRU3RoaXBVQy1DT21zVjVmMElrc3NhTWVPYlBRQVlEazVzN3huQUFyOGotTDFuVXIzMnlwOVpxcWtUbGEzQmFUQW9JU183SU5iQ1lKRXdYcGI0ODlyYURjcS1RQ3FMVGw1M0ZRWWhEeHE?oc=5",
-      "source": "Bloomberg.com",
-      "published_at": "2026-12-29T16:31:22+00:00",
-      "category": "보안",
-      "first_seen_at": "2026-12-29T18:36:44.738597+00:00"
-    },
-    {
-      "title_ko": "앤스로픽, 클로드 개인정보 수집 논란으로 PR 위기",
-      "title_en": "Anthropic Closes Out the Year In a PR Hellscape",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNY24xcy16NEo3SWJxZWd2R3U3ZWJEV2VrbzlUMFJjNk9SZ0podUh4dkhpM2JmcUNobThWWGNpM2cxbkNHbUgxN1ZYMS1jcE1rOEYtdUxpWTBvaDhUSVR3UVRkT2hGcUV5b2dZUHJlSno1UUpyRVg0R0tzZVJDTndNekhmdEE?oc=5",
-      "source": "Gizmodo",
-      "published_at": "2026-12-29T19:45:48+00:00",
-      "category": "보안",
-      "first_seen_at": "2026-12-30T00:13:44.371123+00:00"
-    },
-    {
-      "title_ko": "한국, 세계 수준의 프론티어 AI 모델 개발 프로젝트 승인",
-      "title_en": "South Korea approves project to develop world-class frontier AI models",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNelN2cWpiOFNJU0lpQkZ6d2VNS29MWUZIazhFZ1BURE53V25oaVgyR0dCcmhnQVpreEFoaTc2U3JIT00yX3NnbWg4TTNZbEdqRk9YVWVtcGxEUjZ1OVdJaEc1MXVUR0tDdGpQSTBLV1VJS21meEtjcTNUQnpWNmdWT3VhbndZMjc4V1duWjVqTk5ZNmJaQmtFclYxQldWbGZIMVpBeHJQR0Q1X1JyZzRHbDNjejZtM3BfNC0xS21kYUpGZWVGZ1RjV0JSWDFDYTNFUG5N0gFaQVVfeXFMUGJBeEhhdzllYUpnZVZQelAzOG9yaVRsaGJVUXlZLWphVWpDRmJVYmJOMXhJSVVLNGc3YW9MRGtmX2N4VXVFNHJxdk9sU3lBTngwMl9uN3NndVZB?oc=5",
-      "source": "MLex",
-      "published_at": "2026-12-30T07:00:10+00:00",
-      "category": "정책·규제",
-      "first_seen_at": "2026-12-30T07:42:08.065089+00:00"
-    },
-    {
-      "title_ko": "상하이, 2028년까지 AI 산업 규모 1,270억 달러 목표 추진",
-      "title_en": "Shanghai targets $127bn AI industry by 2028 in new action plan",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQV0IwbjRNQkZXNHZ4TmlwYl9RbkMwdHRzeHhWdmFPYV8teFE2amZBbU52dVNUUTFFNjlMLTZHSnI2ZDZKVF83UENtdXlVOUpWcWZPdzJEbDMxdkN3SGRFa0FLVmtxdGphSkRFbXNpZEZJVlRYaU9RanRKMGhyNjFta2dwaHNycTBhV21GeV82VEgxb28zcXlqX0E0NzBiTmF0eElYekhKdGZuVnRJWkNraHlGZmItR1VlWklFWXhuWURhTzI2VjZR0gFaQVVfeXFMTzkwVE1BMEhlUTFTRjlZODh0dm5lZzkyNEliQ2NyOTBrZWc1RENITVFCcEFhWlZBMzA2TUREcXBzYmxzZnBMa0hEVEFWd2NQQUFmc2xJVmQxaVB3?oc=5",
-      "source": "MLex",
-      "published_at": "2026-12-29T08:59:13+00:00",
-      "category": "정책·규제",
-      "first_seen_at": "2026-12-29T10:33:03.044010+00:00"
-    },
-    {
-      "title_ko": "샤오펑 CEO \"휴머노이드 로봇, 자동차보다 수익성 더 높아질 것\"",
-      "title_en": "XPeng CEO says humanoid robots could become more profitable than its cars",
-      "link": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
-      "source": "TechCrunch",
-      "published_at": "2026-12-29T20:15:00+00:00",
-      "category": "기업·투자",
-      "first_seen_at": "2026-12-30T00:13:44.371123+00:00"
-    },
-    {
-      "title_ko": "메타 AI 최고책임자 \"인간은 멍청하다\" 발언 논란, 포스-AI 사회 예측도 공개",
-      "title_en": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
-      "source": "The Verge",
-      "published_at": "2026-12-29T23:02:50+00:00",
+      "title_ko": null,
+      "title_en": "How Elon Musk Copied Anthropic’s A.I. and Got Caught",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTHo3ZEZ5dGFTVEI4Vy04RlozYVltcTlqUW9Da0p1TnBpVUw3TldYb3VhTzc0bEdQaWYzNy1CZmNGZHJoczJNclNkbGk5OExScXJTZ0J6LXZlYmVRdGR3SFplOHZaWXZRSy12NTVLdDBTWl8xbU4zb2t0YVh5ajctS3NwejRoSDhFa3RPT1Q2blM?oc=5",
+      "source": "The New York Times",
+      "published_at": "2026-12-30T15:27:25+00:00",
       "category": "기타",
-      "first_seen_at": "2026-12-30T00:13:44.371123+00:00"
+      "first_seen_at": "2026-12-30T16:11:19.023503+00:00"
+    },
+    {
+      "title_ko": null,
+      "title_en": "Investors eye space as extension of AI infrastructure bets​",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVlZ4ekw3R0NpbU1BcWFjcmRmejdXdDVyQ29JTDdBYTJoN3pycDNhcFhYZUh0cXZFVTNYU3ctc2VaX0FfQWxmVmIwU1dYTDNZNGlSY1NLcjRNcjdvVjVjb18wZmxicldNR2doWUk3ZU1fTDU4QmpxU21TMVI2aXZ4ZTd2MlpaY1NTeEMwOG14XzlMal9RNndsLS1vSG96V3Fpcy1abnpLQ1g?oc=5",
+      "source": "Reuters",
+      "published_at": "2026-12-30T12:03:24+00:00",
+      "category": "기업·투자",
+      "first_seen_at": "2026-12-30T16:11:19.023503+00:00"
+    },
+    {
+      "title_ko": null,
+      "title_en": "Former OpenAI, Anthropic researchers detail effort to lower safety standards, court documents show",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPdGEtejJNeHlDd2I2clJMakdCaHlLWFFtdW95UnNzR1pEelU0cUYwbWZqUHJLZ3pGWUpnNWRBTTlIS1ZRZ1UzVVlZeENWWFhzM1E1TVU3dlE3Y05mdUN6ZHgzeXRSXzVaOVdHc2tUNEw0bW9sXzJXYkppOHU1TjF5R0UyVWZ2RkQ1OWtwQno0dDd4ZXRiVmE5Rjk0NlB0UnNJRTU5VlI3a1JOMEpCdUw4OTE4bzJyR09YbWpLd0VDT01jLXYwM1E1UjBkaw?oc=5",
+      "source": "Reuters",
+      "published_at": "2026-12-28T20:49:47+00:00",
+      "category": "기타",
+      "first_seen_at": "2026-12-29T02:14:10.528854+00:00"
+    },
+    {
+      "title_ko": null,
+      "title_en": "How to get the AI pop-ups in your Google Docs to go away",
+      "link": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+      "source": "TechCrunch",
+      "published_at": "2026-12-30T15:27:00+00:00",
+      "category": "기타",
+      "first_seen_at": "2026-12-30T16:11:19.023503+00:00"
+    },
+    {
+      "title_ko": null,
+      "title_en": "Google’s Gemini AI code breach is being investigated by the FBI",
+      "link": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "source": "The Verge",
+      "published_at": "2026-12-30T14:28:47+00:00",
+      "category": "보안",
+      "first_seen_at": "2026-12-30T16:11:19.023503+00:00"
+    },
+    {
+      "title_ko": null,
+      "title_en": "Google pulls yet another Pixel AI feature that it hyped at launch",
+      "link": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+      "source": "The Verge",
+      "published_at": "2026-12-30T11:00:48+00:00",
+      "category": "제품·출시",
+      "first_seen_at": "2026-12-30T16:11:19.023503+00:00"
+    },
+    {
+      "title_ko": null,
+      "title_en": "AI Agents Are Destroying Online Privacy in Entirely New Ways",
+      "link": "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/",
+      "source": "Wired",
+      "published_at": "2026-12-30T11:00:00+00:00",
+      "category": "기타",
+      "first_seen_at": "2026-12-30T16:11:19.023503+00:00"
     }
   ]
 }
