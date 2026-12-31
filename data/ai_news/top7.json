@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T10:20:56.092047+00:00",
+  "generated_at": "2026-12-31T18:29:25.321774+00:00",
   "method": "extractive",
   "items": [
     {
@@ -31,6 +31,24 @@
     },
     {
       "title_ko": null,
+      "title_en": "WIRED’s 2026 News Quiz: From Robotic Ducks to Viral Raccoons",
+      "link": "https://www.wired.com/story/expired-tired-wired-2026-news-quiz/",
+      "source": "Wired",
+      "published_at": "2026-12-31T11:00:00+00:00",
+      "category": "기타",
+      "first_seen_at": "2026-12-31T18:29:20.601564+00:00"
+    },
+    {
+      "title_ko": null,
+      "title_en": "I’m a Nurse. This Is What I Wish Patients Knew About AI Medical Scribes",
+      "link": "https://www.wired.com/story/nurse-advice-about-ai-medical-scribes/",
+      "source": "Wired",
+      "published_at": "2026-12-31T10:30:00+00:00",
+      "category": "기타",
+      "first_seen_at": "2026-12-31T18:29:20.601564+00:00"
+    },
+    {
+      "title_ko": null,
       "title_en": "How to get the AI pop-ups in your Google Docs to go away",
       "link": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
       "source": "TechCrunch",
@@ -45,24 +63,6 @@
       "source": "The Verge",
       "published_at": "2026-12-30T14:28:47+00:00",
       "category": "보안",
-      "first_seen_at": "2026-12-30T16:11:19.023503+00:00"
-    },
-    {
-      "title_ko": null,
-      "title_en": "Google pulls yet another Pixel AI feature that it hyped at launch",
-      "link": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
-      "source": "The Verge",
-      "published_at": "2026-12-30T11:00:48+00:00",
-      "category": "제품·출시",
-      "first_seen_at": "2026-12-30T16:11:19.023503+00:00"
-    },
-    {
-      "title_ko": null,
-      "title_en": "AI Agents Are Destroying Online Privacy in Entirely New Ways",
-      "link": "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/",
-      "source": "Wired",
-      "published_at": "2026-12-30T11:00:00+00:00",
-      "category": "기타",
       "first_seen_at": "2026-12-30T16:11:19.023503+00:00"
     }
   ]
