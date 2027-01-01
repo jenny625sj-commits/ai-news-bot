@@ -1,5 +1,905 @@
 [
   {
+    "id": "ab6246f37c656d49",
+    "title": "Apple to scan public iCloud links for harmful content in iOS 27.3",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPQU9Ld210RG5Yb0tpVG43YTVDa3FtMHdaWTBZVXJKRFpiZm9JcmZTdHdyTkRFTnFhR29NNldVRFc1Y0NCbW1JWnpRRG5pUTdFNXBHcXdvdlFydllEYUt1aWhCX3MtQ1ZEZEIwWUJEeVpxWWZzTUQwMEtmQUFIdTNxNkdIOTU4NzVXRExGZW1sSm9VSlIy?oc=5",
+    "source": "A 90s Kid",
+    "company": "Apple",
+    "published_at": "2027-01-01T07:51:11+00:00",
+    "first_seen_at": "2027-01-01T07:56:08.664605+00:00"
+  },
+  {
+    "id": "c8a42495f91a87c7",
+    "title": "Not Even Google is Safe from Cyberattacks: Hackers Steal Code Linked to Two Gemini AI Models",
+    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQV1lPRFdQSmNNd0dYMVRjS1Q0blV5c3hGd05xWFc0V0Uxel9VSVVlWkY2czFTOUhCVWluOWh4czdBamNjb19iMzVUdDZwRmN4clZBRmthMTdTM3FpckhlZGJTMzgwWUFMS2Vkd25iVVFuOVJNVU5uaUtTRlBvNlFocXl3SElTVXVTdGltaWdwa2NtdFNEdzhNTDZ4b2xGVlF1U3VrT1RETU9TcDlLQjI1QVdZNG0wb3lsOWV6b2YyLWZQdkF5THA5bHg4Z0ZpV3lYVWFCTVZEOHhYODZJWTNPVURR?oc=5",
+    "source": "Convergence Now",
+    "company": "Google",
+    "published_at": "2027-01-01T07:49:19+00:00",
+    "first_seen_at": "2027-01-01T07:56:08.664605+00:00"
+  },
+  {
+    "id": "88277771be88dcde",
+    "title": "When does Criminal come out on Prime Video? January 13, with Emilia Clarke and Charlie Hunnam",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNX0hRZi13WS03TFNfMWpfaEZtTFNDbUtVZDVPVlhqVFFhUExYQUs1WHpLNUpENDcyTFNKeVdJdDVNTi1JYjZISlJfdWdBNlRKdmpRSzM4aUpqd2hSR0YydnRZSXhJUFFicmR4eF9iSHo5R3Ryd1dSTXphTFhpSVBYTkwxNDVpcDdHOHBLeWlac1N4YTB3LTh3Zkg3Zk9zR3FtWnoyMlFhMHUxanV0TXVsTnoxcVlxVW1sYjFN?oc=5",
+    "source": "Nacionale",
+    "company": "Amazon",
+    "published_at": "2027-01-01T07:32:59+00:00",
+    "first_seen_at": "2027-01-01T07:56:08.664605+00:00"
+  },
+  {
+    "id": "f73adc0ac30329a6",
+    "title": "Psst! Only Prime Members Can Access These Exclusive New Year’s Deals, Starting at Just 61 Cents Apiece",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQU2ppZkdoMVc5YXZyN1Byc25YMlVERzdFTU1qTXZxaEU3Y1NyLVpWZ2ROaHV2bXNHeWJ5VW1wSDduWGN2RzA0aDhleVFuYlhKSUZ3ZTd1RGh4M2dabldOREZvNWxlcDdpYXF3UFFnY2c5M0VlZGpfZ3ZwNWFndkpkT3hSdlhFVHpV?oc=5",
+    "source": "Allrecipes",
+    "company": "Amazon",
+    "published_at": "2027-01-01T07:30:00+00:00",
+    "first_seen_at": "2027-01-01T07:56:08.664605+00:00"
+  },
+  {
+    "id": "8f11b3231ffebc59",
+    "title": "Anthropic says sorry after 'unintentionally' sending 2.5 years of Claude user data to third party",
+    "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQQ2g3ZGZRc1RyOUdoclowNjlOMmI0QnlYMGtkUlBwQkY4QjlvU1VWUEl4VnllS2tvX1NnT2tpWVV1WnFleEpaVE8yX3FldTlDTUNMSE5uc1MwVWN0eUNKa3d5RGVHOUE5LXM5SnM4aUlPU2dZOTRuSnpma3BFMVNFUzctbnk3VVpOTXZvV2dkVlREd01jNHFDSWlKN0pfU2FwWm9RTkd0NkkzdnhZLWZHMnBSVXV5SHRrX2hJc1ZxdWZfUXdVNFVDUGZMVWdHWmR1OWh3UjhMaUVZb0poZldDQmxmS3RWU3QwcW1GSnluYkRjUGfSAfgBQVVfeXFMT1Z0YWp2TmhsWXptS2VUMlRvcWZ3RG96MTMtUGxhTGloTklzZXlPbzR1bjRoQjNnU01iX3dGelB5YlRVdWM1VWY0TkFpQ3RBUjlIbHdYZ1lPT05SUGJJV3plYTdZRnNpdGQzVURfdEZEUWJBR2s3YUJNdVlXd0hQMkprb3JTSlI5ZUloamF1Vm54eVZWRFpCaVFUUzh3czlMQ2NydWplMVFpb09ZNHprSC1jcTgtWnpHa2kxN0kxWHRneFlJcUdZWXAxT2JrZ3BWekJfSU9rNzhtVW02MEowTDJiR3pQbDJqRXdjSWJaa2cwRVgza0tvbDk?oc=5",
+    "source": "India Today",
+    "company": "Anthropic",
+    "published_at": "2027-01-01T07:19:27+00:00",
+    "first_seen_at": "2027-01-01T07:56:08.664605+00:00"
+  },
+  {
+    "id": "d64d77487f7c7c13",
+    "title": "Your Claude chat titles may have been shared. Anthropic CTO apologises over privacy lapses",
+    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPeW04ajk0MXd6NzVNZi0yODg3Z3hWUkx5b0tsX2t1Q1QxNmRiUnR6cWxleXRQRTJrQ3ktZXVMaG1DSXdUX2lZQkxPMXBjOHk1ZGNlbllDR0c1UVJmRTNBN0RzdXcwVndDMW9GV01SSVROS0tmN2V4TzVxV2VudXdVRWp0WjBxaTk2UDNuNFhHaVJLY21uU2t2a0hTaTlUQm9ic1M2ZkIyZkJfUWQyaU9ZWWNhN0RSYWcxYWVuNElXU1p6djFqZ0ZkY2NSd014RjM3bndLQjBUY2JnTnFN0gHiAUFVX3lxTE1vTk9XT2NydGRQX0FJR3dlLUpzZ2E2dGx1djcxOGJyblpfSi1JOUJxVmZsaVlVYWF6YVBySWw2blVRd2tEZ19oNWxUOGVlajVyMkN3dkllRkxuSWVjeWx1WkhibEF1eVNGZnBhMlFxTDk3NEZzTVF1MDB5RktuUEZHQ2tmSzRqTmRoRDJ5NVNUSUtncGJLTDFsVUVqZVVGeXoyejVuaHZRV1ZtZFg3UDNrbFdoZ3lZYzlRd2gyMWVtZ3VEQ3FmZFlFNTBMUS01cFI5Q1pBd1VQSnJGYWV6dThydHc?oc=5",
+    "source": "Moneycontrol.com",
+    "company": "Anthropic",
+    "published_at": "2027-01-01T07:10:17+00:00",
+    "first_seen_at": "2027-01-01T07:56:08.664605+00:00"
+  },
+  {
+    "id": "78ebb7367d4b21b0",
+    "title": "Amazon Health AI: Cost, Free Prime Visits and Safety",
+    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBVNXM5R3djOF85RFZBU0FZRjI1MUM2RnZIWGo4Mm5BQlY0SEZLc21hN19LSDRTcEozUzItUTdSSHFmMVJrdnhNSmNJSGR4Zw?oc=5",
+    "source": "Fello AI",
+    "company": "Amazon",
+    "published_at": "2027-01-01T07:09:21+00:00",
+    "first_seen_at": "2027-01-01T07:56:08.664605+00:00"
+  },
+  {
+    "id": "52a7fb35eb740610",
+    "title": "Musk: xAI Trains in BF16 Now, Next Run Targets MXFP8 and NVFP4",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNMi11VmpxVEZSdUhfeEJfZkU1Nk5fM2JZaDRwZFR1NUROaWR2eklPRU9Ncy0xSTNuaTFWTzByLWlNbVN2S1FMd1VWTS1GS3NDZU83TjRYY2dleVo3NXNhVGlMY2l0Q04zaUZ1UVlmM192emcwRnR1aGRQQmFWM3F3aTVKel9VbURFb2lyNlllNk5TakhOazB4YnNIOA?oc=5",
+    "source": "BASENOR",
+    "company": "Tesla",
+    "published_at": "2027-01-01T07:03:47+00:00",
+    "first_seen_at": "2027-01-01T07:56:08.664605+00:00"
+  },
+  {
+    "id": "b7cb7bbe7ee7d018",
+    "title": "Amazon Prime now streaming period drama 'just like Downton Abbey'",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWVRJc1R0M0U0Z0s3WG5oQUNSbXNSQUoySnBwQU9aeXNMMG9GYktHb09FRXdvVnByMU9Mbi1UWjM5S3FxZGxXTFdadGdGd1kwWXVKTmhaY19ESFlHSkRBNFJaYm5GMk8xdTczUkxpRzdvUHppYlQ0N2hjaTNQOE9wb2RZLXRwRnY5VHU0SkM1SF94VHpUaWEtbnRmNk5MSmFzY3hJRlR6Rko1VGNxR1A5NE5DMjJ4ZEdv0gG-AUFVX3lxTE9KbnlueUtidkhRdzN2dUFQYk5pajRQUHU0S3JscjAtSEotOWsxQ1R0Q3V5bVVWTzNEcUNhQXh6SE5Kd2ZRTnozajBoNDJWNGVSSU1zT00yWW43ZEstcUFTQkdGZ00xWWVkSmZqUVlwYUg0U1NpWjl0WUlmQUxOdGFzWVdZR3FPTnc0SjA5WnIzZU45UC1fUmY0QXZleVAzNVZRd3RhcDdHaWJZT2MycEJfeHE3d3YzQXRQR25VTEE?oc=5",
+    "source": "Daily Express",
+    "company": "Amazon",
+    "published_at": "2027-01-01T07:00:00+00:00",
+    "first_seen_at": "2027-01-01T07:56:08.664605+00:00"
+  },
+  {
+    "id": "dde5c62fb16c961a",
+    "title": "ESDS Software Begins Sydney AI Cluster Operations With 8,208 NVIDIA GPUs",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdDlXNlRKcXNyUVd0VFFhcXZCRzkxLTBTXzdLS1N3V2F4SG1VMnpzVnNjd1FyRFAyeGhDY3I1aVYzUGIwM0pMaWFNa19QRDRUZktpa09fYmw4dndJRU9xRUM0VERjYkJvMjA1aEpmcU52MzJGZWZpMmMyY2dMX0dOVFFzWjByZW5WMEszNGFBclRNYnhlc0lfbkxUZFkzOHRmbW9xX18tWXZlX2J4bmc?oc=5",
+    "source": "Kotak Neo",
+    "company": "Nvidia",
+    "published_at": "2027-01-01T06:56:24+00:00",
+    "first_seen_at": "2027-01-01T07:56:08.664605+00:00"
+  },
+  {
+    "id": "375c23340861e394",
+    "title": "Tesla Korea Raises Prices on Four Model 3 and Model Y Trims by Up to ₩1.7 Million in New Year's Day Move",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1SS3gwWWtoTmJhM0l6d0VuRy1ka1JWM2RDZkgtcDVjNmVycFR3Ukc4SnlFdmV0MWVucUlqZGJKRDdrbVJVanNPc3V1M1hCaEU1bkFCS2NGbFpGaFAwT2VnNG01TmpFZUJPZE1OeTFULTFZQjFTUWc?oc=5",
+    "source": "BigGo Finance",
+    "company": "Tesla",
+    "published_at": "2027-01-01T06:55:00+00:00",
+    "first_seen_at": "2027-01-01T07:56:08.664605+00:00"
+  },
+  {
+    "id": "63b13d17b5b48967",
+    "title": "Anthropic Promises To Overhaul Privacy Practices After Claude's Data Collection Controversy",
+    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNRUJwc2M1Z1diYkUxZHZZbE5iM1hJdHc4SDZ1clZPWG4zQlFIdXBQRkF0NER5STloeUhBdU9TbG1CbTFiWjFkSDJtZTU4c3ZpcHB1RThTZlVZOTVVZklsT2o1Yld4OXFucUxCTUJENTRQeDExVXZGNWRLWmZLR0xHM19WMm9Hc0xPNjlydnFzMnBaNEZTQ1p4UzlMLUJiY2YtUmFleU9WMEk2Vml5Q0FJaVR6eVgwME5Gblpub2E2eEQ2S1ZKUUx4ZmM5WlYwaEZ1aFhoRjhteDVBV2pXOWfSAeMBQVVfeXFMT1gwRTA5OHJVRm56Z2xkdUhhdXplNkpKSnJfVi1aR3NtbW9RckhvVTRuTzg3SS1aS0dqa256ZzFBYlFmVWFWVUQ2a3BPRkpFX3prV0J1VlBHTXJacGQ3bTdGMWhYWXIxcS1GWGFQeGI2VkhrWEVSdjBfM214MmRKa01YM0duOTloZWVSUk15Vjk0eEpQdUYxZHhLOVJVN1g1TE1kbGR0X0ZsdVZIdWZ2bXVPODhoN1JfTzM0S051WVYzV2xCUkNiREpqVzZFQm5kdGdBbUhzcUxFems5YXpsS0JuWWs?oc=5",
+    "source": "ETV Bharat",
+    "company": "Anthropic",
+    "published_at": "2027-01-01T06:53:40+00:00",
+    "first_seen_at": "2027-01-01T07:56:08.664605+00:00"
+  },
+  {
+    "id": "585b7a9dda73d896",
+    "title": "xAI introduces new Grok 5 model for coding, engineering and knowledge work; Available in beta",
+    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPaHp5cnJrWmVaOEo4YzR0T0NILVFBQXEyVmpnLTc1U0lHeXFhdFdvMHE4bmtmZlJtck50bXY3bEVXTW9KSmRNMnNuQW9WTTA2YndzeVZKX3FyUnRnSDI1dFRTYk5VdzRNM3VhOHlTdUtpMDRjc2FHRTZ1RGxsTFphc2hzb2Q4V2d2ckduX0lpMUY2b3lTVi1VVzNYZ0hKWW9ndEp5S0l3TlQ5bHNDZUkxZXdfNHMxUHFMbzVxZlR1V2lWdURsMDRLdWIxdTg1cDBuWDVEdlJ3UVBsQkctRVZiUTQybw?oc=5",
+    "source": "The Tech Outlook",
+    "company": "xAI",
+    "published_at": "2027-01-01T06:49:11+00:00",
+    "first_seen_at": "2027-01-01T07:56:08.664605+00:00"
+  },
+  {
+    "id": "4f5a7ceba8086150",
+    "title": "'Denigrating Humans' Meta AI Chief Apologizes, but Faces Backlash Over \"Illegal Recording\" Claim",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5MX3hvSXp4V3BMSF9HcVBFYkMzTUpiSHFqRXRsdHVFSWdDc1labzlvM1FfcFI4Y3l2Zi1TdTlLczlWRk95MzF3OE5IWC1rZmJ0Wk1GdkZMUW5SclY4WjJzVDB1MEY?oc=5",
+    "source": "아시아경제",
+    "company": "Meta",
+    "published_at": "2027-01-01T06:47:39+00:00",
+    "first_seen_at": "2027-01-01T07:56:08.664605+00:00"
+  },
+  {
+    "id": "c942d7f67dd3d05a",
+    "title": "Anthropic head of engineering apologises, admits that Anthropic Claude has been sending users' chats to a",
+    "link": "https://news.google.com/rss/articles/CBMihANBVV95cUxPU24yaVVibU5PY2RSWGJrZmJISkQwWUx1YVpoLXp2M1NKaUVkWndqbldDY0c1Z19QRTh5a21lUUEtcy1wYmdTRGZjbm9MVEk3ZnVxQzBieFdCY0ZlLWY5VTJTZHdQVjVjbV9VUkpObVhUTkZJeGlfYjR2OV8ycVZ5dzZ4MF82RnRIbDBDUGYzdGpSNmxCUUVJcFJETngzck4zWFUxbWV6cWU3UTJUUW00UDRneW5ISWxQaW9tME9JaFNUVUxNTENTWnhJRnJVam9LbEZNdFRKZkhubW1vU2h2bDMzOV9VQXpIMEJ3OE9EczlleTJ4NENxRldqZ3htVmtEZ1pqQXZDeWJKSDIyRDRzb2t3STQ0Y1o5SHNQX3R2U1BCblllamZXdnNybVYxWDF3ZXdkVFZWM0s5RERkeGEtVnE2cnJ3ekdxTVgxcFh2QjJydWVzM1VnMU5SNXc5LUhiX2Vxa1pobnhJOXlaVVA0ZVlLbDMyRTJiUlVqS0hXdGFYNW5S0gGKA0FVX3lxTE11NEI0Q1Vvb1ZNRFJhX1pOclYwam5RMjMwNzloZ3MtakpCNVJNMm5IRkppQ2VkT0NnbmdHbkRNRVk3T2pBVkRYVnhScE9GOGVBQU52bkZqdUp6NHBhenRhYWVmUUlqYUZBNEdyeXBHMUIwN3BTTTFRQldVRHpLZVBnZnA2Zjd4ZldyNGl6R0REQXBsSm9ucU5wREpaMFJIalo2R3ZsODJpN24xWEtLbURuWEZTOEtiYV9qNUdLY3FUNmhISWVod3g0NXl6TlFpbHkxNnhyRFBDcTIxSEpUaGcwOXBfaS1FdDNwLUJFWkJKUnp4dkVZZ0F4YzdscjNVUmdVTXFQTDJZZXhJLXFIVnVUV3FuRXpuWmR4c3pZN2VYcmljdFNycVc4VlBQcEFBSWRkd01LcUpINl9VcWFyTVpycVhadHpFTXFlMXU5bVFmOG9tSEdqQ2Z2Z0tfQ2FFa0xQWDVLdDNMRV9CVXlyTU9zNnhCOE03SFdXNlRyaHhnVk1iQmh6amM5NHc?oc=5",
+    "source": "The Times of India",
+    "company": "Anthropic",
+    "published_at": "2027-01-01T06:41:00+00:00",
+    "first_seen_at": "2027-01-01T07:56:08.664605+00:00"
+  },
+  {
+    "id": "df722e74904b92b5",
+    "title": "Five AI features hiding in your iPhone that most people never touch",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxONDVZODU4clV2X2k3SXNMMXpENUt0cGtpQkhyZTR3TW9EaTEwY1EwV2dPejdleWF0bUkwS3d2QnhMNklmLVBhaG9TMWJOY215SjVzZjhBLXlhSHhWOUJoQnJDZ2UyWllKWVY1M1FLQ0VqWGo1Wmtha3daSDY1dDFSUkR4Qy1lWTd6aXd6bnJpZ0FOb2daczlLeXdVZHo?oc=5",
+    "source": "Tom's Guide",
+    "company": "Apple",
+    "published_at": "2027-01-01T06:34:28+00:00",
+    "first_seen_at": "2027-01-01T07:56:08.664605+00:00"
+  },
+  {
+    "id": "fc5e6e83e33b22e7",
+    "title": "BALA 369 (ATAJANI KAANCHE) Now Streaming on Amazon Prime Video",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNnd6QzBGbXotX0pxY1BWU2NEc01VV3V1VkI0WjdiVUktNjg0a1hhdGsxQ1Vib2NCUVU4NFc4S0hZQTB5aU5EZ0VVUTlFVEJ0aWRtSFhpcE1OZDF1NHNmaDZKcHVaSk1TLWFTU3Vta0NraHRnRDFBWUpMRlBrRnozLThGZnc5WWRkNWpqTmloa090YmhFZVZpdlNJNXozaER1NWRjSERuMA?oc=5",
+    "source": "The Hans India",
+    "company": "Amazon",
+    "published_at": "2027-01-01T06:33:32+00:00",
+    "first_seen_at": "2027-01-01T07:56:08.664605+00:00"
+  },
+  {
+    "id": "e2bfcc0587c73fe7",
+    "title": "The year Starship amazed the world and transformed the space race",
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1PX3RUeGl4UmtweHpsZG9CYmE5cERhZTJGVE5heVdfT01kTDlBdUlRc09ENnE4MzhLNk5iUFlVWEluSUJYX0M0dnMyLXhrdmpUNldpZl9fOHFjQ3N1UkVvQS02blRHdw?oc=5",
+    "source": "Ynetnews",
+    "company": "SpaceX",
+    "published_at": "2027-01-01T06:30:41+00:00",
+    "first_seen_at": "2027-01-01T07:56:08.664605+00:00"
+  },
+  {
+    "id": "9bf626f89d518c1b",
+    "title": "Further Review: Apple Inc.",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZWIyVzgzQ2VSSlhIM3VLWTV1YngtbHBRd0JoN2paMHhtOGp6YmdZMG1aSnpKMGRvNGphUkZfeGpHZGwwVHdWUkhEVkp1Tjl3T0hOTGpjcHowSVhfZ2lRWE5LWFBsM0Z6YWpSYmQwSlJzTXlBaUNpODAwNXMzWS1zMVNaSHlYZVZpeUtDWTZpMXZPNHMwLUE?oc=5",
+    "source": "TelegraphHerald.com",
+    "company": "Apple",
+    "published_at": "2027-01-01T06:30:00+00:00",
+    "first_seen_at": "2027-01-01T07:56:08.664605+00:00"
+  },
+  {
+    "id": "e8fe97938260e667",
+    "title": "Samsung to Raise iPhone RAM Price by 30% and Apple Has Agreed: Report",
+    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9XeUNMcHUydGZreEJ4VkFZWktHVGhDOThPVDR1Mnl6R3M2aEFqV0YyMHVGcFVDaXVkZ0ltT3EwcmdLaTFVaWJxS3dhZEt1THdNNS1hSzJoeFZfTVYzX3BuTUE4eEpJbXZScFFGdktBMHlXSVNVS1Y4aGR1Uy05cVU?oc=5",
+    "source": "Beebom Gadgets",
+    "company": "Apple",
+    "published_at": "2027-01-01T06:30:00+00:00",
+    "first_seen_at": "2027-01-01T07:56:08.664605+00:00"
+  },
+  {
+    "id": "f2fb8918d17e4138",
+    "title": "SpaceXSI Launches Grok 5, Betting Big on AI Engineering and Coding Capabilities: Elon Musk Says It Is 'Not Nerfed' in a Swipe at Anthropic",
+    "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPc2NCQlVNc203ZFNJNGlJOXhuM09FLTJRRnFEcFhLQ1ZmeHlNWTJFMXBfai1Mall0Wm5uc1pIRFZlSVc5UEdJRzE3WUVqX1FBS3ZpckNRTEYtZkIzdkhMN1V6cExpT3c4NllMazBFa2ZWUVhDUEwxcEtnMy1IUWdGRWs4N3BUMkZ6cFFzUmRYZXNDWFg5YWxBUXQybXF0OXkzTXdBQlJLY3FkNmNQbFlZQXJCRDVUR3FSZEtGcndvajhaRVJFTDBSMUxBVVdVQUk4SVJORncyRzdicDFlZ1ZjeTRPazBvNTFZeGN4UnZueWJkdXp1VXdTZC1BTmhGa1UtbVFmdEhKUGlQVS01amhvWVJTdVBXcXpoOEE?oc=5",
+    "source": "NewsBreak: Local News & Alerts",
+    "company": "Tesla",
+    "published_at": "2027-01-01T06:26:29+00:00",
+    "first_seen_at": "2027-01-01T07:56:08.664605+00:00"
+  },
+  {
+    "id": "02674cb5e922bc9d",
+    "title": "Tech Executives Dominate World's Richest as Musk Adds $324 Billion",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNM2RnenlkbFB2Q0Q1SzJPaVA0RFExNUNrd21yT3YzTkc3Mko1NmZvcWdxb1R2aTJLaHdVYkVtQjBnR0M2eG5pWURpWVFFSWJlMmttcDI3aDhmWGdyVWE2MFVqcHhNeDhiT3lwTWFuclVvbWt5NDJ0clZoNXhEOTVFNnlTQjBUeU9L?oc=5",
+    "source": "조선일보",
+    "company": "Tesla",
+    "published_at": "2027-01-01T06:17:03+00:00",
+    "first_seen_at": "2027-01-01T07:56:08.664605+00:00"
+  },
+  {
+    "id": "b88edae56efb77c8",
+    "title": "Elon Musk blasts NYT report on SpaceX-Anthropic dispute",
+    "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNNGJLSnh2eEpDSmZBOWl2TGJrdjV2b2ViQkx3S3NoYUdKV29JUkJfdk5yUzNxTjdxSUpTNUVORlluVVE4NVhjUGVFcnJHdkV5LVpEZDRYcW55Q2tNQjljU0RUVWQ1cENrX2RaN0NZUTVlN0RCaXFnY3FJbkZDNWdyVGpqNWVtMkg0aF9JdkpzZldkMjRFU1ZuQWVJOG9obHJxVnluUEZrWndtRDNBLVktNEc5SWZMXzdjck9vakY1VG5rNGRvc2FkV09OSEVTdFhVc2JkeVFaTE1BRHJQaG0zeDg3aHVGMWRfWEZ4UFNDOGpZZ2oxSG9zc2E3LS0?oc=5",
+    "source": "The Mary Sue",
+    "company": "Tesla",
+    "published_at": "2027-01-01T06:15:00+00:00",
+    "first_seen_at": "2027-01-01T07:56:08.664605+00:00"
+  },
+  {
+    "id": "af1617565d00a497",
+    "title": "Anthropic Admits Claude User Data ‘Unintentionally’ Shared With Outside Firm for Over 2 Years: ‘We Shouldn’t Have Sent It’",
+    "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQcGFxanNaSEpJWFBscUNzR0RwUGdWNUVaVTlnQ3cyYUtaUGx5RjlUdGhoV0k5dmhvOFpLNFRUUG45SHo5bEFQTjlhY3V3RWw2bmYtUDFvajA3UmRpLXdybXZoZ0VLc0F3NDJoaEdIdkVBZVQwQU1aNjBFaVQxNDFSemRibnlZWEJFYnVaU0hlQzk2bXp0anVPUFhqSC1FcjVhUkFJUUNiYTlKeF91SVRPcy05My00V3dvZTRMUmdWRzNkXzdvUGZJUndSTDExbGxTVE1mUGtOYmlRdVJQU1AzUGdESi1JY1hEenNzcUFpcjUxS0xCRnoyMVktQ0VQRm1BM0EwejlwUQ?oc=5",
+    "source": "TradingView",
+    "company": "Anthropic",
+    "published_at": "2027-01-01T06:04:00+00:00",
+    "first_seen_at": "2027-01-01T07:56:08.664605+00:00"
+  },
+  {
+    "id": "1f9e21998afa3963",
+    "title": "Hackers are beta testing an iPhone hack on real people, and passwords and 2FA won't save you if it works",
+    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNbW9PeDBubHZCLV9vYXBFa2k5d0F6bGNWU2VXRm1VQmc5a185UDBJNV9FUVZCMkd6anZYenhxWkFyb3NIYWQ0ZWdGVll4SG9WQ2I1dURiNHRIZXEyWEFQMlFrYmlTaVFSQlNnVXNqT09hb2IycUU5aGZfOFczN3R5bjhjZ0N0aGY4M0xxamE3bUdRSzBCYWdIdDBvT1FMYUc1NDY0a3YwN1lyanpfd2FkczdLelRTelgwWXU0MUlEcG1TM09XVmpoNUJVTDdpUjJCZnBJZDhjUQ?oc=5",
+    "source": "Digital Trends",
+    "company": "Apple",
+    "published_at": "2027-01-01T05:59:59+00:00",
+    "first_seen_at": "2027-01-01T07:56:08.664605+00:00"
+  },
+  {
+    "id": "7fb7e67528617eb9",
+    "title": "Claude privacy lapses: Anthropic promises data safeguards, vendor audits",
+    "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPSUhZOWpuQmR2ZENjMndEVldJSm9fdmZLWWE3aUQzbkJVVzNUUklWTWw0cjNPMm5zVmZNMGFRd1JwaGY3VnhtRVA2Vms0VlFxRTU0dEJrZjJzT1NaazlsSHFKTWtZWTBlRzFVc1daTGlGRlNWWGpXa3BrSmR2X0lCbDVjRWZ1N2pnM21Ib0M0N0hYYlJFQVBLemFOeG9RVTI0NElPcXJKRXNMUGpvbXp6VHNLczNxUllBWGZSYjh0SUlCekN3QzB1YWdyVm1UZTFydXo3T1pwUERicDJpY1R4TG1ISFYtV1ZXZkFRYTVfQmvSAfYBQVVfeXFMTU03bnRoc0FUblc5Qm1XUVNfbVlCX2IyQmdjTm5SYk1vd2FUOW5KN0daSXdDbWhxa0ZNM1dCUjZPSm5ycGIxUUIyS1dBY2c0NWQ4dVhpbUYwNDRFdTdKR3VfRW9nY1Y2TUZsVkhzX0NJd3F2b2VabTl6TkNNMkU2c3B5T3hBc3NmNVg0ZFBIMHN2c0dOeV9kT2k2RGE0cmx0WFExNmtWMFV3V1FiZkRvdlNhTHkyRUt4NkpjckhibzV5c0JxUE5qdnpWYmpJUTcxTWJ3WWd1c3VLUjEwQ1E3TUZwVHRab0dPTE1uN1NMYmRnQ0lLZU5R?oc=5",
+    "source": "Business Standard",
+    "company": "Anthropic",
+    "published_at": "2027-01-01T05:58:31+00:00",
+    "first_seen_at": "2027-01-01T07:56:08.664605+00:00"
+  },
+  {
+    "id": "23e2b6bc988caa74",
+    "title": "Anthropic to overhaul privacy practices, audit vendors after two incidents involving Claude users",
+    "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQRU54OUdmYmdES0JBVncxVW1teHVFaWZkY1V3bVhWYnphSmRiN1hWQ1o0UVRqeUo5Mmk4ZzFmU3RYd0xRZzAxWnR4TjJYOWJIemxBcWg1aGxyZ2lndFZsdGFXanNHSmpnakxkM0pqLVg4TXhtdS11STJtQ2lWOW9XRzNNUGNXbXVpZVlPYi1aT25LQ0NQOGZrcWJ5NDZmSjB1U1o4cGFhWEZfbWtpaU9GRV9JQmg4OXVoX1pYRTVPd2lvT0NXTUFnNWdnd2I4dktQbDJPQXRQSHF1c2pBQThnSkhYWmFoMnFaZ25WT3NSMUR6UFEtVWVSemhMd0lHRmQ2YkdMadIBhAJBVV95cUxQRU54OUdmYmdES0JBVncxVW1teHVFaWZkY1V3bVhWYnphSmRiN1hWQ1o0UVRqeUo5Mmk4ZzFmU3RYd0xRZzAxWnR4TjJYOWJIemxBcWg1aGxyZ2lndFZsdGFXanNHSmpnakxkM0pqLVg4TXhtdS11STJtQ2lWOW9XRzNNUGNXbXVpZVlPYi1aT25LQ0NQOGZrcWJ5NDZmSjB1U1o4cGFhWEZfbWtpaU9GRV9JQmg4OXVoX1pYRTVPd2lvT0NXTUFnNWdnd2I4dktQbDJPQXRQSHF1c2pBQThnSkhYWmFoMnFaZ25WT3NSMUR6UFEtVWVSemhMd0lHRmQ2YkdMaQ?oc=5",
+    "source": "ET Enterprise AI",
+    "company": "Anthropic",
+    "published_at": "2027-01-01T05:57:53+00:00",
+    "first_seen_at": "2027-01-01T07:56:08.664605+00:00"
+  },
+  {
+    "id": "cade54a5b929fdbd",
+    "title": "SpaceX Targets Rocket Launch for Thursday, January 7 From Cape Canaveral",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOamZUSzAwYXV1UXROQlBYTXdjNFRjZ0I0VXJEOGRvaTFqSEZVWGtOelVXMHotdWVwamNrcS1PREkweEVFMVBIRUdmS1M1bUtHUFdkZ0t5eVRueDREdTd6UkNxYWVFT3ZOV2tPY1RMdzRGUGtLd2Utd081bDV4aXNURmtRUGNJalVZUGc5R0oxbWJvUVVJZHFzRVJiRFhXdDlLQWp4M0IxUmpNWmpt?oc=5",
+    "source": "Space Coast Daily",
+    "company": "SpaceX",
+    "published_at": "2027-01-01T05:55:21+00:00",
+    "first_seen_at": "2027-01-01T07:56:08.664605+00:00"
+  },
+  {
+    "id": "cc4c5299cc1f2430",
+    "title": "What’s the Biggest Gadget Headwind? And Five Gadget AI Questions for 2027. ARD #241",
+    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB2YnBTaUpaMHk4UkE4WldqUENub1ltUU1qMUpHbTk4YmJ4WDlLdXlGSm1qN0NxUExEY2tWcTVQd28waXA1YnVPY2FraVRnN0xPV25UbWgzdWp2VFA2NlZEcjhGdjFISkVLTDNhWDFSS204MkUxWDFTSWRR?oc=5",
+    "source": "AI: Reset to Zero",
+    "company": "Nvidia",
+    "published_at": "2027-01-01T05:54:54+00:00",
+    "first_seen_at": "2027-01-01T07:56:08.664605+00:00"
+  },
+  {
+    "id": "8bd0e93f8a1db08a",
+    "title": "Has the global \"AI Top Four\" taken shape? 220,000 NVIDIA GPUs forged Grok 5 in just 11 days! SpaceX has joined the AI front ranks.",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdklDZjdBWFlXUE9rdFNCSm5nbjJuXzcxb2lOTzdUcnZCeHFZZXdYUUdnV1hGSkQ5UllIcHM2UndBVVIxWDNacXJUZHFlNXpCd19KeGN4Z3oxRDdROE9YZzE4ZkJKVzBqbm5iUnhkSzRRTkRSZktoM2lhRzJJYmR1Z3NlaVljOWlyUGtnUjZJemIwZDhHeVJSUkR4WQ?oc=5",
+    "source": "富途牛牛",
+    "company": "Nvidia",
+    "published_at": "2027-01-01T05:53:30+00:00",
+    "first_seen_at": "2027-01-01T07:56:08.664605+00:00"
+  },
+  {
+    "id": "326fc8271e6be6d9",
+    "title": "Google’s Unreleased Gemini 4 Neon 2 AI Discovers Unfixed Linux Kernel Deadlock",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5WVnBxSkdSaTVZcFNjbDR5RFhhdnctVWVtNlpHdGFRcUNOLUY5TEdjVnNCMDJuMWpXa3hYQXFJZWtVeGkwaUwycVdDcFhYMU9VMkg0Uy1xM1Rsdw?oc=5",
+    "source": "CyberSecurityNews",
+    "company": "Google",
+    "published_at": "2027-01-01T05:52:33+00:00",
+    "first_seen_at": "2027-01-01T07:56:08.664605+00:00"
+  },
+  {
+    "id": "0ce80aefdb39f69a",
+    "title": "Elon Musk Shows Off Tesla’s Optimus Gen 3 Humanoid Robot Playing Soccer, Carrying Couches — ‘Not Canned D",
+    "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPeEFtek84SVRkVnA5TS1DR0w0bHpqaEJzMXZ1eEt2OWZER0ZZa0xleUNtMWE0aXkzdkdRb3d5bWNoRG0yTVB2VDhkVlBfNzBHMERwWXNIR25PdnVlaC1QV3FjaUtVMGtTVC1zcFFrWHpXOGZWM1ZNNjBGb1ZTM3NhN0RKSXpVd1RNYVZvamhIRjFqM2F3MUlTaG9MWVRBMVZxYVBiUEVQZG1UQXFzTGYtMVZPWUR1dUJqUGZFMTQ5YUZrY2lpei1mUDZha2xMTDBVVUFhdm04SmhyWUZRSHpUdDFUNUVXV1FsamgwSU93UFNlbjZYemxUTGppTEJtS2hT?oc=5",
+    "source": "Benzinga",
+    "company": "Tesla",
+    "published_at": "2027-01-01T05:51:19+00:00",
+    "first_seen_at": "2027-01-01T07:56:08.664605+00:00"
+  },
+  {
+    "id": "e060a3bf48c97db3",
+    "title": "U.S. Approves Space Data Center for Startup Founded in 2024",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdGZzOThTZm8tNG8wdXgyUzZ6Sm85TXpCUDdnZkFTSnJlVWN1ckZ0TS1MMHRwd3J0aHJWQ21WVUVMem91WmZWNXJId2lhWkphUUdhUGlxcDFRSE9JVkhWN3lFWFdOLWtmOTl1VktVN0R6TnhWdFVYQ3NiMmZxVzc1TVdCNEt1aGt4?oc=5",
+    "source": "조선일보",
+    "company": "SpaceX",
+    "published_at": "2027-01-01T05:49:32+00:00",
+    "first_seen_at": "2027-01-01T07:56:08.664605+00:00"
+  },
+  {
+    "id": "4e4482d8aa7d596e",
+    "title": "Anthropic Audits Data Practices After Sending Claude Data to Sift",
+    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQczJaM1VDcWRna05aYmRtYjJCc1NMR0pBaE53Y0FxM0UyOVJLTDhxU2Z6YmRWNTNYMGVyRnZqdWp4MGpUeG1GZDlzYTZJelpXRm84RTliczc2WXF6d21KRUVsZlpWa0kzZ1FiTGZ5RGM4X01WN1EzSk4tLTJ0ZlZjRExxc0JKc0toT2c5UXdGRmFkQ01TbkVtOXM1bjVnbWdMZ09tZFExVXFib2E1VmV3Q3BlVXZuUUJIWGI2ZzFlSE8tUQ?oc=5",
+    "source": "ClashReport",
+    "company": "Anthropic",
+    "published_at": "2027-01-01T05:41:00+00:00",
+    "first_seen_at": "2027-01-01T07:56:08.664605+00:00"
+  },
+  {
+    "id": "737a83632e941f5d",
+    "title": "ChatGPT's Mac app leaked private code despite privacy opt-outs",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxObkh4bElJVXdLVlJ4Qk9pMTRSajF4MEdZci13NW9idHRBVHAtWkNGSjM1c1JtWlRFWlVrWVZXbmZfc2htdzBkRnRRVUtiWHBaN0Vwbk9KcUNYSE8zUjlaSTRZX2hlbWNwWktSLXBLTjc0eEZnNk10SHd3U01oZ3lRVEt4a21uZ2JTaU9Cb2RpeXdkT2FmZnF5X1hYeGw?oc=5",
+    "source": "Dealroom",
+    "company": "OpenAI",
+    "published_at": "2027-01-01T05:37:24+00:00",
+    "first_seen_at": "2027-01-01T07:56:08.664605+00:00"
+  },
+  {
+    "id": "aa023335a1f9f5a9",
+    "title": "Musk’s SpaceX shares fall after engineers were caught using rival AI chatbot Claude",
+    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQODBUV3Fvb3cza05RbUprNXRUYTd6Q2gxeHhJeW10UGc2TS1aSFdXeTFtcFhBZmNKdHRpb2trUENZaXFLYjdwOXlUN1piZS01V0JRSFJ2ZHUxeHJPUzB0V2xmQTBQeVg2M0o5cmFhWXd6U2hjbFVZRmswbzhtY284cHdfOElZbDRWRUdmZEhxYUE4RUdHSDhSVXhjdGpoNzFMS0JiRkVxWWY3UXhOajllcWwtOWU4cTVYX1BIbXZMOVIwQdIBvgFBVV95cUxNbDhKLS1yVlF3cDdSMUU0NEthNHdwRXluQmdGaU93a0t6Zk9ISnM0TV9VZnVIUlZ0X042aHdMSEZFVmpYUElubkVlQ2FXUnJHMG9uX1FMUDFfOC1RaWhRdGNiV1BXS2djc3k0VjdGLUFwdU5tVzB4U2R0NEFiUkFPejdVRFpRS0QzTDRwRVFtZkJyWVNMUVlNSHZJQjBXbmlFNlNNQXhsRFY0UVdFQnJPLXhJb1d0aXNVWlZ1TFF3?oc=5",
+    "source": "The News International",
+    "company": "Anthropic",
+    "published_at": "2027-01-01T05:34:00+00:00",
+    "first_seen_at": "2027-01-01T07:56:08.664605+00:00"
+  },
+  {
+    "id": "32a0e762f6d8371e",
+    "title": "Anthropic Sent AI Conversation Titles to External Company for 2 and a Half Years",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNGVTUGRuR1c5UHpQcHpralQ4cEozNFhPX2NOeXVYa2tUbUNteHRLRUN1WWZ6M1RZaHpMaUZBekFMRndFY3NJLTZSXzR5U2RnZEo4aXZJU09Yb2h4T0FRUW13TGtoMklsd3g4ajUwdGNaRWd5ZldQRFhyWnZyZFcwczhMZkFJMUNk?oc=5",
+    "source": "조선일보",
+    "company": "Anthropic",
+    "published_at": "2027-01-01T05:33:30+00:00",
+    "first_seen_at": "2027-01-01T07:56:08.664605+00:00"
+  },
+  {
+    "id": "ae639c84cdc8fb47",
+    "title": "Claude Desktop sent private chat titles to fraud firm Sift, researcher says",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONzlnM1NvZVVIQUFfZmwtQnZqcFBuXy0tZ01LTVpwODFDMy0yaVl0N3ZFWnNkem9yZEJoWDVWUllxdEdFVFg2VWI3YzZWQ2FkWHlCcjN1anZzSHN4cDFVeEQwMXY2RWpDTzR5bkZIVjlhNVRPNHdybXkzZXQ4YjMxN0FXaS1IaWotTVQ1LUN1T1JtV2pRX3g1Q01QRktPcW5XY3BpUDBxa0xERDM4?oc=5",
+    "source": "Dealroom",
+    "company": "Anthropic",
+    "published_at": "2027-01-01T05:33:18+00:00",
+    "first_seen_at": "2027-01-01T07:56:08.664605+00:00"
+  },
+  {
+    "id": "9caf8b463ade34a4",
+    "title": "Tesla showcases humanoids amid growing fears over AI-related job losseds",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZDVUekNoQllDU0ZtUEtueHVfYmc2QWlNbTdldXVFRTY1SHA0RmdCR0xwLWwxM1FDYnRDOXRmQzR0R1hkYnFyeHFJY0xma291ZVdxSnBIckZCSUJTVDFEOEJDVUR6dlkwQ05MYlNyQ3BXb3ZnbF9OZWVlSkVLZzhjNk9kYXFTdkY3dG80Y05ZdTlOVFpDeUYtRnpPQTlLMkRvY1dQZmVidkJYUzEwTzJac3N3WFdHTGJidDJBMFNLWdIBxAFBVV95cUxONTFsbWVBekRidF9WWkR4WGZXSlE1UWlHZGtLUUFzVjg2OTRBWFMyRlZiRmozTGxNc2VQejVvWHMxY2xnOVZ0aThsek5fWndxVDNvREdNMlBfS3lzOEJwcVhuTzZpWXF6LXRXYmJuS3lHMG4yN3dvREtqdTUtUTRRRll0eHdJcGlNSllJQWNOYk1kaHpkZVdQc3pabmZrdmxKYkxZNE0ycDNqVDVITkFxc2RJWWtWUWM5RXBOOFVhbWRjb0JO?oc=5",
+    "source": "Al Jazeera",
+    "company": "Tesla",
+    "published_at": "2027-01-01T05:27:19+00:00",
+    "first_seen_at": "2027-01-01T07:56:08.664605+00:00"
+  },
+  {
+    "id": "09baa786c108a227",
+    "title": "Ted Karras, Ryan Fitzpatrick celebrate 2027 arrival with karaoke Creed",
+    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQTUxkRExTSVlPeTdHbm4xMThiaWpfX3hvM0lxbmwxcXBvM2dlUUthVV9VS2xpMFdhWVh0YjhsU1pWVW1RTlRPb1FrVWRWYVRYVDlKU3NtSlY5N3BGMUh2Mi1SY3hQZ1hVUVVOMm1LYVpoNUNvakY3VmVjUl9oN2M1UENpdW82MC1vanJJWG9JbDlLcXh5ZXlSc2dROFZQbDZFM0pJR1dDUkJraE5IYWx6UHBJVlFCVC0ydmgyNzlWRkVHZ2xaMERCRWZ0OGdUN1hPUXc?oc=5",
+    "source": "Cincinnati Enquirer",
+    "company": "Amazon",
+    "published_at": "2027-01-01T05:23:00+00:00",
+    "first_seen_at": "2027-01-01T07:56:08.664605+00:00"
+  },
+  {
+    "id": "87d9fc6b6f64a7e5",
+    "title": "OpenAI Disables ChatGPT Desktop Feature After Git Diffs Sent Despite Opt-Outs; Windows Impact Unconfirmed",
+    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPdmRKLUtYT2pWZ0pGZDdOYjk5Wk44b0hDOHNsa2tlXzc0QVRXaHg1ek9xMXZzS1ptWVFmdEFWQkY3UWJhaEpQTGs4R3BVZF9SMHBXNkZfallJWUhJYk9QRmJsT2E5b3B4YVZXd0NWQTh6bVlrMU5MbF9tai1XMUNnbmExQXFsa3BUMjZZR2djUTh5aGVWNzFQSUNPbFY5TC1VQ1dNaDZta2dpUXhObEJkcm1YQTNqTTdaRmRXamF1TGNhTDRPdzM3ZUpxX1Vvd3hidlhRdTFITUNWQQ?oc=5",
+    "source": "Windows Forum",
+    "company": "OpenAI",
+    "published_at": "2027-01-01T05:11:52+00:00",
+    "first_seen_at": "2027-01-01T07:56:08.664605+00:00"
+  },
+  {
+    "id": "52383088ed73f5a4",
+    "title": "Netflix, Prime Video, Disney+, Apple TV: 10 of the best new shows to watch in January",
+    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOQW40VFlBbWJQYm9vcUYydWNoaHcwTG10Z2J0SVd5bXRmS1pNSFh0SF84Qk1Ecko5ZUJBOHdkQWNEX2tac0doZ0xFWGNYcXZxODJYZV9oaUdMd3dFRWpaZ2hOTW0xRDRWN1BJTW9RRVYtTUZrRnBDbXhJSlh1RWJ0QjNIckpiYWhFd1hCeXR3T3F1YjZBYThuZXBIcU5JSmQyX0tDbjI1MlRWRW9kM0VfTC1aZ1ZhSTBQcWEwRzB6RjZ1Umtab2lIWUpsM1dqUVotOUE?oc=5",
+    "source": "The Irish Times",
+    "company": "Apple",
+    "published_at": "2027-01-01T05:10:08+00:00",
+    "first_seen_at": "2027-01-01T07:56:08.664605+00:00"
+  },
+  {
+    "id": "d5ba52f45273339d",
+    "title": "Anthropic Says It Sent Chat Titles, Other Data To Fraud Vendor Sift",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTUNDYk41NHF0cG00cWQ2ekVfUGpVak5TdkFWcEZxbVpYbmliSTZ1Nmlib3N6OTYyUDZPcW1jWnVGdE1DQVBrdllqa1FhWVlsSVoyZ1BrN0pLMXZuQzFxOFdaLUUzMGxsWk04Z1FOc0Zwd0JudDBMWGYySWRuVlZQMnhhWVFmdDE4R2ZNb3c0Y0xpQQ?oc=5",
+    "source": "Yahoo Tech",
+    "company": "Anthropic",
+    "published_at": "2027-01-01T05:05:00+00:00",
+    "first_seen_at": "2027-01-01T07:56:08.664605+00:00"
+  },
+  {
+    "id": "9999ecd3f64a23fc",
+    "title": "MacBook Neo vs Air: $699 vs $1,299, 8GB vs 16GB",
+    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPMW50QnVpeDFxeldESHZJeXp4MkhncGRxY2xwVFN1QV9zbVRXb1ZRcXVIZGtHd0ZsOGMtREd0NEVubkdvVE9jQ3R6V0poX3djMkVnSVk2aEVPOXB6aEE2dEw2Y05vNWRDTldXWFVsWG43X3RqUjJBNElBdUYzRzd4TVowX0Y?oc=5",
+    "source": "shattered.io",
+    "company": "Apple",
+    "published_at": "2027-01-01T05:00:54+00:00",
+    "first_seen_at": "2027-01-01T07:56:08.664605+00:00"
+  },
+  {
+    "id": "b17822f40a40a185",
+    "title": "Anthropic says it 'unintentionally' sent 2 years of user data to outside firm",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQN1QxMEJjVVpFOHRFQTRCbHNYUDlENzVzWC1fRlBNS1dEY1d2a2xUMEhzaWJvV3l6b0pmcGo4RVVQY2dLNllxbDB5ZDVKRklXemM3cURxR3haNUpBMU5ENmp1LURURE1HQlh0X3UwZkJjMmNOT0VaZDVNaldOQ0EyRU1WaEhtMzVkZUMtMkswZFhxWmZZNXJkdXlaNlg?oc=5",
+    "source": "Business Insider",
+    "company": "Anthropic",
+    "published_at": "2027-01-01T04:53:00+00:00",
+    "first_seen_at": "2027-01-01T07:56:08.664605+00:00"
+  },
+  {
+    "id": "425aa5c31e3ed630",
+    "title": "Tesla Gave Us a Video of Robots Playing Soccer and No Reason to Believe It’s Not Fake",
+    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPeEREaVItTzBjN3BzYlFSYW1UQklqMEFrMzhUMlZtcGd1YnJHVzhHMmxvTjFFeE1rNHE3azZmdXpZaGVhR1FlWkljbHFjTXJlM2NHaG0tajVENlVwcEhCdkRobDl2Y0FONUVMWmNGMXlISi04d25jWHdaMFNtMUlUNWphVzk5RzYxbktWaFN5N3h2QXhlRDVIS3VIeFh4UVNYM08xanl6Q29aNlpxV0JHODNoZ1RWRDRLSXFIRWdTTGFWdw?oc=5",
+    "source": "Inc.com",
+    "company": "Tesla",
+    "published_at": "2027-01-01T04:51:26+00:00",
+    "first_seen_at": "2027-01-01T07:56:08.664605+00:00"
+  },
+  {
+    "id": "ffe24bc25b0a1661",
+    "title": "Anthropic's Indian-Origin Engineering Head Rahul Patil Apologises Over Claude Privacy. What Happened?",
+    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPeTdKQVVWZWZfUVVuMEdyNFdEOTlacGtxcFNaVUhlcTBhbDdrMnh6dWxtVnNXLXBZNEh5M3lyXzM3WGJVckZSUXlYT0NZOHN5OUl6UG1LNWdVUDdtQ3Q0cGUwTXpLTFRNOEo1ekV4NDhocnJXRTNSdVpEMWdHVjl5cTg4c281RExZenVOSDV6NkNQcVpoTzEwakk5a3ZvZlBSZXpWLWlYRlBzNmJKdDdTQTYxX0p3Q1NnVkhaNEpHTk1mb2xEUmdyVFFaWG5BYjZjem9JZ2dGcGRxUdIB4gFBVV95cUxOckM4ODZUM2Q4NVotMkVXWlNTY0FuS3drZjJMcmktbU5GUXlrV1k1d09QcmkzdWVaemQ1bUU2UlloNmIwS3EyT3BDRDA1NHh2eXZhMFBLSFpycmJKMUM0U0RnSmZtaFMyZXJHaER6V0hKVmtPREtyTkFWX2ZXUG5FeExqYml2bXBkclZvQUlPOU5FTVUwREw1UjlfQTlCZy1keGVGSXp4cG9GSEVRaEZMN09qTlJ4RDdGSmZlRDRRc3ZPcHRhUG4xUGVwUkV5Z1JoY3A4dnAxa2thSEt6aWZtcEtR?oc=5",
+    "source": "NDTV",
+    "company": "Anthropic",
+    "published_at": "2027-01-01T04:43:37+00:00",
+    "first_seen_at": "2027-01-01T07:56:08.664605+00:00"
+  },
+  {
+    "id": "f057000b02cff379",
+    "title": "Google raises Pixel 11 prices by up to 29% in the UK, Germany, and Japan four months after launch",
+    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNbFJlQTQ0d0NQRHVkZURyQlpQQzRlRXNRRG1TdjNKLW9KVjMzTmlzaTJyS2VRbFQ4aDVidDRVbnhjS3VramVQNFUyV1JnZ3pvM0VVamloakFXTU9VSVZ4aU1kaklFWlRpcUhSdWFNRHRralI0MW1qak1IWnlkanVrZjVJSU10VElYSnJoLTJOOUF1U3VDTnFscmY3ajdHZndYUGZBdUtqeDNCaUdmckRxUjVXRkpYTHo3WnNtcEJybHRrb1ExdGhxT1BLclE0YzFEQ2FSdF9R?oc=5",
+    "source": "Notebookcheck",
+    "company": "Google",
+    "published_at": "2027-01-01T04:34:42+00:00",
+    "first_seen_at": "2027-01-01T07:56:08.664605+00:00"
+  },
+  {
+    "id": "61e5935b4e3a1bb3",
+    "title": "Apple iPhone 18 appears in new renders with redesigned rear panel and unchanged Dynamic Island",
+    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOcTNzWnZVN1E3ajN2UFBVMjY2V21QZ21YVlM1bHRHanpKWk1UcmNncGhoQkh0eHRPUk1hbHBqa2psbGFYSXZnRVRXemI4WS1ya1lXbjRYekVCVWs3ZXh2eExEbWVCZ1NfcFQ3SjNPLV9xNEwxRC0xWldsemswb043bUI5ckNLeldmaEk1WURzM18tNkctcUw2V1g3MFJKcUlqa0pxZXJvaThoLXduLUN6X0I3d1RKREkweUNYbHpUcC0xXzc4YWs3QUZsaGlCNUFpUG5IMzdR?oc=5",
+    "source": "Notebookcheck",
+    "company": "Apple",
+    "published_at": "2027-01-01T04:33:00+00:00",
+    "first_seen_at": "2027-01-01T07:56:08.664605+00:00"
+  },
+  {
+    "id": "c7aa13f54072d0b9",
+    "title": "Why Google, Meta and TikTok Couldn’t Block California’s Social Media Law for Kids",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMk50ZEc2OXdmQTB3eEpKaUI1UTBSMTc4d0xqZ2ljTlNjMXVaMmxZbkVETVFaMmNBRFYtdkFjMmFfWk1SVjJKdV9XUTVaa0pyZjNmeXhiRnNzUWR4SWN5TjNoTjJScTFDOEIzZUxSdnUzWVdVWE10NXJHeUV2TjJwYW5iaThNOUNqXzhTODBrSnl5TGNoTDJ4UEdR?oc=5",
+    "source": "Law Commentary",
+    "company": "Google",
+    "published_at": "2027-01-01T04:30:00+00:00",
+    "first_seen_at": "2027-01-01T07:56:08.664605+00:00"
+  },
+  {
+    "id": "55ee1397c125ed34",
+    "title": "TSMC: The AI Boom Is Far From Over, But The Growth Premium Is Gone",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOOGxDdTV1dmI5QlZDTWVpeFA1QWI1UEdjczZmMXd0cEZGYXZ0VjlfNHJnU2pMdUxsNkdaWWt0UUZVYTBtSzhCT3RGMnFxeHNqSlktdjJka1kzMlhVUXM3eVFfVDl5M0ZIaWFNYWwwdEZJb1plSUk0RlBaZ0g1M2NiMnFqT1EtLUtzdVg0alE3MGZ4ejlzSFFtZjM3cUhaT1FROW1tSFlueUk?oc=5",
+    "source": "Seeking Alpha",
+    "company": "Nvidia",
+    "published_at": "2027-01-01T04:29:00+00:00",
+    "first_seen_at": "2027-01-01T07:56:08.664605+00:00"
+  },
+  {
+    "id": "863346cc22b2cfde",
+    "title": "Anthropic says Claude ‘unintentionally’ sent user data to third party",
+    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPOEhKdURQSVQwYzdqSVVtLWFuakp0UmVqRkR1cG0tNkZ3M0R6ejJKaExvbUVsZUE2dWlHS1lkOWU0dkxDMzdKTW1qeUhCQVlNZTVjUTIxVkRPOURQLThQRVFXWjlPdEVKaVExbjBxeWlWOTFZUW9UczJjeDVUaS1SeVhqOWNLY19pNGlnQnJnTkhsemFrV2NWQlZSekVzX0llODVFYkUtcHdCSHpYY3pWdjRSdnlPX1ljSGRnaG1vVHFQUQ?oc=5",
+    "source": "Investing.com",
+    "company": "Anthropic",
+    "published_at": "2027-01-01T04:22:00+00:00",
+    "first_seen_at": "2027-01-01T07:56:08.664605+00:00"
+  },
+  {
+    "id": "7d993ab202eae257",
+    "title": "SpaceXSI launches Grok 5 in beta, says it beats rival models on SpaceX and Tesla engineering tests",
+    "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOWF9mNGY1Z1doeG4tZmVhdmdHcXpuQ1N6cDROVmRSVjcyc0dGOWVzT3F3MTVyanZ1eUEtaXY3V1N4UEFLNVBtZHkzaHVrT2dZZHA2RlMyVWJTS0wxY3NJZlFYQlhjNzRnMFN6TkRZVU5URkYwemNhRmVNZGxxVEgtNUd0TEpEYmRqcnh0MWhhVjg0eURQM0o1RzVrQmVHWk1Zalg2WmVBV052TWtOclRSUk51a01lMTVsX3JGcHNsSVN5aHVqSnR0UmhUaUExcjVIU1I1aTJrUldHNEZmT3VoRHJIejJ4RlRqR1ZqNHVVeUdmQWlyUUZUSUZHUdIBgAJBVV95cUxON0xZajdxU2pDVXFUVlJIV1dkTlZUQm1VWGoyZWRKaVdVZVRMaldQaUVnZHhNdkZISGk5a0JiVW5IZ0FFbHdmaHBJZEZhbGtDbHltdmNONEs2S1ZlWm5JRVlZcXVNaHJSdHFzV29kb2Jkb1JhNHZ6Q1ExWVBDRnYzWllTTWRRelROajJERnUwb2hHTnVxdG43ZTNHajlHOTRXN0VhV05rQnlRc3lqQjZxNXRkeHJySmFLZV9PWUp1SWVIb2hwdTNtQUlaNzdjUVN5aEN3UlB6SDFvNDRPWGlwS2txdXN0TkNhY3NidW4tRjBDTllMVFloN21aUFdVQWZQ?oc=5",
+    "source": "The Economic Times",
+    "company": "xAI",
+    "published_at": "2027-01-01T04:04:01+00:00",
+    "first_seen_at": "2027-01-01T07:56:08.664605+00:00"
+  },
+  {
+    "id": "34630ccd50acd208",
+    "title": "Grok 5 Tops FrontierRSI Test of AI Research and Engineering Tasks",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBqNmlHQ044Y2JHYmpQZkppbDFiSUc4WU9iUVpneU91X0Fuc3cwbkY1bGw3SkdxVWVXcFlydTVpOUpXTXUyMHNLZ0lfeTlWWWpTSWxmR2dfMUg2M2s?oc=5",
+    "source": "TOKENPOST",
+    "company": "xAI",
+    "published_at": "2027-01-01T03:58:00+00:00",
+    "first_seen_at": "2027-01-01T07:56:08.664605+00:00"
+  },
+  {
+    "id": "6c0fff40900eafa6",
+    "title": "Kalshi Highlights Grok 5’s 6% Hallucination Rate on AI Test",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9qcGdVSjN6MVE5VmNMNW95QUN0TlI0eWlMcGpQeTJMUHJSbmd6LXFLa0pMdjdPNDFZcHNseW9KVFl3ZDVlbkJ5bHg2M1JqOXZnaVpKaDhlSGFxRm8?oc=5",
+    "source": "TOKENPOST",
+    "company": "xAI",
+    "published_at": "2027-01-01T03:56:00+00:00",
+    "first_seen_at": "2027-01-01T07:56:08.664605+00:00"
+  },
+  {
+    "id": "0acf847c0b17619d",
+    "title": "Elon Musk, Marco Rubio walk red carpet at Trump's NYE party at Mar-a-Lago",
+    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxObGRBeUJ3SkhBanBRMFNhYmFvYXdhdklSNWYwSlhVSjA2TjlVVUVHZ0paeldwYnRJcTdzX3hjVEZrZ25DalZIUko3Z2Z1dmJERmtHT3JhWF9qd1lzblJiSE91UVNDeTM5ZC01SWsxQ3UxNnAwWW5KaF9aaVNweFRhNFZJZkRTYi0wblBKZ3pEUlZsa0RFczdlaldBUXJOZ3M0ZmhCVWw2MHNLRzRpRHJoU3BERG10aThuNUlJR1BFMkNNYTVTOGlQLUlKemlXeW1TVUR6MVNLazA?oc=5",
+    "source": "USA Today",
+    "company": "Tesla",
+    "published_at": "2027-01-01T03:50:31+00:00",
+    "first_seen_at": "2027-01-01T07:56:08.664605+00:00"
+  },
+  {
+    "id": "1f2c05957c9b973b",
+    "title": "Anthropic CTO Apologizes for Claude Privacy Lapses and Launches Audits",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZEFqbmZlUHZXUG9pdTJoREJqWGY0WDJEdTgzRWMtQkZBWmE1bG9KNWV5VzBVWVQ1cnc0N1EySm5xdXZya19LZTV3SlRrWWQ5bEY0TUhReVhSTmJCZTROWFlpU1ZuVWgyT1FNUVBlaHZMdGU0Z29qVGVaRHVCR3FyQThPd0I1NDZGdW5BZkJUM2d0RUJtSWVB?oc=5",
+    "source": "Unite.AI",
+    "company": "Anthropic",
+    "published_at": "2027-01-01T03:39:07+00:00",
+    "first_seen_at": "2027-01-01T07:56:08.664605+00:00"
+  },
+  {
+    "id": "46a0ac780795dc05",
+    "title": "Broadcom, Marvell or Google? Michael Burry Picks a Winner on Nvidia’s Fall",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQS1dId3JPT2xlMFVWNFF2TkRwbEU1WEhaMlRJSTNPbndxRzB0azIycjFSa2VBYVZaRWpXaE9jYUthWGFlbllGUmZjVU9reTE4TXZEQlo5c3c4M1BHSFZrUnQ0YTdNWXphTmNuQ2Z2dHZRYzR1NTJDNFhRbGtuTGd5R0pMcVpTQWs5T29lTDJzYzM2d1lpUWpwWk03bm43VFNJX3Zz?oc=5",
+    "source": "Yahoo Finance",
+    "company": "Nvidia",
+    "published_at": "2027-01-01T03:38:19+00:00",
+    "first_seen_at": "2027-01-01T07:56:08.664605+00:00"
+  },
+  {
+    "id": "30aa650b1804808d",
+    "title": "2 Users Sue Anthropic Over Claude Desktop’s Umber Finch",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdTI4LUZQZ2N2ZTRqSkNUM0lUa3oxelNQd1Zadjh5cjV1b0hxQkRLWFdLYzF3Q3FyeDV3Vjk4VlhKNGU5b3U4Y2pxU1lFcC1pQkJfbDIzeHU1enBoQ3dwWFNZeVRGZVZESkpnMGw5eG5oeWpXSnNPcFEzbWhhZkdYcFNPTjl0ZGJ1YWZtM25QSkFHc3B1aEZxLXpOdE9nczU5UlE?oc=5",
+    "source": "shattered.io",
+    "company": "Anthropic",
+    "published_at": "2027-01-01T03:35:54+00:00",
+    "first_seen_at": "2027-01-01T07:56:08.664605+00:00"
+  },
+  {
+    "id": "837dfd8bfa435cae",
+    "title": "Claude is back up: Anthropic confirms outage over after 9 hours and 45 minutes",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPb29fcF92ODBUdGJER3FRMjR0aHVPalFJWVgxYUw3MDZkSkpiWkVTbDBYOVQyNXVRYXlTMEdUZ2xJbFpYRWdUdnpxMldHZE5SektCY0NuMjFuNlhaWGNKS2QtWnNyY0p2clFXNnhPR3pOc202bGN3U1ZfX2ZvOGxlSTJiZ3ZDR1B0cGpWZmktNWQ?oc=5",
+    "source": "PC Guide",
+    "company": "Anthropic",
+    "published_at": "2027-01-01T03:35:14+00:00",
+    "first_seen_at": "2027-01-01T07:56:08.664605+00:00"
+  },
+  {
+    "id": "fc6e4e89e43bd508",
+    "title": "Can you buy xAI stock? Not separately: Grok's maker is part of SpaceX, which trades as SPCX",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUEV0czJtWS1hZzBOeGtMYlRycVNzcVFkY0RsM0FaUVNLbV9Ib1czNG9MeEt4dVA5cG9iVWFmS2ExaVh4dk9FV3NkbHFhbXlRX2RoYkRMTVk1bDVYQlpxSnAxZVp2c3FPcEtXRzdGYm5Kc01EMHVseU9TNl9hLUFPbTVMOVVtX18yS2tFRnFaRzRtb29LMGRB?oc=5",
+    "source": "Nacionale",
+    "company": "SpaceX",
+    "published_at": "2027-01-01T03:31:29+00:00",
+    "first_seen_at": "2027-01-01T07:56:08.664605+00:00"
+  },
+  {
+    "id": "bcc4ab57abc2bf5b",
+    "title": "Galaxy S27 series may have to compete with four iPhone 20 Pro models",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQeEVRSmFZUW96V1JNWkhuSDg5ZExQbFZOVkZwMEJaYTB2RERvWEJNQ2xkMi11SXhvWjVUU0EzZk5MVW9OMENTVVhkZE9uajRIY1VnanVvczVFUnR3RVBCUlg5QTVZQlI2UmVsU0NXZXpUM3JweFIzVUtQMk8tMXY5Q1N3?oc=5",
+    "source": "SamMobile",
+    "company": "Apple",
+    "published_at": "2027-01-01T03:29:00+00:00",
+    "first_seen_at": "2027-01-01T07:56:08.664605+00:00"
+  },
+  {
+    "id": "ff32ade066f6708d",
+    "title": "Anthropic acknowledges sending Claude chat titles to fraud-prevention vendor",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRkVzbGNuUGhPS2ZKRm9IMHV4OGRpQzZVY24taVRrWlltbnN6VlhUbmhhOXBJVTNyeFNNNTdBMjJadlI0cGIxU0JNd3FCRnF5ZDFLZkc0WEhmUXU2RU9RTkZyeFAtZ2xjeUFQSnh6MEVNZVVOVnRrSEc0UEV3N0hIWWhWdGV3Q0JOcGplMnNNMFJGZkNTR24yOEFLcl9nd20zTHMwdXVzNElBYkM4eTFJ?oc=5",
+    "source": "Superpower Daily",
+    "company": "Anthropic",
+    "published_at": "2027-01-01T03:22:00+00:00",
+    "first_seen_at": "2027-01-01T07:56:08.664605+00:00"
+  },
+  {
+    "id": "2c9fcc7eef08a913",
+    "title": "10 Coolest Gadgets to Anticipate in 2027: iPhone 20, Apple Glasses, a Flying Camera and OpenAI's First Device",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOeWxYNG5tTWJaaUZVWWhEZ2pfNkdQOU84VkVkRnZ2S3RwWW9hWmVkRVFYTkVKTHloMzlILTlYenFCTTczVFBGNzdyVVBURmhuWTVUdE9waUI1SzZjVTFaSVVfYklTQ0IyTEhVaWdrU1loS1phVXVySWlGWXF5Q2taSHViTmM0a0x2NDBfdDBhaXBncDQ?oc=5",
+    "source": "International Business Times Australia",
+    "company": "Apple",
+    "published_at": "2027-01-01T03:21:35+00:00",
+    "first_seen_at": "2027-01-01T07:56:08.664605+00:00"
+  },
+  {
+    "id": "ffad8fdd47d27fba",
+    "title": "SpaceX launches Grok 5 beta: Elon Musk claims AI model beats Claude Opus 5.6 in engineering tests",
+    "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOU3hCcl9jM0NYbWc3OFIwT2RGMjM3Tmp1WU9BUmhCNmNpRFgzLTQ0VnhkZjlWdkl2U1dhZzdUUG9hOFZXR2h4TEpnYWRZNXFjWFk3UUhCejhza25mbm1UYnpzemlhVVNWTlF1WXpGMU9JalNjLWJQV0xkY3hqQ2k5TjdGbjg1YkF3aC1wYXVfMWM1UUJtZ2FzM05LeXBKTGNSS1J6Q0VUQjhmMzl5Rmo4cnM2dU1vNUJnYUZiZW5lOVBlczYzVF9LOXBqRmstd3hUd2JBczA0SzlpUWUwRTFrcWNOc003bkw5NzVrM3QzVzJZTk5mV1HSAfsBQVVfeXFMUEd3WWJKczFFdmRJcVctbklWQmt0VldVUTZWU3VuOV9oMEVkZU01Ukg5RUMzS1E4R08yYm02MjE1aGItcXk4cXptQ2RHRFByRVpxeXh3bGVwcTZneHhtblhqWm1ReXJ6eU53Z2V2MkFCWnFBbU05WkxESTFRTUZnb3JhUkItOFcxbWlSOTBPcEIybUloWkNoZzVkY0d5WV9ZaEgzZUIwUkxMVXozRy15bG1DZHdYb2wzcmF4UEJoTWNDWGlYSnhOXy1hQm8zdHROa3pmcmNBUXNXb29aUXBEQW10ampYdXN3X2N1ZTFIZEJCNnZQTHF3aTdJc0k?oc=5",
+    "source": "Livemint",
+    "company": "SpaceX",
+    "published_at": "2027-01-01T03:14:55+00:00",
+    "first_seen_at": "2027-01-01T07:56:08.664605+00:00"
+  },
+  {
+    "id": "2efbd64caef9d3f0",
+    "title": "Anthropic engineering head apologises over Claude privacy lapses, promises changes in 2027",
+    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOUVFZXzhDNFZFaTBjN0dtNW1sVUZFTUJDdnRWZmNvZHRwZTRwN3BLLWlaWmNlaFlqRFBNMkVLSk9PbEdjLXJUVTF0SUxEd0lnNjVZcmV0QUJaMTFmNjJmbHlPckYtXzMwOEhQakJnTXo1clNxbGYwdWJITVdUamNXeDR4RHp2M0NVc2ZhRkZBejlmV2ZKN3FDZUlPandGRmFWZERTWmlIMmdqSk9rOGE0bFRKaTZzQS1jM3FEMXM3cUU1Q2loRXZGMEFLWGV0cHPSAdQBQVVfeXFMTmFValkydW9sYjlzY0JPSkpVZExrZmF4SjA3cGJBNWMtcEZZZnQ2X1pjWVJYLXRDbWgzVklXbUV4blVZQWJQLTZCOWZDTVNSWHZPdnhJMjR3NzRUa00tV285bzBFeHBkU3hvMVBKUWhNamtjR1dDaDB2RWNzOHdxYmNOVGRRWHdNNU9DS1Y2Y0xTTVE0MkRLZURheTUxcUxlRVpoQUZWNVJ3RGNuR3NSUzVFNGFjeU5HUFhqYTRYQ3kwNmNxa1pHVGFOaE13VlBQRTV4Qkk?oc=5",
+    "source": "Firstpost",
+    "company": "Anthropic",
+    "published_at": "2027-01-01T03:13:42+00:00",
+    "first_seen_at": "2027-01-01T07:56:08.664605+00:00"
+  },
+  {
+    "id": "5d1fba857cfd2570",
+    "title": "Anthropic Discloses Erroneous Sharing of Claude Data With Sift",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNRU12ZmMyMG9fc3pKUHRsWW5fa0lQOUxkZGFBUkt3WlhBWkdyalRfNnRrSHU1bl9waGNYRmtRUkZzTUp6eldScHZ1ZUNseWdfNzBrREp1U1QyUGFfcnFvOU5Bc25pVEdnbXhjT3MzQkpIcVlZRmFNZ0FYYnBRNmdUeFUxNEJFc2lIcHhEVQ?oc=5",
+    "source": "Unite.AI",
+    "company": "Anthropic",
+    "published_at": "2027-01-01T03:13:01+00:00",
+    "first_seen_at": "2027-01-01T07:56:08.664605+00:00"
+  },
+  {
+    "id": "f68dcb593881c115",
+    "title": "The FCC just approved Starcloud’s plan to put 88,000 AI data center satellites into orbit",
+    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNQXVkQjE5Nms4bFFXN2xXSnRibDlFU1oxN3RwdURVTjJMODFDQlhzQXBoMFNqQ1BFSHViNE1QM0YxX0luczY0c1hMNENScjZhMFF6TkpFUnhWNHduZzEtUUpnM0FrN2gtSW5jRHNCVWlPTk8yUEczb1R1ZmNPRnZBXzkza19YNG1mejlfcENGYVNvc0tKc1JsRzgyR251eTRGaVJickNOaHhQSllReWZQSWhIN3lzajFuTjBlX2xlUFZ2dw?oc=5",
+    "source": "SiliconANGLE",
+    "company": "SpaceX",
+    "published_at": "2027-01-01T03:04:00+00:00",
+    "first_seen_at": "2027-01-01T07:56:08.664605+00:00"
+  },
+  {
+    "id": "1bf452f234b8aa95",
+    "title": "Live on Prime Video: Ja'Marr Chase ties it up with his second TD for the Bengals",
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdlZoZEpESmNVR05oQ1dxQkFCT3VGRXhYZ1U0YmxJcEZFcnoxMmk4TUxrZjRPSy1OVEdSR3NoUUZXSlNZZ3d2TVljUGdjSjc1QmwtUE1DS2g5UG5EOGh0Y3NaSnQ2czFrbkF6WGVkeEwwQ2kyQzBZZG9rSzBnNXBoaWF4V2F5eG5zR0UwdDlR?oc=5",
+    "source": "ESPN",
+    "company": "Amazon",
+    "published_at": "2027-01-01T02:47:09+00:00",
+    "first_seen_at": "2027-01-01T07:56:08.664605+00:00"
+  },
+  {
+    "id": "e8935eb9c96079ae",
+    "title": "Michael Burry Thinks AI’s Biggest Boom Is Already Over — Nvidia Is at the Center of His Warning",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMXMwMncyUWEyMlY4UU5ybThxMjloV081NjFBTmpoVk12aFFiSzFPel80OEt4SWJfNVJIR2Q1ZVJBZXpUT2NBWWJVbnN5bjVadkw5THVUcElsaEF6ZmVMU2N6RDJCbWJnVnJjNUNEam5vQUVJTGMteXNlTlJXN2RlLWQ1U3Y0SUxWcG5yX1YwX1VHb08yRnFobEVqRQ?oc=5",
+    "source": "Yahoo Finance",
+    "company": "Nvidia",
+    "published_at": "2027-01-01T02:43:16+00:00",
+    "first_seen_at": "2027-01-01T07:56:08.664605+00:00"
+  },
+  {
+    "id": "b58120ed8a8bdd4c",
+    "title": "Why Meta AI glasses are banned in the Netherlands | Explained",
+    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOcmpTRm9tYV9Cek51ZkZyUEdnekpsZ2h1eGVrcjYtVXBab2FDa3o1T0RCbmRrc0xqNWMxU3JVRXQ2ZjlWZFhtcE0ycWt2dElNV1N6VXVkZFU0WEZDUUp0Rk9qVEQ5QjJ2cVZiNDhlRjYySmFLV2dieHZ6OUtMbHJjckNSeWdLWmsxbEJUMW9HU2ljMDhIWWtzTjE3b2c1Rmo4cmRaZXdqeGtOUGxiOG5JbkRnVUZSdG52R2FNSzFrQV9jQdIByAFBVV95cUxPZEZnaTNnR0Z4VjI3ekN2dXl0ZjdBdUcxWGtMVXJTZHBnclVTa2prTFJLUFBmVTNyZUJ5WUZZdzdmR3pVb1JDbXZ1NHNuOWpvTlNieXNad1ZfUmhUME1MUldfMjZwSV96YXU0dVRvRkpyUmFIODdnTVVKU0NWNG5Td3dsZGd4SWRUMDFvcTBZV0E2TVdLaG52a0RoMFJTSm1yQzdxYnMxSnRHYWhjaFIyU0dZZG5aX0VNcnZZV3dNNFFBYWdib1dNYg?oc=5",
+    "source": "The Hindu",
+    "company": "Meta",
+    "published_at": "2027-01-01T02:41:28+00:00",
+    "first_seen_at": "2027-01-01T07:56:08.664605+00:00"
+  },
+  {
+    "id": "baa64f0a5d5cda64",
+    "title": "Live on Prime Video: Derrick Henry runs in untouched for his second TD",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPWnVlaGJMUExNRmlTaExTV3FUSlBhS3d3UUxVazZtVXhOT3dKZk1wM2tjTmcxaUJMRTlBanpGYWhLSUZuUG5jdW1lMHRnaFUtR1l3OWxtMXgzMlpYVG5lMktQQjYxa0tneW1iWXM3YUsydTRzQzZpRzF2UU1waklnb0lFNWM2clZhYjNybQ?oc=5",
+    "source": "ESPN",
+    "company": "Amazon",
+    "published_at": "2027-01-01T02:40:29+00:00",
+    "first_seen_at": "2027-01-01T07:56:08.664605+00:00"
+  },
+  {
+    "id": "9fc238c0b9c61ffd",
+    "title": "US markets today: Nvidia, Broadcom to Anthropic – Which AI stocks ended 2026 with biggest gains and losses?",
+    "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPUXJCNnlUM2FTNEtrTFExNjJiV1FDV016eFpOOGZ5b19aNnFiTDZiejR4X0NNazdQdVdZQjRZdFdZazdNVUJuTGtwVWVRMXN6NnNQNzI3RFNsYmVjRWFhYUlCM3NIaEVLQURKNkJXTUxuMHVZeEtiM1VnUzMydDh2TGFkRWNuMWJCRzlBcDc1YVkzUkhuQ01NbUhwSlY1S3EtYm1fajUtZzBIUlo0SW9ZZDdQVFdwWG40OWxxT3Y0bzA4T2t2WF9LM1JCakxlTnU2aXFkOTg1RnRTMjZ5cy1kNWo0d0JYY1dqVVdtTTBRVHFQOE1zS1NlVU9vdFFoYlhrckHSAYcCQVVfeXFMTzYzV2xxSFUyMG9xQ1U4T05DVnpXeXFaVkg0NkJ2VEU0ZjlFZGdhc1JZcldZS0hkQ1RoSXIzVkNCXzdIQWFEVTV0NVF6dXBKY0MtX0I2STlMak44ZG9qQVgyZGxQWWJxa0stZ2plNnkyX3lRalRNSHRWb05CdDNFdnNjWlVqVTQ3TVdpWWJJTWJrTWFTd0JvUUNSUWtsT0hIU1lQdUNGRkxCbDY4Z0hiMkhOV1VwNFRkdy1ncVd3eHVHbEgwQWhxTUl1dnFhby1rTnFpMlNEVnh5Mkw1R0pRMjJUQTZIb2laNHZqLTM0UlVuVE1MOVBUeWpxRDV0eDlQbk5ESXhubms?oc=5",
+    "source": "Livemint",
+    "company": "Nvidia",
+    "published_at": "2027-01-01T02:37:11+00:00",
+    "first_seen_at": "2027-01-01T07:56:08.664605+00:00"
+  },
+  {
+    "id": "d46a752c7abffed0",
+    "title": "iPhone Duo surpasses 1.425 million folds despite growing hinge wear",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSVM2N3dpZG5GdXQ4Ukw1RDB0R05yRXIycFFJOVJXbGlXekVhaWNsa1ZRMTJrNG9tUndxd1JTa3VWMXo3emdzaE1WY0VOVUhLQWg0YzJYM1RrRHJIcS1JX2ZJUmU4TFFiUTB6QnVsU0RxTHVhNGp0Um93RnNsMHRQVmZtQVY0bElyajcydU1sYVpILURlY1lpdmZsVzU5d0tDUzA3NERsSUhWTGFYdXZ3UEhRdlbSAboBQVVfeXFMUFpuWUtJRUJBdG90a3k5eVBJcGpyemdETG8zeXlJWnlBY1JkcVRsa2hBRTVEVDNzOWkxcUY0Y0Zlb2VYWEtBaGo4LVkzWU1hYlFZRGF3SWNldjNmLWk5d0pQMi00c2RjWHVKcE1QNzN5OUFKRWhaVVZYT3RMZFRweFI3ZDc5X014dVNyeXptYU9mR3RBRUhfQ3NrUnJMLVN1MWFEOXE4STlIeWNYT0wxRnFGZ1ZfYUI2NVR3?oc=5",
+    "source": "The Apple Post",
+    "company": "Apple",
+    "published_at": "2027-01-01T02:35:41+00:00",
+    "first_seen_at": "2027-01-01T07:56:08.664605+00:00"
+  },
+  {
+    "id": "f5472432c4956d5e",
+    "title": "Who makes Grok 5? SpaceX's AI arm, once xAI and now called SpaceX Super Intelligence",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOOGtjMk41M0VXRGwzZU1IM3VOVnVKMW14RnVVejlyaGx4QzFPUnRZb2xVS3Zra1NmVU82ZWhncDlnelRNUU9SZjN1d0YtS0xLUmFkWHctV3hfNDcwSWljTEhnalFEM2o0UjkzQmpZRnpSZndhSERPRFo5UE0zUGZGR3R6RWJxSkJuNWU3dDFIdmxSeXZFNWFlSjhIVjhpU1hZbm53?oc=5",
+    "source": "Nacionale",
+    "company": "SpaceX",
+    "published_at": "2027-01-01T02:30:03+00:00",
+    "first_seen_at": "2027-01-01T07:56:08.664605+00:00"
+  },
+  {
+    "id": "60a306f7b61dbaee",
+    "title": "Musk on Google’s Gemini: “We Probably Need the 3.6T to Match Neon 2.” That’s a Win for Alphabet",
+    "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNVXRkQklvWnN5cnI3MEZjRFR1SkdPRUlRU3djbXVoYm0yMTViaVFXcHFBekhUTFBmRFJyWDFiV2NfNWtNc2I5cjBPaEIwOXlZQmJxYjVSWFZ1aUhwM2FGTDZ2WWtBeWhEOTNSRjU1dFRHWEdEa3R1UVkzSVBRYlV1QXBxTnBqLVM2SFNYU0RvWVd0akxBZzdCdWxjeHNMTmo1UVRubXZVUnVSS0FZQVA0MnBJSU03cldOVmxnTmJnUWd5bU1OZHB4NThPSWo3NkVuS245U1FmRm9DNjNIbHZjOXZRZmJxNkxFcnN3VQ?oc=5",
+    "source": "TIKR.com",
+    "company": "Google",
+    "published_at": "2027-01-01T02:26:15+00:00",
+    "first_seen_at": "2027-01-01T07:56:08.664605+00:00"
+  },
+  {
+    "id": "3a853689369de7eb",
+    "title": "\"BEYOND THE RESOLUTION\" on Morning Energy",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5zOF9IRVNTQm04aFRYOG1nWlpFS1dnR1JfSzlNLXNPSlctdEJmSVlZeWZjWVE4QXFNY0ROakFQTVphcjJWeW5SZU9OZUc0RWY3OFlUanoyVXpXR0JteFRBc0MwbFd0dFFwbVYxeGxB?oc=5",
+    "source": "WMNF 88.5 FM",
+    "company": "OpenAI",
+    "published_at": "2027-01-01T02:06:50+00:00",
+    "first_seen_at": "2027-01-01T07:56:08.664605+00:00"
+  },
+  {
+    "id": "ab4a44d5bbdda186",
+    "title": "Privacy Switch Proves Useless: ChatGPT Desktop Caught Silently Uploading Developers' Local Code",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5janc5N1JyTjBzOGxOdmExUnhUYTJHOWZiSWJDcXpuSlptcDRHaWFxR2JSTUI3SVZOa0dIYTAxT1R3OUxaZklpUWZWSEI0Y2drRGdrZjV3aEY5OWg4LWxTbUZva3NDZXZzdDl1TzlNblRPUUttV2c?oc=5",
+    "source": "BigGo Finance",
+    "company": "OpenAI",
+    "published_at": "2027-01-01T02:05:00+00:00",
+    "first_seen_at": "2027-01-01T07:56:08.664605+00:00"
+  },
+  {
+    "id": "a59faed0a7e1ad84",
+    "title": "Tesla Ends 2026 With 3,081 Robotaxis Registered in Texas",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZFFfSFVnVWNacWVpa0laeHFZYlBCTTRyZnZwQ2xGaExxckQycUVGM1Y2OVJhRnFoRGRnU0c3c1ZIXzZCTTVNdkhKSXhsTXY4X05hMWhzamZ3ek9jMmZZUERyTldhWDhIS1loUWhWdEdFbmpYOXdYamtXTWtPS0VOVjZfRUxtZE9tc3YwZE9aQnU0bzM2VlE?oc=5",
+    "source": "BASENOR",
+    "company": "Tesla",
+    "published_at": "2027-01-01T02:04:55+00:00",
+    "first_seen_at": "2027-01-01T07:56:08.664605+00:00"
+  },
+  {
+    "id": "6d4f137a5ac72cc2",
+    "title": "White House Says OpenAI, Anthropic, Google, Meta, SpaceX, Nvidia, Amazon and Microsoft Met Dec 31 AI-Safety Auditor Deadline",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNOGVyM3EycFZvaGlfakVYa3hmczMzdlJ2ZU5BRjc3M1FjQkZwcnRmdVlkZkFCTnAwanYzNFJROWdKWkppSWh0aDRKRnFrVnZ2ekpHbWNORkk2ZEZRRWIwYmxWQmZKZnZHbUx4elJsZnJIZjU4Tl92SFZnRTBEdWxMajBweGNFNGF6UWMxYjg4bXpIMlRoWkVJNzBNcjgtUQ?oc=5",
+    "source": "AI Weekly",
+    "company": "Nvidia",
+    "published_at": "2027-01-01T01:56:58+00:00",
+    "first_seen_at": "2027-01-01T07:56:08.664605+00:00"
+  },
+  {
+    "id": "1c568f4efc4a5865",
+    "title": "ChatGPT Desktop bug sent users’ code to OpenAI servers",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQbUotUlBod3FWSFhteF9uZjFsVXZlN3d4LWdfUWNCU0V2Wl9ucndDcUNWYjg2NnlTM3lXd0dfUG05c3VHMVdheHNfTEhibExHM2t2QThCSUltTXJQVWtWVjV1MDI4ZkhsMWhreFoxYk5DRFFlbDItSlRCVHptdFM3b3NmZE50WWxFdHJXc3lONUNxZk9w?oc=5",
+    "source": "SiliconANGLE",
+    "company": "OpenAI",
+    "published_at": "2027-01-01T01:56:00+00:00",
+    "first_seen_at": "2027-01-01T07:56:08.664605+00:00"
+  },
+  {
+    "id": "b2f31daf04123339",
+    "title": "Elon Musk's Net Worth Surges $400 Billion in a Year, While Tesla Shareholders Lose 13%",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5VME50bkVPOERNWTQ3ZzB1UnV6ME1Ia3k1UFdnRXAyX0poM3k4VExhd0JSSTdQTktqZkMtU0x2Tmt4c2JUcHh1RFppU0xycUhQN2ZxNnhhdHhFajVod0FZeEs4UDFhMDZxRV84cDk0Y1cwX0ZNZ0E?oc=5",
+    "source": "BigGo Finance",
+    "company": "Tesla",
+    "published_at": "2027-01-01T01:55:00+00:00",
+    "first_seen_at": "2027-01-01T07:56:08.664605+00:00"
+  },
+  {
+    "id": "045a63696c855994",
+    "title": "Sell or Trade In Your Old iPhone? Lock a Price Before Apple’s Next Announcement",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8zYkFfeFNsYmxKdmVEdHVaNTV5Z091cjdtRXRfUlgwRUU4a3VKZ1lrcF9zYUhxeC1kenhBcDJnTW9rTHcxZmtSZWJjbjVaZDZGbTJndmg0cDllallieW9tWUdzVnk?oc=5",
+    "source": "Money Crashers",
+    "company": "Apple",
+    "published_at": "2027-01-01T01:50:00+00:00",
+    "first_seen_at": "2027-01-01T07:56:08.664605+00:00"
+  },
+  {
+    "id": "f18572bbd3dbff5a",
+    "title": "Tesla Stock Drops 13% in 2026, While Lucid Falls 73% and Rivian 36%",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNk4zdlRWVzE2UE1kOEJCR0doX19QVl9feFBJNldBMmI3bnUyV2FPa05SMEx0WWRzTzBRNFpud3NtLU9LSE12M0wxRWc2WXdfUHJjQzFJRVVrSHlsUGM3cGpyRy1EcjVDM0NYZjZhS2FNRGJqM2NoOWVLVHpNcHY1R1ppM1owS011cDlmdTU4SXdDM0FaME1ZbzNneXVMVTZFWFBF?oc=5",
+    "source": "eletric-vehicles.com",
+    "company": "Tesla",
+    "published_at": "2027-01-01T01:50:00+00:00",
+    "first_seen_at": "2027-01-01T07:56:08.664605+00:00"
+  },
+  {
+    "id": "e35f28575f386c04",
+    "title": "SpaceX Wants To Sunset Dragon Capsule - What If NASA Takes It Over?",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPWVlDNUE4ak5Wd1hHTnpORlE1UzZ1aGlVOGJfR3pacHcxcExpWmsxcmdoT0JGTUc4Y1R5bmJUMWwtSUZsa1NhRjFSRU9WNkJDWktBbE0xRGtHdDhFNmUzMVVZU3N1VWdNbG50cUJJd2hEWmtpZTdYQzkxM1lyenhZMktIN2NNMXd0dmFMUTVXN3c2RzE4NHRJSkp2MmlCQkxJNHU1RnNvU0xzck5JZTNDYXZjamVaT19uX1dubHhB?oc=5",
+    "source": "Forbes",
+    "company": "SpaceX",
+    "published_at": "2027-01-01T01:49:50+00:00",
+    "first_seen_at": "2027-01-01T07:56:08.664605+00:00"
+  },
+  {
+    "id": "b52e0454db6e010e",
+    "title": "The Apex SR upscaler lost to NVIDIA DLSS 4.5 by up to 10 FPS on the GeForce RTX 4060 graphics card.",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMWNmWGpvNGNvTUlDWjUzVDFzYmpJTzUydXpFdTFxZXRsSXhaTGJBS1JERk00Z3ZtQ205TGdpeWpLX05pb2traTlyZXM5REhuZUZnWHVBUFlWUWZDUWpxYktzYVh3NmFxVDBleDlrMnZidlBiWURzdERDNEg0SVh6aGN1UlBnYkJaWHhyNlVCcHJLSVY1UzlWMERxRERnWHhnZTY5VWtDNExNdEdnTTFOcFBBSjAtQQ?oc=5",
+    "source": "GameGPU",
+    "company": "Nvidia",
+    "published_at": "2027-01-01T01:49:46+00:00",
+    "first_seen_at": "2027-01-01T07:56:08.664605+00:00"
+  },
+  {
+    "id": "f917ca30d4243687",
+    "title": "Live on Prime Video: Joe Burrow connects with Ja'Marr Chase for a Bengals TD",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQdjJrRDRPMWt5N0puVmEyVjktWUk2Tm9YbzlZdHBfLUFtRmstZVcycnhDUlQyTlQ0MkxZRnZQSVFxSDdvWlBoV0ZXYU9Rb3VHQklRUFpqVTJHcC1DRVVwVDMwSlJJX2FrZG5UUFJ3N3ZfM0RjcFBsZjJsS2ExMmVFWGV0V0ZSd0FUXzdSZEZFV1BBTG8?oc=5",
+    "source": "ESPN",
+    "company": "Amazon",
+    "published_at": "2027-01-01T01:44:35+00:00",
+    "first_seen_at": "2027-01-01T07:56:08.664605+00:00"
+  },
+  {
+    "id": "5fb6b19151aadf52",
+    "title": "Is Grok 5 better than Claude and GPT? Not overall on independent tests, but it is faster and cheaper per token",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWTh0MjRTMmlCaGZjaWkxcVplcHcxS2d6Wnp5R1ZHUW5QclJiak1xSnptd2RJVnpVUHRjelBkLVMzN3RfTTdHVHZudTJKbTdHSnE4UjJGVU5wb2JVQXVGNzVVWnVWSzIxNE93eUxqaTNrVjFJN3FXUHNCV1I5R19UVDdpZTlncFdablZPOFdHQ1J4QmtyOGJ3WXhn?oc=5",
+    "source": "Nacionale",
+    "company": "xAI",
+    "published_at": "2027-01-01T01:38:00+00:00",
+    "first_seen_at": "2027-01-01T07:56:08.664605+00:00"
+  },
+  {
+    "id": "f2d7bdfc01bbe5f2",
+    "title": "Meta A.I. Chief Apologizes to Colleagues for Comments About A.I. and Human Workers",
+    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1kVklUZ212UmpWMDBONjdjTXRtb2FVdlZhS0FqRkhtQVo2MXl5TUtOVFItbWxZbFpkZUJHRVVFSDRQaHljekczc29Ia0t1ZzlaZE5EMU5BelgwRGlHUTFzNk5GV0tEY2l3dVkwM2VDaVhXNnlmU2lLUGJCM08?oc=5",
+    "source": "The New York Times",
+    "company": "Meta",
+    "published_at": "2027-01-01T01:24:16+00:00",
+    "first_seen_at": "2027-01-01T07:56:08.664605+00:00"
+  },
+  {
+    "id": "06c2257f3f53959e",
+    "title": "Meta AI Chief's \"Illegal Recording\" Claim Sparks Backlash",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNa01VYVNPNHQta3VTN0ZndlRJNWZIY0hnNkZ5VDNjbGRoa0lVSXlnRmcxRFBITFRWMGx0NXBOR3VyQ0JSZFlfOXdvUHZ4N182RVRaRm4taUJuUUw5LWJ1Rm9oRkFzV0hfaTBqZ0Q5RlZnZ293N1VTUUIyUi16N1RpU2E4cE55dWY2dlBrVVEybjBycXczZnc3OElB?oc=5",
+    "source": "Seoul Economic Daily",
+    "company": "Meta",
+    "published_at": "2027-01-01T01:22:09+00:00",
+    "first_seen_at": "2027-01-01T07:56:08.664605+00:00"
+  },
+  {
+    "id": "562cc31f7b1ff7d0",
+    "title": "Season 1 of This Gritty Sci-Fi Series With a Near-Perfect Rotten Tomatoes Score Is Leaving Prime Video Soon",
+    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE84RTNzWVptOU9VZzRHb0I3VDVXTEVpODBqRnhEcHlfaWVoRG1UeDZYUlhDR1puX0FVRzJFN1oxMGRfa0kxSGFkV2lRUVhLVGJqV0MtcTBhX0xZT254dXBFMjNFRzk2aUgtQUpJcDZnYzQwUWxUU2JQaGc0OHRNZw?oc=5",
+    "source": "Men's Journal",
+    "company": "Amazon",
+    "published_at": "2027-01-01T01:14:00+00:00",
+    "first_seen_at": "2027-01-01T07:56:08.664605+00:00"
+  },
+  {
+    "id": "5eb0d3f58eeb906b",
+    "title": "Will Chinese tech giants keep going with their massive AI spending in 2027?",
+    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNYkw2UnhzalRJWUcwNTF1MWM0TzJtWk1mT21jMXZLZGpxLTlhRjN1V1JpSV9iSWl5dzh0QXNvYXVVSlE4UVREejBpb3V1c1VobU1vZldzZFpBRWt1VnR3ZW5RQjdVMlZQMzhXMENSZFVXZm5kOHROSXRyT3RIeVJQSWxUMTNTcXdMbFE2SkM2SVoxajBPa1BlZUU0YkxiOS1mSHgtT0F0ZDZxaWZJZktTeXRBME9QTTlJRE9wVUluQ0RDSHFVRDh2V9IByAFBVV95cUxPMGp6X0RZdzhSTERveUtFTXVXQVo4dGh3UWE3S3pPRHp5WjhlYThEanJWMFBIcVZnRDE1Y29ZSWV3VlZnTGF5YUFmcVdfYkZTdDd6bFRKTlNTOHBhZGZrMk9YUUxsSnp4S0UtXzJJRFFiSjV1TWREUFBlX09IN3Jwem9YXzVQa3JvMHJaMi1NbUxGbmdpclRqSGVjNVlPSjJZNlItM0JTdzRkcndUV3RuTW5vbENDd09tbXVXX1dNZ0ota3AxOFVWQg?oc=5",
+    "source": "South China Morning Post",
+    "company": "Nvidia",
+    "published_at": "2027-01-01T01:00:12+00:00",
+    "first_seen_at": "2027-01-01T07:56:08.664605+00:00"
+  },
+  {
+    "id": "f2bc7dd094894003",
+    "title": "How to Turn Your 2026 Photos Into a Movie on iPhone",
+    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8xME1PT1Y4MGZFUmhhcjJVMGFEQzZyZUd2N1J1Z3RtbTdCWjJZcGRweHplc0xqX2E2d2VOeFU4NGV0aU5FcllfeGJWcU10endka2NnZDR2UmdLd2NVdUtSM2luNDZ3bTVXbGQ2dHZEMUNPX1N3ZXdHS1IxdnZCd0E?oc=5",
+    "source": "MacRumors",
+    "company": "Apple",
+    "published_at": "2027-01-01T01:00:00+00:00",
+    "first_seen_at": "2027-01-01T07:56:08.664605+00:00"
+  },
+  {
+    "id": "252d598abe76426b",
+    "title": "Grok 5 enters limited beta with a 50% API discount",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOV1dPRnIxR1FkdVlmQkstb0wwWVFLeGE5TzdxUW9TNkVOSUxNQms4TGVFRWdsNmlHaGpZX1VIbUZQX2sxaHlYZjI5VGttWWMzVW1mWjJGeEFEVEZkdDUxcmhEdXIxTEhQblJEclh5c1hNR2Z4alNhZzBWUE5SRE9namZwUGpLdkdCRGh3RmxwX0RTMGpYdW9CRzNUbzRkMDhYQ0E?oc=5",
+    "source": "CEO Economy",
+    "company": "xAI",
+    "published_at": "2027-01-01T00:54:04+00:00",
+    "first_seen_at": "2027-01-01T07:56:08.664605+00:00"
+  },
+  {
+    "id": "9bc8153c2da55672",
+    "title": "Anthropic Cuts Off SpaceX After Engineers Caught Using Its AI to Train Grok",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaG9qSldnVTZhejFFcmh3V3B0dGpZbzRLdWdjOWRkM2NzbWdjUzVCTXY0THdjNl9GRlZlNkFlZi13eV9BRGdmWS1kYkRVblVnVVRvby05RzNpeEFYME0xaTdEd1pKYzYySWxPYm1aNjBodThIZlNydFhWdUVSdElqaUJsTDJ1a3NZYUFsVHFad1RVd0RDbDA5bmxKZ3MwaDRCOWNWbVltMXU?oc=5",
+    "source": "SFist",
+    "company": "Anthropic",
+    "published_at": "2027-01-01T00:38:25+00:00",
+    "first_seen_at": "2027-01-01T07:56:08.664605+00:00"
+  },
+  {
+    "id": "5fa348900c3b11de",
+    "title": "Can you use Grok 5 yet? Only in a beta: apply, or use it on the Ultra plan, reportedly; no public release date",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVzFYeTF4OEdPbFRwRnp3dnhkUVZwTUptUk5PM29naFJJWGtiWmZqb3NyLTRONTY2MWVVMEdianY2c1hUbE5iZGU5RG1wdWk1dU5WT05QejdKUmVubHVEZ085TmZmSHRYaWdJWnFreE5JQmFsNUZxOXJKOGZFVU80b0FYeEVNOEI2Sy1lOGZNcEdod1M4SWxEckdtME5LbVc3WlkwNw?oc=5",
+    "source": "Nacionale",
+    "company": "xAI",
+    "published_at": "2027-01-01T00:29:55+00:00",
+    "first_seen_at": "2027-01-01T07:56:08.664605+00:00"
+  },
+  {
+    "id": "b52382737070ae3e",
+    "title": "Google Gemini hack: What happens when AI companies lose control of their most powerful models?",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxONWI2RGliR19vUFRpNVJwWE1NTEtUczZOZ1FLUDh1TTV5RFZUQ2JIeFdWZjFuajcxMVlFcE1BM291Vnd6c0NVWXZGeHR0Ni12RFdmZnN5S21uUlhva29pNVduV3FxanZHT1FoQmpJT2JJa1FhTENiX09HXzU4NlViX014LWJFTDdFM0dQUmd0cW5PT2lGaloyUTd6dVE0eGdwQW5qU0NvRWIzQ2RSNlVnVVVZWkVrd0NFeDJkcUxn0gHEAUFVX3lxTE13OFphTGV3WXF6WVpqWGtQXy03MnlPUUhaNzVKWU44Y0VhNnRRNmd1ZUlaMVFPS2tGN3piQWxWeDBRNmxTaGxfVzJseFVHQVo4VjhhNUZadkdFUG5tNDh4VXJzNk9kXzk5MVZHZW5CVUU5a3FKVEdONUkzOEVXWkpRZ0ZmY05mVUg2WTdHU2lyQlhOU0hfNUxncURsM2JURjZORE5ndFRkYXZMZ2tYazd4SDQ5R2dobktwcWN5azFfZ1gtelE?oc=5",
+    "source": "The Indian Express",
+    "company": "Google",
+    "published_at": "2027-01-01T00:25:25+00:00",
+    "first_seen_at": "2027-01-01T07:56:08.664605+00:00"
+  },
+  {
+    "id": "3cc27c523e3f6551",
+    "title": "DeepMind just built AI tools that reroute power grid bottlenecks",
+    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPZUpaMkcyZWFuM2hPWThWMmV6NnA3TE5EXzltWjVwZzQ3LUd1LXRQSUktR1dGZjduUjByVG56VFhITFBxTGM3WUZpUkxHTkp0NFcwTFlZV3hnc0xEZE05dk5ad2xCaVpyR2gxWWVmQVd2V2NRQ2owN0Vsem9BU1hXVGhfRjlyTEo0aUM5R0tfQUh0SUJlSDR3UlBFN251UGdGd3U5bFRyWHhHaDBxRDR5OEU1dURlTVpaYnF1a3F1VG1jOVZhU0dLTVlRRnQxQkNsVDdZc0F3?oc=5",
+    "source": "TechRadar",
+    "company": "Google",
+    "published_at": "2027-01-01T00:20:00+00:00",
+    "first_seen_at": "2027-01-01T07:56:08.664605+00:00"
+  },
+  {
+    "id": "ba1e24c23a3d968d",
+    "title": "SpaceX Is Reportedly Nvidia's Biggest Customer. Is That Good News or Bad News for SpaceX Stock?",
+    "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQSVBjWFVnWkF1Z0FRUzNnR3VtQUZsSzVhYW5OcmgzQVlkREN6RE5rbm8zRmZwekV3OXJ0bW55QkpzNXY2UXBaSkgzdmw4cUl3V2gzOXNaZ0RYMGFkTlhmT0VaLUktdlBjZkFCV3hZalVvX0ZNUk9za3MtdmlQUlkwaEE5TUtkcy0tZkxHQzBTYWlPUkpyRXAwUXRaYzRkQ0J1WGhiNVMtMGlsZzBMVl8wU0pEX2RCMFlNWHliSEZ6SFdjN1o2X0Vta2EwRGhsNGhYVzFqLVdWQ1h6S0pwUk04aGwxcEVyQXhtRjJWbmtacG5vSU9QRDQ4MkhrbXpocTZfb181eTlSSjc1U0lW?oc=5",
+    "source": "The Globe and Mail",
+    "company": "SpaceX",
+    "published_at": "2027-01-01T00:07:33+00:00",
+    "first_seen_at": "2027-01-01T07:56:08.664605+00:00"
+  },
+  {
+    "id": "7e13c2745ecfceb3",
+    "title": "Grok 5 Training Started December 12, Musk Confirms on New Year's Eve",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMno0dUJQRGtMXzdwOUJZd2ItelhnMWREdElaY3pYbVVQc09oWlhfTTNLT1NIaS10SW1hUndLNzRMZ0hleG9WMDk3OWhXWTdZYTg1ZE1VdzRZNWhSZGhBcGdUZmhJd09wTHNOR1JRS3FXeHdod2EzVUl0b013WUVFcTRoLXpST1pLQVRTRlAwUUZaZ3JzcHVsblZNWWs2RmZTRmUw?oc=5",
+    "source": "BASENOR",
+    "company": "Tesla",
+    "published_at": "2027-01-01T00:04:20+00:00",
+    "first_seen_at": "2027-01-01T07:56:08.664605+00:00"
+  },
+  {
     "id": "a925fd6357d78fbc",
     "title": "Claude 5.6 Gives Shorter, Less Informative Replies in Test",
     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTzJNVnhxdDdnSVprQURhUWRJanpBU01UNS0wQS1yTk1mWTJjX3pfTXhsbk1oRF9MY2E2ZHZRYXZ4bjIxbWE3TnAtUUtmWDNZV2JfRmNocUpOTGtMcHE0cWhLcmNwWlNSbzViVFpfRVJ6S01JSnJrWW1WVDRmNGZtMGhMNlJ5VWxhV3kyNlJYbEhUdkZpRHc?oc=5",
@@ -7,6 +907,51 @@
     "company": "Anthropic",
     "published_at": "2027-01-01T00:01:33+00:00",
     "first_seen_at": "2027-01-01T00:04:57.776666+00:00"
+  },
+  {
+    "id": "4580474d73bb326c",
+    "title": "How to watch Ravens vs. Bengals without Amazon Prime: Local TV channels, live stream, start time",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZEVNOGJoOVNYX3FLUU9mTzFsbFhlSTQ3N09ta2NRU0EzenQ4azltdVdvMnR2V3czMUxTZEl4dUNUSk1zM3diRkRxTmxUei1paXoyY29QSU54UkRHZjlteHZITl9RR3c3N2lDTkQ5TEFnUDN5YVFhM1MyLVhoSHBod2NWWTlUb1dLTk44SQ?oc=5",
+    "source": "Yahoo Sports",
+    "company": "Amazon",
+    "published_at": "2027-01-01T00:00:00+00:00",
+    "first_seen_at": "2027-01-01T07:56:08.664605+00:00"
+  },
+  {
+    "id": "6084c743fa19c689",
+    "title": "OpenAI Cosmic Censorship Claim: What Is Verified (Dec 31)",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNalN6V09aM040WS1xSkZ0NjdvNjZmSFNXbU9tTzlzMWl1WU0zbDd2azJMNENGd1U0eFFOUmJzYzk3Tm85WDhYZXVhTExaYkhrbzllempELTRfaXBZdlFFbmlRVHRKaTVKejNTUGVaNUFGaDZHU1AtTy1oSFBiUGRtcXEzUzJ2WFlaWTdEX1JvdVI0NkRyTFVFTm1IUFhBTkhGbTdCSWNpVnVMZDV3Rk5OaXBmQ3Etb3ZoWlBj?oc=5",
+    "source": "explainx.ai",
+    "company": "OpenAI",
+    "published_at": "2027-01-01T00:00:00+00:00",
+    "first_seen_at": "2027-01-01T07:56:08.664605+00:00"
+  },
+  {
+    "id": "f67670ec51438352",
+    "title": "Apple Watch celebrates 2027 with hidden New Year’s fireworks",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORTBLdS1lTkhZYmRHYklMMGFJSHY2SXZiR1lkZERPRjRORW1VcmMyWjNBQnNqaF9HTzFDeVYxWW1oX1hUSGZwb0lPOXB4UUszVWNKLVhvaU5lcjJKb3d1Yko1SUZ4Nlh3RGJ1dE45eWQwODJweXVQWjRid3dqZDZIYzJUMkNPUlQ2d0pXU0NtRWI0WER4bnQxSWIzRkZ3enlDYnMyM0U5cmszWWxVSXFPem9R0gG3AUFVX3lxTE5NdHRPRUxNdGcxSDdHYldqbktyQjhWblBqVmRMbkx1ckE1TUlXem55Z1lsNm9IM2QtWURUNk44T2hSaUJlYzN2OFpodEo5S3NVVnhOR01SRTMzc0RLNG1qak1tOXNtdFN4djdtZ1ROM1VUd3J0SjBQM3lBTGxyRzhMZzVlaVRjLUxZaHhUWWQ5ZUVfMjg1SjE5aGp4THEySHh4dFRUenhnQnNWYTlzbW9WVzQ1ZVhmaw?oc=5",
+    "source": "The Apple Post",
+    "company": "Apple",
+    "published_at": "2026-12-31T23:57:18+00:00",
+    "first_seen_at": "2027-01-01T07:56:08.664605+00:00"
+  },
+  {
+    "id": "d6a13749e618eb06",
+    "title": "Amazon Is the Only Hyperscaler to Beat the Nasdaq-100 in 2026 as AWS Growth Accelerates",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBMMGZZS180ZlZ6NFNFZUpMQVBkNlBmaEMtcVJpcXByT3lrVktNVlNaVDB6N2FSZXhfZDlCVl9LazJZeFFNQXRqTWVJWko5d3QyOUZNaG9FeXBzZGxUNkZNN3J4ZU5EamxwWnRCdkxTRW56c3JvWUE?oc=5",
+    "source": "BigGo Finance",
+    "company": "Amazon",
+    "published_at": "2026-12-31T23:55:00+00:00",
+    "first_seen_at": "2027-01-01T07:56:08.664605+00:00"
+  },
+  {
+    "id": "7c25fdd65711ce29",
+    "title": "OpenAI says Codex bug sent code changes with analytics off",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1SYURsY3A0TDRUQjE0RGFwck5CT3hHaUdkVFd4SXUzUmNjOTF6dk9SeHlKRkJFNVdzR3ZnQ3FCWlRjbGxCZFdUZjNBdjNZdGI5WE9xVjZLQndBWjFRaG9waG5LNW9zV0pxZUVZLXNRZw?oc=5",
+    "source": "عرب هاردوير",
+    "company": "OpenAI",
+    "published_at": "2026-12-31T23:47:39+00:00",
+    "first_seen_at": "2027-01-01T07:56:08.664605+00:00"
   },
   {
     "id": "0c4eb3def49e456e",
@@ -34,6 +979,15 @@
     "company": "SpaceX",
     "published_at": "2026-12-31T23:22:45+00:00",
     "first_seen_at": "2027-01-01T00:04:57.776666+00:00"
+  },
+  {
+    "id": "7d3054af776265e6",
+    "title": "Trump plans higher auto tariffs on Canada, escalating trade war",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB0Ynk0WUV3MHRNZ3BBYVhhcV84Q05pdkJRMHNKb3NlSHU3R29aZVFVeEVFcF9ScVl4VTBWV0tnZFM1T0h0NElxSkl1NWs0SFh0LU9jYUE1QlZWZ0w3Z1dqSTRjcmZmUWRB?oc=5",
+    "source": "Axios",
+    "company": "Amazon",
+    "published_at": "2026-12-31T23:14:59+00:00",
+    "first_seen_at": "2027-01-01T07:56:08.664605+00:00"
   },
   {
     "id": "3028bacf5642f221",
@@ -189,6 +1143,15 @@
     "first_seen_at": "2027-01-01T00:04:57.776666+00:00"
   },
   {
+    "id": "314d838e7271869d",
+    "title": "Arkansas Already Wrote the Right Rule for AI — Business Should Borrow It",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE01WnBiQlJZNGlEbXNGSEdwdXVuaUtkVWs4ekVJaHFFQzJEZDh0NjJOYnZJalctaUFJNS11ZlBSNV83WmZmdXBNNWViSjVKb3loRGNRR1NnZ3Q1YkJOTTM1Qjg2a2JlT19W?oc=5",
+    "source": "Arkansas Money & Politics",
+    "company": "Nvidia",
+    "published_at": "2026-12-31T22:23:50+00:00",
+    "first_seen_at": "2027-01-01T07:56:08.664605+00:00"
+  },
+  {
     "id": "7dac151e3c58edaa",
     "title": "Unpopular Prediction: Autonomous Driving Will Be the Next Business That Tesla Abandons",
     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPOVpHQVRjeVFYZEhZMFBhYnpzZ0ZJbGplS19lUU91RXNwMjNYLXZORS1vYnJkR3ZiV2Y5MlpRdjdPdUF6bF9qWmh4UEVaZU0yc3FUcDlEbV9hbGR1Y2ZBc1ZDaFhvemVrZXRNX1hwZ0dIUlpPc1hwdnptOXZDZnFpRl9qc2tqWFp3dUxGYllQLTA4bDN1bVA2NXBpcVdiQ2FRa1c5bC13MklIaGkzLVNQeWpxUVdvY1VCWVF1SUpXVWJRQ0c3THc0ai02SU0?oc=5",
@@ -234,6 +1197,15 @@
     "first_seen_at": "2027-01-01T00:04:57.776666+00:00"
   },
   {
+    "id": "5acef23695c18966",
+    "title": "Happy New Year from all of us here at AppleInsider",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNVzV2M08wUlZwT0ZMN1dybjBNdkNCVG1hWmN5VW04OW45VEQ4eEw0YmVSblFfUTJRU0hoTzkteFVJSFNRV083NDFUNk9lcnhtYmJDSWJtdXV3a0hNeUhnZkFCZDdZOERNcEFKTklqZnBGcnBCVlkxaVI0WVNfNkNtanA5Y0xxUTctZUNRSHJfR0V1N0JHQ21sUg?oc=5",
+    "source": "AppleInsider",
+    "company": "Apple",
+    "published_at": "2026-12-31T22:05:54+00:00",
+    "first_seen_at": "2027-01-01T07:56:08.664605+00:00"
+  },
+  {
     "id": "e1df9c103c13d80b",
     "title": "Prime Video's John Wick Meets Man on Fire Action Thriller Is a Streaming Hit 12 Years Later",
     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPOTRqUkNfTTJXMTVzdDlNY0t6WlRWT0dpUmJjcE5XLUdBTFRLekpvSXBxR2wyX1ZCYkl1VWdkMHc5TkRTSUo0X1Y3aFhmVUI3VUtpdkNWUWRHcHpvSXpJdzhXaC1MUEg4T1YyMTlsbWlzNHJGaEJ2OGl4WHdpdDZoTG1ZakNyc240ZDRPZ1ZB?oc=5",
@@ -268,6 +1240,24 @@
     "company": "Microsoft",
     "published_at": "2026-12-31T22:00:46+00:00",
     "first_seen_at": "2027-01-01T00:04:57.776666+00:00"
+  },
+  {
+    "id": "2f3eaf82f26500d5",
+    "title": "Google Is Killing Its AI Camera Coach for Pixel Phones, Citing Limited Use",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOaExMRUFnVVNDQ3JuNjk3MWVxODJjc3VEWHJzRmtWcXJ2Y0Eya3dSNFc5QU5zSmI3NHV0VUh0Ym9GODhaVzl6N3JLMXpyRHhKZGdWWFRxcTRlak4xcG1rYjZJTGczUEQ0eTFlMTExMjRHWHBhNXNVVklUakxZT1VkX2N2ZkNEWU5OcVZ5dXpBY1oyc0RNeUU5YW10enJlTFR2cVRFcA?oc=5",
+    "source": "Fstoppers",
+    "company": "Google",
+    "published_at": "2026-12-31T22:00:25+00:00",
+    "first_seen_at": "2027-01-01T07:56:08.664605+00:00"
+  },
+  {
+    "id": "da60242db831ba34",
+    "title": "I wanted an assistant I didn't have to explain things to twice; Gemini Live came close",
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5kdzMzWW9JWFQySnBKaHpDZGJHMENvbFY3aEtZenJGNGhmbERJclduSzE5bHpHUHROUUxxbm44YTNxOGh2X0w2UFA2U3R0OGFNTkwwcE9nWHFuX0pwRzh6TVM4ZDdZYkFIX0JV?oc=5",
+    "source": "Android Police",
+    "company": "Google",
+    "published_at": "2026-12-31T22:00:17+00:00",
+    "first_seen_at": "2027-01-01T07:56:08.664605+00:00"
   },
   {
     "id": "8874a5fc630aa92a",
@@ -369,6 +1359,15 @@
     "first_seen_at": "2027-01-01T00:04:57.776666+00:00"
   },
   {
+    "id": "19dbe948905ac870",
+    "title": "SpaceXAI Grok 5 Ends 2026 Fourth AI Model",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOczhha0U3bERxNTk3SEdQS2dYMDV5cVNKRm9MYm8zZ2V6b19BMmxKRzlFcEtEVXhhT0JLVjRaV0kxSUJfQndKdzNNdGdpVGVkMHg0VnU4dElEVWVjQ3lHQmJpREhiYUtGMkpEMHVXNHhhckJoeEluM2dtUzRaRDJnN0xpcnduUzNyWk1Baw?oc=5",
+    "source": "NextBigFuture.com",
+    "company": "xAI",
+    "published_at": "2026-12-31T21:38:20+00:00",
+    "first_seen_at": "2027-01-01T07:56:08.664605+00:00"
+  },
+  {
     "id": "43c2f40f22630919",
     "title": "Al Michaels Gets Brutal Verdict Ahead of Bengals-Ravens Showdown",
     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNRVU4dEU5Mms5VmpOT0xXRFFSallGN2pmSXVLampiWXp2R2lvdl80bDhwM0VheXB5LUNQWTQxaTBSYkhyVjU5VFczV0tDMjROZ2R4YTZHT09XcUhJc1hVWnBIYXRSdkNHS1dTd0NzbmdzUms4UERWZndCNVMyZGVMX1l2eW9PN0VPTGctbw?oc=5",
@@ -441,6 +1440,15 @@
     "first_seen_at": "2027-01-01T00:04:57.776666+00:00"
   },
   {
+    "id": "4e552360617c5f94",
+    "title": "Nvidia-Backed Starcloud Cleared to Put 88,000 Satellites in Space",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQVWlGQ1QzNE44TTJOZzB0VTBibWxVQV9PcXFDc3ZYenJuWUlPUHdmZlhzRFRHTEJEdUpydGhGZmE0Nzh4dE1ubUJQZ2pGUEgyTHA0aE9pekZGb0NhVkQtN1VFeXVEUlBDMEthX1FRa3plbTZVdUZvbkpYSWZwRGVlWV93?oc=5",
+    "source": "www.trendingtopics.eu",
+    "company": "SpaceX",
+    "published_at": "2026-12-31T21:22:19+00:00",
+    "first_seen_at": "2027-01-01T07:56:08.664605+00:00"
+  },
+  {
     "id": "da6f5b034d42e00a",
     "title": "2027 Stock Market Outlook: It Rests Largely On AI, Earnings, Inflation — And Of Course, The Fed",
     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNVVpuOGR6V3BsUmlOOUFVaVpjMGFtd0V6aE1lbVFRN213WVBRUFpjUDYzdUkyeDMzcEFmczdqLUE5QU1VUnVlZDZKeHF6MGM4R05DVEhwZnk2aGZpck9BNzltZzJXcWYxcGF4SlU2NWF1Nkg5NWE0X3ZnTVlEX0lSNWZEMXBPUTVGcWQySll0Sk45UzRVVjB5clJ0bw?oc=5",
@@ -495,6 +1503,15 @@
     "first_seen_at": "2027-01-01T00:04:57.776666+00:00"
   },
   {
+    "id": "1535d9e3d355daec",
+    "title": "Illinois Doctor’s Tesla Allegedly Tracked a Semi for 11.2 Seconds on U.S. 67 Without Braking — Now His Widow Is Suing Tesla",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbDlxc2pJNi1RQTY3NUFSd25YUlFESXNGRTVkZXlQQkVqQXpzZUVUOFBZMjdzVnhoa0VBYjluV2hLMng2Y0pNeGFyRTJ3eVp4QWV0bGF0WXRRUHF1UFpvMTlFc1ZqdXgyQnBid3JoYTRpR2VKOEl2Tlo3b2ViVUQ3S2Zkc3RIczBXQ1JvMFVFVTFLVmNXbWoyOGZyTGpoM2tZbVRDSzJlX3lVZXBSQ1dN?oc=5",
+    "source": "Yahoo Autos",
+    "company": "Tesla",
+    "published_at": "2026-12-31T21:15:00+00:00",
+    "first_seen_at": "2027-01-01T07:56:08.664605+00:00"
+  },
+  {
     "id": "efd587579dddcb58",
     "title": "Musk says Grok 5 maxed out Starship test-failure evaluations",
     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9neTVCXzluMlFuOVlpM0tZQTl0ZjZ2UUNKclhJMGpFVHNSZng3ME9Bbzg5NERYYUpIcDI3b1ppdG0xU256bVpQUFNBNUhhQklEQzYtWFdlRWdVbmhVZ0sxQzZNUXFDc1IxMW5LVVB6emFNdF9L?oc=5",
@@ -529,6 +1546,15 @@
     "company": "Tesla",
     "published_at": "2026-12-31T21:08:03+00:00",
     "first_seen_at": "2027-01-01T00:04:57.776666+00:00"
+  },
+  {
+    "id": "f69e5bf4d624921e",
+    "title": "How to Watch Heat vs. Thunder for Free: TV Channels, Live Stream Options",
+    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPbzNhNnlBN1VEOFcwX0NGT3ZETDlCaUUyR1pzOHR5WTJXX1lQcDRBZGROb0V3bG0zWVVuNlNES290cHZmQ09tR1FMM2pVTEtOeVNfT0tRV1VxdmtKaFhtaVdMX2VodXhkV0VXZHBiaThBVDlaMjhneENIVjJUTVJZMWFUWDFiZw?oc=5",
+    "source": "Yahoo Sports",
+    "company": "Amazon",
+    "published_at": "2026-12-31T21:06:58+00:00",
+    "first_seen_at": "2027-01-01T07:56:08.664605+00:00"
   },
   {
     "id": "c61d79ab16412532",
@@ -603,6 +1629,15 @@
     "first_seen_at": "2027-01-01T00:04:57.776666+00:00"
   },
   {
+    "id": "9fd62fb477e07021",
+    "title": "Google is doubling Gemini Flash prices — and it could cost developers an extra $67,500 a month",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9DclNxSE9IbGI1QS0wSzNrNWdLTEFuS3BPTkhmNHVrWmp3Z0lnV01QOGdUelE0UXhUTWxfSUhpWE95ZDJoX3lXS1ZlZUIyLVZtNFlZT0NaMW5XNE9XeHlj?oc=5",
+    "source": "The New Stack",
+    "company": "Google",
+    "published_at": "2026-12-31T20:57:17+00:00",
+    "first_seen_at": "2027-01-01T07:56:08.664605+00:00"
+  },
+  {
     "id": "bc86c5bf8381634f",
     "title": "Tesla’s Robotaxi Fleet Passes 20 Million Autonomous Miles. So When Do the Miles Show Up in Revenue?",
     "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNclZ5VHlCQ1Q5OHRhb0xSTk56d1hzMDl2NTFXQzN2aENNSUdFZDlDMGxhS2EtU09JSml1T2d2RGgxSS1CZkpfZFhReGs4b0dnem5MSGJiTjkzT3htRDY1Y2dTdkJUMElwOVZjazRKYU41U3pmVUdOSERfR2JwTWg5aG9rVzhWd1dNSzJscHZ2SkE4cG9xZEZtRnMwdWpHVk9YcFRndVhYcmN1WDdyNk0yUC1SU1U2OHhYMEpxVzJiakZHSHpTTGczY0hteXJBSUladk5RcmJkSmdsMUduVUJ6eGRNSWN4NEd6ZGlzT2pfaDFZWTNwUnc?oc=5",
@@ -657,6 +1692,15 @@
     "first_seen_at": "2027-01-01T00:04:57.776666+00:00"
   },
   {
+    "id": "e834d8298d7371a2",
+    "title": "Nvidia’s stock just had its worst year since 2022. Why analysts are betting on a big 2027 comeback.",
+    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNZnVRSEFrQjRXZDl1ZFhaZXVHVW1jVXRWUDlPZHgzeVdvU0lnakpoM3Rwd0R5bE42N0RjLVE2WGt1REZkR2w4aXpmNmFHSFFwbEFEN1FlT2xPb2M3VGRCTjNfZVpfRXVFUjlPdWxmWE5IOTIyNXRBSGJqQm5BM1N4ZHhuN193UG1zN1JRVlJ1cllLUTYteWtoVF9MMElGOGk0cHdXR1c4bGdObDA4ZWt0czhfYnNyeGJEQUUySTVnZjRiRGxmWFdmRF9WdFhXOTJfbkg1bDY4NA?oc=5",
+    "source": "MarketWatch",
+    "company": "Nvidia",
+    "published_at": "2026-12-31T20:35:00+00:00",
+    "first_seen_at": "2027-01-01T07:56:08.664605+00:00"
+  },
+  {
     "id": "e1eb84eab095c0e2",
     "title": "\"The People\": Tesla Cybertruck Driver Explains Why Owning the EV Was \"Terrible\" After Just a Month",
     "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPTURXTlA1OXZhYVFra2JlOXJsWHhvXzRqcDZ3SVZBanNjbGlDNWdVRkRETE9jNjFRWGc5VnRmSm1vbllCMHNkQTZjd25vdVZqMjJKOGRCUmpyTXlQNHBTV2tYeGNkdHZURlBsVDZCcS04Vk9fLVVidXRXampidGI3cDlJSVdYRzFDWGI5VFJELWtxRHhOUnhJbVJlMTJqRGpwdkcwNlJUYWtXZ0Y2MnBJZVdTdDZZb1FReVI4VWF6dXB0eEJXM2VDS3RsUVFyd3lyUmN0QmlkYXpFN3VRcG9WbFlLdDJsQWx5T055Z1NhSm5Zbmd5aEE?oc=5",
@@ -691,6 +1735,15 @@
     "company": "OpenAI",
     "published_at": "2026-12-31T20:33:07+00:00",
     "first_seen_at": "2027-01-01T00:04:57.776666+00:00"
+  },
+  {
+    "id": "c8a2aac018e1be2a",
+    "title": "Meta’s Chief AI Officer Sees Humans as Already Obsolete",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUVd2UjRpbXlXaFNwWWZNbDN1RzFxLW9kR2xoc1o5eXp0akdOZ2E3WXMxNDZoRmp4cGI5OGIzeU9QLUttSE9maDlZcnpaRVA1YWVqanFPRVV2eTY2dE5McXRiZzJwTFBpS2Zfb2hwdHJuYjRHSGdLMkJ2aHhBUFRWUG5ZbU9wcWVqc3lCalhBNTVmS283UjFpRDRfa1FldXVmWklxbXB3eUFKSHJf?oc=5",
+    "source": "Billy Graham Evangelistic Association",
+    "company": "Meta",
+    "published_at": "2026-12-31T20:32:18+00:00",
+    "first_seen_at": "2027-01-01T07:56:08.664605+00:00"
   },
   {
     "id": "8a0f772f25649c9a",
@@ -729,6 +1782,15 @@
     "first_seen_at": "2027-01-01T00:04:57.776666+00:00"
   },
   {
+    "id": "dc557148769b3952",
+    "title": "4 things your iPhone can still do after the battery dies",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1wNms2anozSWxxbkVoTGhxMF9RM1ZQcC16RnBwZHhFeGxZUGpsRllRSmt1VUlCWFV5Ujdram5VSFF3cHF6d3VVLTNHcTNUWmxrRTBSR0xlQmhtTm9pZWdlWWM5VDdjVHVLdE8zUw?oc=5",
+    "source": "MakeUseOf",
+    "company": "Apple",
+    "published_at": "2026-12-31T20:30:20+00:00",
+    "first_seen_at": "2027-01-01T07:56:08.664605+00:00"
+  },
+  {
     "id": "7d062ee54e943fcd",
     "title": "Lawsuit filed over Cybertruck explosion at Trump hotel in Las Vegas",
     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQOUhlUTJobGREYWplWFBYeUxteXJoTWtGeWVJcklsZllPaHpQRC1QYktOdFhORElHczdEcENVQnp2dlpPY2FFQmxhdkNQT2NLd2xQOGVqTUtmajJ1TzZqRlF0VkZwXzhKU1BjS0RlbkR0ZU5HNGJoWlZLRE1ueW9IbG8wOGdLbTdqRTlHazM3MFdOaFUxS3FScDRiWDFLVjVw?oc=5",
@@ -756,6 +1818,15 @@
     "first_seen_at": "2027-01-01T00:04:57.776666+00:00"
   },
   {
+    "id": "c51435ee057a0f98",
+    "title": "Musk: Grok Is “Exceeding All Publicly Released Frontier Models” on Some Tests. Grok 5’s Beta Must Prove It",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONEdmdElpbkIzanhiNmlsWTlGSTlXTjVfRGFqRkU4TG8wTi1hdk5SSk0xemtsa1o5QndiRkRhcTdFb1g1THBBWFByZE90ZG12b0tiR240R2l0LXY1X0VPR1pzRUgtOC1ScXl6MGNWNGV5ZXVwTHdEZjZnUTh6SnByN0JmVzhBdzJlVWlDSXRUbElDUXBvSF8xUVlIQjNGN0YtWlp3?oc=5",
+    "source": "Yahoo Finance",
+    "company": "Tesla",
+    "published_at": "2026-12-31T20:20:56+00:00",
+    "first_seen_at": "2027-01-01T07:56:08.664605+00:00"
+  },
+  {
     "id": "b48c93b432c6c256",
     "title": "Grand Theft Orca: NW gamers can find a familiar resident in 'GTA VI'",
     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZm1YM3N4VEY0anZEbV9LTjE3cHBlSDRRVjlNdkNFeU5uUUE1MG1ETkwtM0NkTlEyVGhad3hqS0ZST2REVjE0ejF2VXVfeUZERjNhcktaUFE0RXpCMmJydDB5aXVGbTVJWHl3ZU55b0R2TzVTazkyTnBtVFp2WUwySFRENmtXUGhIQS14bF81dmpjUS1QbXpibFNGNWh0SWg0MzI1THQtazQ?oc=5",
@@ -763,6 +1834,15 @@
     "company": "Microsoft",
     "published_at": "2026-12-31T20:20:00+00:00",
     "first_seen_at": "2027-01-01T00:04:57.776666+00:00"
+  },
+  {
+    "id": "b96ecb157fe24988",
+    "title": "No injunction over Meta AI layoffs",
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBhY01ydlM4bjlNdXVEQmh3N2h4VkhpRE82cHdHMm9xWmFBRVNDQXhjX2NpcWE1dTNjRXQ4RU8yTkFzLTVqdDU5S1M0Q1pOOFg0cWlkOXZOSEFGeXVGNk1rcnlvZzVjSk5qa3NCaElSMUQ4aDg?oc=5",
+    "source": "Courthouse News",
+    "company": "Meta",
+    "published_at": "2026-12-31T20:17:34+00:00",
+    "first_seen_at": "2027-01-01T07:56:08.664605+00:00"
   },
   {
     "id": "76e174f0409d5f9f",
@@ -828,6 +1908,15 @@
     "first_seen_at": "2027-01-01T00:04:57.776666+00:00"
   },
   {
+    "id": "c11599147fc282f1",
+    "title": "NASCAR Insider Predicts Major Shake-Up to Cup Series TV Coverage in 2027",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPY0ZPZTJuZkhqZWlPRHpTY1JQTHVHLVVrT0FLV0hyTk9wVE5wdkJ1ZUNBSkREaE5ZcUZ0V0hvMmtfRDhiMVJQc0YtUzhjRl9hLV8wY0Q5bWluS1VMbEpLUGVCVkFEdDBMaTRkdlA0aXRWdXNpV2JWZ0R5TzNfQ3h3aFR3eDhHX2xoMEl1aWdzZnV2RjZMa0dQS2l4RU5KRkR3V3c?oc=5",
+    "source": "Yahoo Sports",
+    "company": "Amazon",
+    "published_at": "2026-12-31T20:12:13+00:00",
+    "first_seen_at": "2027-01-01T07:56:08.664605+00:00"
+  },
+  {
     "id": "bb45fcab724a3813",
     "title": "ChatGPT Users Report Access Errors Despite Operational OpenAI Status",
     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQQzQ3QzNKbFdER2NncUV5dmxweHBtcG85THFtRE5pMUJQdW1fTFJRWGJERjJaSVROV2plYTVxaDlxTDhXWDFkVFpEd1JuelM3WTh6RVU4dC11dWhUVkI2cFRCWjlJb1hTc0hIbW95UENNRG9PdzZEczJMYUtRWVFDMGFiM09ra29HMHdJRjZyMDJwckc0QXVqejNERlA4Z1JnNDBWWWF4clVqNmJYcWszXzFyN0lmSG1jcVRoa0hhMXhCd00?oc=5",
@@ -853,6 +1942,15 @@
     "company": "SpaceX",
     "published_at": "2026-12-31T20:08:33+00:00",
     "first_seen_at": "2027-01-01T00:04:57.776666+00:00"
+  },
+  {
+    "id": "e0b154d82cf7006f",
+    "title": "Faster, fairer, more accurate: Digital transformation and AI in tax",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWm1fTjBtb2RodEs5WmNyLXdaX0hFN3JuMS1yWnRIWVZlSlRTb3RtaW5pQjlicDU2VWhGeGxEalZ5aF8wUTNQTVZybk41WXRhRnVwbnQzVUJkZkVsTTFZaUdJd3A5enN1aks4YnQtSnBtcUpiTldNOGlFMm9VbFlnc3hiYnVrZWxFdlFYbFZLUHhrNV9uMW5vckp5YlI1TGxWelRtSlEwNGpoR3M?oc=5",
+    "source": "Amazon Web Services",
+    "company": "Amazon",
+    "published_at": "2026-12-31T20:08:02+00:00",
+    "first_seen_at": "2027-01-01T07:56:08.664605+00:00"
   },
   {
     "id": "6e012070a8762fc9",
@@ -889,6 +1987,15 @@
     "company": "Amazon",
     "published_at": "2026-12-31T20:00:21+00:00",
     "first_seen_at": "2027-01-01T00:04:57.776666+00:00"
+  },
+  {
+    "id": "6171758bdea758e9",
+    "title": "New Year’s Eve countdown 2027: How to watch NYE coverage on ABC, CNN, NBC, and more",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRk14ZV82TUhQQTdaeExuT3VHcnk4T0dPLURwNzNfU25lb2t4THJ0QnFuR0tmeC1RWE5ZWloxdlVtdEtTYU15dnhZQjl4RmRQOWhCaUV1U29HZ2gxd3lpdFJiS2tfOXk1T1A0Sm5aQXQ1dDBIZUJCelQ2MTVpSnJ1VmFrOXdoX0hndkRFcXdxMGhVbXIyRFdSTDVSdzB2YXdoNEU2aFF0b3U?oc=5",
+    "source": "Decider",
+    "company": "Amazon",
+    "published_at": "2026-12-31T20:00:00+00:00",
+    "first_seen_at": "2027-01-01T07:56:08.664605+00:00"
   },
   {
     "id": "efc531c8cba17e17",
@@ -1224,6 +2331,15 @@
     "first_seen_at": "2027-01-01T00:04:57.776666+00:00"
   },
   {
+    "id": "b64b554599b4f238",
+    "title": "What's on Your Apple Wish List for 2027?",
+    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5yNEN1M1VxVl9TbUREY0ZvVmRMNXdNOURwRWM4RmRDQkYtU1BYdDlYVmdPUjNET2dlRlpFRGt5OVdXQkw4cDlEbUpqZnJucXdCZEhKbVFIOGphYWRjV3JBMDRn?oc=5",
+    "source": "MacRumors",
+    "company": "Apple",
+    "published_at": "2026-12-31T18:57:00+00:00",
+    "first_seen_at": "2027-01-01T07:56:08.664605+00:00"
+  },
+  {
     "id": "dda0dcd178746849",
     "title": "2027 Tesla Cybertruck vs 2027 Nissan Frontier",
     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNa0dRMktLNmZHUVFjSzA5T1RYa2FwOWFjUHpyY3Vua2F5RElRU2RMdzRXN1F4NkRtVzlyUXExZTJpdzB1VE91d0p0NHF5Q0IxQUpfMnU5a0VGQW5YN3pGNkwxMldRYWJRX3NBNDVqUUd2bmVCeVdaTjBSX3ZFZjhWUTZmV2ZqODk5?oc=5",
@@ -1294,6 +2410,15 @@
     "company": "Apple",
     "published_at": "2026-12-31T18:39:06+00:00",
     "first_seen_at": "2027-01-01T00:04:57.776666+00:00"
+  },
+  {
+    "id": "479b465334f5e481",
+    "title": "Meta AI Chief Alexander Wang Apologizes to Employees for Leaked Remarks",
+    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxObUZHU3A2SXFpWVBrSzJCeG42dVE4Y0NSWEpEMlVNelRETFpGNEc2WVVaaS1QcWtKYTA0TlNJTHV2WmhmakQ4aVR3c2NqMHZiT21WVFFqODNWc3UzdkE5aGR0MEhteXFkLU91eTRiMXVCdDNLanBqQ0VyaGIyYm14YjhKa0tCOVVoSjkza0M0dDRLTnA2M3NWTlZUMUVrNXZ2YmhZQ2RIZVI2NHI3Z3QzQ2xpcjJRMzM2RE1FOHd0d29vMVJDTkVwRUNIamFDcnc?oc=5",
+    "source": "TradingView",
+    "company": "Meta",
+    "published_at": "2026-12-31T18:37:20+00:00",
+    "first_seen_at": "2027-01-01T07:56:08.664605+00:00"
   },
   {
     "id": "35cfc472318145ef",
@@ -1501,6 +2626,15 @@
     "company": "Amazon",
     "published_at": "2026-12-31T17:56:15+00:00",
     "first_seen_at": "2026-12-31T18:29:25.554011+00:00"
+  },
+  {
+    "id": "2c6e2c9517fdb68e",
+    "title": "Were Gemini’s Weights Stolen? What We Know About the Google Hack",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZTFKdm9URGY2WVotSXFrbTJ6NlpMSW1BNGxINUJMUUlIUUFGYnowTEZYcmxUOEZLUTJvLVdROHlSa090Z1JwUVNva0I1Wk9IQnBfWU1WN3M1QzVGMllHUVBqZmowbFIyQ2VkcW1uTlBXNWtDakZRLTY0ZHBDNzVtdU9JRTFBWnE3M1k1LXdCMXpUTUp2TUYwQkliOEl3VXVoSWw5T0VCeWxuM3F1M1FJVE16RzVTaDJ1NEE?oc=5",
+    "source": "Medium",
+    "company": "Google",
+    "published_at": "2026-12-31T17:55:15+00:00",
+    "first_seen_at": "2027-01-01T07:56:08.664605+00:00"
   },
   {
     "id": "30bc5db8de24cc6e",
@@ -1861,6 +2995,15 @@
     "company": "Apple",
     "published_at": "2026-12-31T17:10:00+00:00",
     "first_seen_at": "2026-12-31T18:29:25.554011+00:00"
+  },
+  {
+    "id": "43da8505f08a2fc2",
+    "title": "Amazon LEO to Launch 24 Satellites With SpaceX on January 7 Using Falcon 9",
+    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOanB0dzRLbEwxdzRLeTl3RVg4al8xQm9pS2tROE9IVXFiYmU2ZF9FVHdWcHZTem84eXBOR1Jtc3lhS1h4UFdSQkwyazBYZmZ3aGJuZGhtWXE3N2pYcXFQQ1pMMnlUN1RHVXRVUU5OTmEwQVhWTjJmb1pYX0dCT19VRnEwSmprdnowYU9hZVB4a3JpSmprQTdBWWhxS3k4bERUYzA5QXFvSG9zR2J1VWRKNGQ0ajY1LXFoY3hFbHBZNFZaSGZBbEFta2YxNDk2ZWdVOS1R?oc=5",
+    "source": "TradingView",
+    "company": "SpaceX",
+    "published_at": "2026-12-31T17:08:52+00:00",
+    "first_seen_at": "2027-01-01T07:56:08.664605+00:00"
   },
   {
     "id": "f56a6824d8dd2010",
@@ -2284,6 +3427,15 @@
     "company": "Google",
     "published_at": "2026-12-31T16:06:56+00:00",
     "first_seen_at": "2026-12-31T18:29:25.554011+00:00"
+  },
+  {
+    "id": "4a7163dc51e09a13",
+    "title": "WhatsApp to Make Lost Photos and Links Easier to Find",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNbERmZm1aVHJ6UGFhamVtcGhHY19XVmlwVjBtWmZHd2tiOENwbzZuR2hNN2Q1Unh0anBYNVdaNVRUR1Z0LVlWMDVNTllnZjVzYkdLSVJpS3lMcXNYVWhrTVpvRjBudkRXa0Y4bEJoaU5JNDQ5SjU4RzZsZnQ1SGNqQURPTnBwdXluY19BU05ZdDNlQQ?oc=5",
+    "source": "MacRumors",
+    "company": "Apple",
+    "published_at": "2026-12-31T16:06:19+00:00",
+    "first_seen_at": "2027-01-01T07:56:08.664605+00:00"
   },
   {
     "id": "ab43b90c0eae2603",
@@ -3015,6 +4167,15 @@
     "first_seen_at": "2026-12-31T18:29:25.554011+00:00"
   },
   {
+    "id": "8cfef93356df61f6",
+    "title": "Nearly 5 million more Trump Accounts received two SpaceX shares. How to claim an account.",
+    "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQWGp4MGJVenlNNmlkUU1PeDVOODR1OXlPSEFkU2MxY1FNRWpWSHpCa2MtQml4QzJ5Vi1saDNOb1BsanNlT0xHRWtrSTJKLXRMRjdMTnBRWXRLeFZONzdid1U2cjQ3cEtWSW9HZ0ZMX0RRMkVwTkloWm83S3E4RHRyVC1CVDNjdzVyUGR1OVRQaklXYXppbEpJYWtlMXlTbkc3LXhLeUN0MG04a05Qd21hb2R1RTFNNllfMV84alhERkQ2MWp3d283eW83Z1YtdlZPLVRXd3h5Q2F1MlhSaXBMTW5sREI5OWhtT2tRVnBDUzhaZ1FyMUE?oc=5",
+    "source": "Yahoo Finance",
+    "company": "Tesla",
+    "published_at": "2026-12-31T14:31:09+00:00",
+    "first_seen_at": "2027-01-01T07:56:08.664605+00:00"
+  },
+  {
     "id": "cbb59ea7292111e2",
     "title": "Google's Gemini 4 code theft follows 4 earlier tech secret losses",
     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBGbzh3eXdjdHkxaEJIWHJtR3ItRUlfaTVXZlVPZEhwUjAtY1RGcE1qSWNoNmlKQVU4VkpEMUNrZmp4b2ROY0ZlUlBxcWZQQlJPRlhqVE5pMXc?oc=5",
@@ -3384,6 +4545,15 @@
     "first_seen_at": "2026-12-31T18:29:25.554011+00:00"
   },
   {
+    "id": "fd04cbf9103ae359",
+    "title": "ChatGPT Edit Button Missing: What Users Are Reporting",
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB6MFVlVXdlV1hpSDE4TC16Uk9rTk5WYUZJZHozQUNDM1NVX1hRa0dhS0pyb215WURpQjFLRXpRNHRzZWhvQnJQYjhIdVY4SHRfX1RCRnhOdGg4QmNiODFJdHJDdHQ4SnVKd3FB?oc=5",
+    "source": "WeRSM",
+    "company": "OpenAI",
+    "published_at": "2026-12-31T13:47:56+00:00",
+    "first_seen_at": "2027-01-01T07:56:08.664605+00:00"
+  },
+  {
     "id": "083d76d33fca5f8f",
     "title": "Apple's 20th anniversary iPhone: New leak hints at virtually bezel-free display using Apple Watch optical t...",
     "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOTnc2TWtRcnNMMzBvU0s2RUoyLXpNdG82N2NMa2NOX1JXdEdpNy1Ba0s5ajc3UkNFNFlzZnF1a2tHQnE1N0JKQjREYmVCX0xNZDZDdm9hZGZhVGJMMlFvVDAwOGtRSV93THdDYmJTVGZkWDJ3ckxMOTlXS1c1czNOZmJ1cERtVTZVYUpETG9Ma0lMcFFSdXZQQnJObDBUOGFCT0VNaXVLQmF3X19NMjRSd3VDVXdzWVpHYWxXTHZUQ1pTS29KUUZaLXN6ZEhiX1Q1OENEUEZCNnFNVWZHRzJnLTQ1Vkt2R3pkNGfSAe8BQVVfeXFMUC1UQ1hacDhyeGtlOXZ4SHZ6Zl9qWDlXMVVLVEVYMHRQNUxrN0RKUTNfY25HQW9uWU9BUHpzT3FPUjdRUkxUYUFDV3pUOGpUUXFVS09PYWlXRlF0QmkyenIxMkE1SnZ1WW0tQ0k3aHJXQlVwc1pHeVkwcFh2OXNwVk5CT2RUNklOLXhzOGVWV3dnN0NUaUFCeENKREw3Q3F5MTZZNURFcGkyRUpnWXJROHVZLXVKeHJ4a1JoVERnZ2JRS1JJdi1rbWR5OWFsLUszc0ZOc2wyekt5amFnaERieUpZNVZaUTR6aDM0UnVOWmM?oc=5",
@@ -3463,6 +4633,15 @@
     "company": "Apple",
     "published_at": "2026-12-31T13:32:54+00:00",
     "first_seen_at": "2026-12-31T18:29:25.554011+00:00"
+  },
+  {
+    "id": "37820bed0613c5f5",
+    "title": "Trapped in a Scam Compound in Cambodia, He Could Think of Only One Place To Go for Help: ChatGPT",
+    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1hRTJOdnJMMTFyZ0F5NXFTSVBfUTRIT3lKTnFjS0tDWUpvV3lkeC1NVk1VODRwMHcxWmhnWXFPaG9XaWZHTDdpRnpQVGpjYjZPRklKVUpjdkJlbjI0b254VjdobmFOeWd3Uk5jYkc5YVJFeVQ3WjVIZ1E0Zi1HTWs?oc=5",
+    "source": "PBS",
+    "company": "OpenAI",
+    "published_at": "2026-12-31T13:32:37+00:00",
+    "first_seen_at": "2027-01-01T07:56:08.664605+00:00"
   },
   {
     "id": "0a040fb412bdcf09",
@@ -4797,6 +5976,15 @@
     "first_seen_at": "2026-12-31T10:20:57.502003+00:00"
   },
   {
+    "id": "b4f6f273375f4f39",
+    "title": "26 Ways Apple Broke With the Past in 2026",
+    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOa1hZRWxBZEFvNklEWlkwUTZFMHdDU01qSE9TYjBKdmZycFJHMUJZSG5BdFVua1VpUUZ1SVVGOVVfYk54ZXo2OFVVbnB1VVdfOHZRcWFIanl4MllaX3BUbWMyNUtuMzU1SFNqQ0ZHZWZIdU9VLW9ZMnR6ajVIZndEUEJEYmh2dw?oc=5",
+    "source": "MacRumors",
+    "company": "Apple",
+    "published_at": "2026-12-31T09:00:00+00:00",
+    "first_seen_at": "2027-01-01T07:56:08.664605+00:00"
+  },
+  {
     "id": "1920a4df744da38b",
     "title": "Anthropic hit with class action lawsuit after Claude Desktop secretly scanned users' PCs",
     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQRXJYbVhUVk9COXE1NU1RdTlta1ltS2d3eXRERU9KLTE2aTBNZWw1Z2FnVjlyeWRXQklIajE2Q2RCU1J0aEE5M25oMXRhZm9OWjhUYURzQ1FBU2FkaVNTcHZrQzBVWE5HSVpQdzN4cWRaWFg4aUFadjZ2RUpwVU53dWJsUnZvZlVubjFUTXZpX1V3c19VVDFJQmxUUFk4ZkpfRzREYkNTbWFPMEczdU4xRXdqTHNldFI1andXTk16V3NmT2doTTdZZURrc2I?oc=5",
@@ -5164,6 +6352,15 @@
     "company": "Microsoft",
     "published_at": "2026-12-31T07:18:16+00:00",
     "first_seen_at": "2026-12-31T10:20:57.502003+00:00"
+  },
+  {
+    "id": "cf9ea0dc33224202",
+    "title": "I’m spending New Year’s Eve watching Prime Video’s most overlooked romantic drama of 2026",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOcFF1OWxRcjd0d205TVFGbFY4MGxQMjBZdVJNZnhiY2FNUnNuZUlIUm82UzZTSW9QTWdvTF9VdFhqVTdKUHc1RFcwRFc5bHNiMXBkZ1Y0amhheUdaQ1YxRnhUYjZnNXdJbFlNVkdMWUZiVlBibThUSm1wYS10Yjd3aFJXNnN0V2VneGwzN2JVUkNUQWtGZmFvaDg2Q2Y?oc=5",
+    "source": "Yahoo",
+    "company": "Amazon",
+    "published_at": "2026-12-31T07:15:00+00:00",
+    "first_seen_at": "2027-01-01T07:56:08.664605+00:00"
   },
   {
     "id": "97abebc882a1c0a4",
@@ -5893,6 +7090,15 @@
     "company": "xAI",
     "published_at": "2026-12-31T03:53:00+00:00",
     "first_seen_at": "2026-12-31T10:20:57.502003+00:00"
+  },
+  {
+    "id": "3e1ac1ca34c29a4a",
+    "title": "SpaceX turned a heralding moment for Starship into its greatest",
+    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE05NkdDV3BrU05rTmxDejZFWmE4Mnd1NldwaUxDQWpyM1dVY3FfYU0tOGhOaUMyN3NOUFJGSWN1WVRCcGg3U01JdjFKblN6Ty1OZW5DLVJZdw?oc=5",
+    "source": "Teslarati",
+    "company": "SpaceX",
+    "published_at": "2026-12-31T03:47:34+00:00",
+    "first_seen_at": "2027-01-01T07:56:08.664605+00:00"
   },
   {
     "id": "a6acad25d0bdd3ba",
@@ -7693,6 +8899,15 @@
     "company": "Microsoft",
     "published_at": "2026-12-30T21:11:54+00:00",
     "first_seen_at": "2026-12-31T02:16:13.642704+00:00"
+  },
+  {
+    "id": "f626ccb07a82da35",
+    "title": "Mulleted Meta Muse Meme Man Mutters Mean Message",
+    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5Rc0U4NXNXbkcyc2RsQ3kyU3phZjBBU1N2dGtWTmppejNjRGZFd2lyUjFVVDZHODB3VTlNWV9OQm9pVzBmbGJWOWtoekpRYnoxWEE?oc=5",
+    "source": "Spyglass",
+    "company": "Meta",
+    "published_at": "2026-12-30T21:11:33+00:00",
+    "first_seen_at": "2027-01-01T07:56:08.664605+00:00"
   },
   {
     "id": "5924b48dcb2b39fc",
@@ -11115,6 +12330,15 @@
     "first_seen_at": "2026-12-30T16:11:24.774372+00:00"
   },
   {
+    "id": "759cc533de73ab79",
+    "title": "2027 Tesla Model Y vs 2027 Hyundai Ioniq 5",
+    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBObTQ0bUUwZHNJY3dZZlVoRVZQLW4zVGlkc2otZ1hNQk5uWl9nbENNTVJzcG9aUjBVb1ZMYXhJVW1jN2o3WGRiczdfRVhfc2VrLTc2NXNLcmtSd245aGxjS2hIZE5CSnhaX2k0SWlBSzZ1N2JhWm1FVHk1ZS1uVUU?oc=5",
+    "source": "EVChargingStations.com",
+    "company": "Tesla",
+    "published_at": "2026-12-30T15:00:18+00:00",
+    "first_seen_at": "2027-01-01T07:56:08.664605+00:00"
+  },
+  {
     "id": "5d6f387dfd887759",
     "title": "Jeff Bezos Says His AI Startup Does in 12 Hours What Takes a Team of Engineers 6 to 9 Months",
     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQN1pxamVaVnVIdU1WWEVaRFdGdXdNSy1aR19GMVlMZF9CLW9ZUzJCUU1sRUxZZWVtcy1NNXo5MXRZT3dueGl1V3JwVXRUYnl6SGNfbWE3b0NBaU9TS1hteU15c1lXUGVwNDJCQUNjUE1SdFRsQ2xQOERMR1RlXzJ5ejh3NjMtS3FkenVCSExYVXJYRG02Y3p2NVVoMy11MkE3ekd0SjlBcXNtcmFRUGVXeERuaE1TeEVuZllTbGo5ZFVuWFV2MFF6WEdvMWhkUU5fUklJYTI5dXhqLU5XUUE?oc=5",
@@ -11221,6 +12445,15 @@
     "company": "SpaceX",
     "published_at": "2026-12-30T14:56:00+00:00",
     "first_seen_at": "2026-12-30T16:11:24.774372+00:00"
+  },
+  {
+    "id": "f40ba295e24079f1",
+    "title": "Still Paying $139 a Year for Amazon Prime? Here’s How to Tell If It’s Worth It",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQY3VjdVg2R29rR2tGR05uQ1dxSkRwME1GaUtTVWEwVjN6empnY2FCRHkwckEzVlc2VzZkZFd1a3MwSE5aTXRhMF9LdFItV283Ui1CNWNUX09USnRkcm5SY3djRDU1aXBDV1gzQkp2cldTMzcwN0N4REtlaEVocjJ6eFQ0bnd4eGxDdHVIU0FrNA?oc=5",
+    "source": "Yahoo Finance",
+    "company": "Amazon",
+    "published_at": "2026-12-30T14:55:56+00:00",
+    "first_seen_at": "2027-01-01T07:56:08.664605+00:00"
   },
   {
     "id": "198e00f73813642c",
